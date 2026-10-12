@@ -1,0 +1,41 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+[AID_VENDOR_QTI_DIAG]
+value: 2901
+
+[AID_VENDOR_QDSS]
+value: 2902
+
+[AID_VENDOR_RFS]
+value: 2903
+
+[AID_VENDOR_RFS_SHARED]
+value: 2904
+
+[AID_VENDOR_ADPL_ODL]
+value: 2905
+
+[AID_VENDOR_QRTR]
+value: 2906
+
+[AID_VENDOR_THERMAL]
+value: 2907
+
+[AID_VENDOR_FASTRPC]
+value: 2908
+
+[AID_VENDOR_QTR]
+value: 2909
+
+[AID_VENDOR_LAUNCHER]
+value: 2988
+
+[AID_VENDOR_SAURES]
+value: 2989
+
+[AID_PRODUCT_PCENGINE]
+value: 7102
