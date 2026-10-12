@@ -19,7 +19,7 @@ if [ "$soc_id" -eq 457 ] || [ "$soc_id" -eq 482 ] || [ "$soc_id" -eq 552 ]; then
 elif [ "$soc_id" -eq 537 ] || [ "$soc_id" -eq 583 ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM6450
-elif [ "$soc_id" -eq 613 ]; then
+elif [ "$soc_id" -eq 613 ] || [ "$soc_id" -eq 638 ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM7435
 elif [ "$soc_id" -eq 568 ] || [ "$soc_id" -eq 602 ]; then
@@ -52,4 +52,10 @@ elif [ "$soc_id" -eq 475 ] || [ "$soc_id" -eq 499 ] || [ "$soc_id" -eq 497 ] ||
      [ "$soc_id" -eq 498 ] || [ "$soc_id" -eq 515 ]; then
     setprop ro.vendor.qti.soc_name yupik
     setprop ro.vendor.qti.soc_model SM7325
+fi
+
+# Fail-safe default for ossi (SM7435 / parrot)
+if [ -z "$(getprop ro.vendor.qti.soc_name)" ]; then
+    setprop ro.vendor.qti.soc_name parrot
+    setprop ro.vendor.qti.soc_model SM7435
 fi

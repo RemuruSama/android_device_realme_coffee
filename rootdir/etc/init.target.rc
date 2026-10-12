@@ -143,6 +143,10 @@ on boot
     #USB controller configuration
     setprop vendor.usb.controller a600000.dwc3
 
+    # Touchpanel / DT2W
+    chown system system /proc/touchpanel/double_tap_enable
+    chmod 0660 /proc/touchpanel/double_tap_enable
+
 #ifndef OPLUS_FEATURE_PERFORMANCE
 #Neng.Kou@ANDROID.PERFORMANCE, 2021/07/26, Modify for change dalvik.vm
 #on property:vendor.display.lcd_density=560

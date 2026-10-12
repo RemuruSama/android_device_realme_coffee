@@ -386,6 +386,8 @@ vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 
 # Camera
+odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
+odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc
 system/lib/vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk.so
 system/lib64/vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk.so
 odm/bin/hw/virtualcameraprovider
@@ -1481,7 +1483,6 @@ odm/etc/camera/micFilter/green_orange_2.png
 odm/etc/camera/micFilter/yellow_green_1.png
 odm/etc/camera/model/DocDetectV15.xbin
 odm/etc/camera/model/auto_crop_model.tflite
-odm/etc/camera/model/license.lic
 odm/etc/camera/model/obj_det.tflite
 odm/etc/camera/motionblur/model.data
 odm/etc/camera/omoji/assets/sdk_assets/ai_face_processor_e51.bundle
@@ -1741,7 +1742,6 @@ odm/etc/camera/pfb_bin/snapProgram_blurBinary.bin
 odm/etc/camera/pfb_bin/snapProgram_bwBinary.bin
 odm/etc/camera/pfb_bin/snapSaveMaskBinary.bin
 odm/etc/camera/pfb_bin/snapSurfaceBlurBinary.bin
-odm/etc/camera/singleblur/license_release.license
 odm/etc/camera/singleblur/personseg.bin
 odm/etc/camera/singleblur/preview_seg.json
 odm/etc/camera/sticker/material/animoji/data.zip
@@ -1816,7 +1816,6 @@ odm/etc/camera/fwk_config.json
 odm/etc/camera/gasryuv_1.2_wp.model
 odm/etc/camera/gf.dlc
 odm/etc/camera/libiceainr_model.dlc
-odm/etc/camera/license_release_fdc.lic
 odm/etc/camera/media_profiles.xml
 odm/etc/camera/model_fdc.data
 odm/etc/camera/morphoVideoEIS.bin
@@ -2123,6 +2122,8 @@ vendor/firmware/evass.mbn
 vendor/firmware/evass.mdt
 
 # Display
+odm/bin/hw/vendor.oplus.hardware.displaypanelfeature@1.0-service
+odm/etc/init/vendor.oplus.hardware.displaypanelfeature@1.0-service.rc
 odm/lib/libdpservice.so
 odm/lib/vendor.oplus.hardware.mmdisplayfeature@1.0.so
 odm/lib64/libdpservice.so
@@ -2529,10 +2530,27 @@ vendor/lib64/vendor.qti.hardware.secureprocessor.config@1.0.so
 vendor/lib64/vendor.qti.hardware.secureprocessor.device@1.0.so
 
 # Fingerprint
+odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff
+odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service
+odm/bin/init.oplus.fingerprints.sh
+odm/etc/init/vendor.oplus.hardware.biometrics.fingerprint@2.1-service.rc
+odm/etc/init/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service.rc
+odm/etc/permissions/oplus.fingerprint.unlock_without_icon.xml
+odm/etc/permissions/vendor-oplus-hardware-biometrics-fingerprintpay.xml
+odm/lib/android.hardware.biometrics.fingerprint@2.1.so
+odm/lib/android.hardware.biometrics.fingerprint@2.2.so
+odm/lib/android.hardware.biometrics.fingerprint@2.3.so
 odm/lib/libifaa_factory.so
 odm/lib/librpmbengclient.so
+odm/lib/vendor.oplus.hardware.biometrics.fingerprint@2.1.so
+odm/lib/vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so
+odm/lib64/android.hardware.biometrics.fingerprint@2.1.so
+odm/lib64/android.hardware.biometrics.fingerprint@2.2.so
+odm/lib64/android.hardware.biometrics.fingerprint@2.3.so
 odm/lib64/libifaa_factory.so
 odm/lib64/librpmbengclient.so
+odm/lib64/vendor.oplus.hardware.biometrics.fingerprint@2.1.so
+odm/lib64/vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so
 system_ext/lib/vendor.qti.hardware.fingerprint@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.hardware.fingerprint@1.0.so;MODULE_SUFFIX=_system_ext
 vendor/bin/hw/qfp-daemon
@@ -2771,6 +2789,7 @@ odm/lib64/libhta.so
 odm/lib64/libhta_hexagon_runtime_snpe.so
 
 # NFC
+odm/bin/nqnfcinfo
 system/lib/vendor.oplus.hardware.nfcExtns-V1-ndk.so
 system/lib64/vendor.oplus.hardware.nfcExtns-V1-ndk.so
 odm/bin/hw/vendor.nxp.hardware.nfc@1.2-service
@@ -3245,12 +3264,20 @@ vendor/lib64/vendor.qti.hardware.iop@2.0.so
 # Power
 odm/bin/hw/android.hardware.power.stats-impl.oplus
 odm/bin/hw/vendor-oplus-hardware-power-powermonitor-V1-service
+odm/bin/hw/vendor.oplus.hardware.charger-V11-service
 odm/etc/init/android.hardware.power.stats-service.oplus.rc
 odm/etc/init/vendor-oplus-hardware-power-powermonitor-V1-service.rc
+odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc
 odm/etc/vintf/manifest/android.hardware.power.stats-service.oplus.xml
 odm/etc/vintf/manifest/android.hardware.power.stats.IPowerStats.xml
+odm/lib/android.hardware.power.stats-V1-ndk_platform.so
+odm/lib/vendor.oplus.hardware.charger-V11-ndk_platform.so
+odm/lib/vendor.oplus.hardware.charger@1.0.so
 odm/lib/vendor.oplus.hardware.handlefactory-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.power.powermonitor-V1-ndk_platform.so
+odm/lib64/android.hardware.power.stats-V1-ndk_platform.so
+odm/lib64/vendor.oplus.hardware.charger-V11-ndk_platform.so
+odm/lib64/vendor.oplus.hardware.charger@1.0.so
 odm/lib64/vendor.oplus.hardware.handlefactory-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.power.powermonitor-V1-ndk_platform.so
 vendor/bin/hw/android.hardware.power-service
@@ -3971,6 +3998,10 @@ vendor/lib64/libtime_genoff.so
 # Touch (oplus)
 odm/bin/hw/vendor-oplus-hardware-touch-V2-service
 odm/etc/init/vendor-oplus-hardware-touch-V2-service.rc
+odm/lib/vendor.oplus.hardware.touch-V1-ndk_platform.so
+odm/lib/vendor.oplus.hardware.touch-V2-ndk_platform.so
+odm/lib64/vendor.oplus.hardware.touch-V1-ndk_platform.so
+odm/lib64/vendor.oplus.hardware.touch-V2-ndk_platform.so
 
 # Touch firmware
 odm/firmware/tp/19815/FW_S3908_SAMSUNG.img
@@ -5239,6 +5270,11 @@ odm/firmware/aw8697_weather_wind_RTP_142_213Hz.bin
 
 # Wi-Fi
 odm/bin/hw/vendor.oplus.hardware.wifi-aidl-service
+odm/bin/init.oplus.btChangePermission.sh
+odm/bin/init.oplus.wifi.sh
+odm/bin/init.vendor.wifi.autochmod.sh
+odm/bin/init.vendor.wifi.smart_antenna_switch.sh
+odm/bin/vendor.autochmod.sh
 odm/etc/init/vendor.oplus.hardware.wifi-aidl-service-qcom.rc
 system_ext/lib64/vendor.qti.hardware.wifi.keystore@1.0.so;MODULE_SUFFIX=_system_ext
 vendor/bin/hw/android.hardware.wifi@1.0-service
@@ -5379,6 +5415,8 @@ vendor/lib64/vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl.so
 
 # Miscellaneous
 odm/bin/hw/HbpCtrlClient
+odm/bin/hw/vendor.oplus.hardware.stability.oplus_project-V1-service
+odm/etc/init/vendor.oplus.hardware.stability.oplus_project-V1-service.rc
 odm/bin/hw/gauged
 odm/bin/hw/kpoc_log
 odm/bin/hw/mdm_feature

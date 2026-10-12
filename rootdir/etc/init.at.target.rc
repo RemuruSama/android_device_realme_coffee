@@ -180,17 +180,6 @@ service vendor.mdm_launcher /vendor/bin/sh /vendor/bin/init.mdm.sh
     class core
     oneshot
 
-#ifdef OPLUS_FEATURE_FINGERPRINT
-#//PengNan@BSP.FTM.Factory, 2019/01/21, add enterning vddmin,
-service fps_hal /odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service
-    # "class hal" causes a race condition on some devices due to files created
-    # in /data. As a workaround, postpone startup until later in boot once
-    # /data is mounted.
-    class late_start
-    user root
-    group root
-#endif
-
 on property:init.svc.vendor.per_mgr=running
     start vendor.per_proxy
 

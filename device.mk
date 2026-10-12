@@ -64,6 +64,8 @@ PRODUCT_ENABLE_UFFD_GC := true
 
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
+PRODUCT_PACKAGES += \
+    FrameworksResOssi
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
@@ -159,14 +161,10 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-V1-ndk_platform.so \
     android.hardware.light-V1-ndk_platform.so \
     android.hardware.power-V1-ndk_platform.so \
-    android.hardware.power.stats-V1-ndk_platform.so \
     android.hardware.security.keymint-V1-ndk_platform.so \
     android.hardware.security.secureclock-V1-ndk_platform.so \
     android.hardware.security.sharedsecret-V1-ndk_platform.so \
-    vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so \
-    vendor.oplus.hardware.performance-V2-ndk_platform.so \
-    vendor.oplus.hardware.touch-V2-ndk_platform.so \
-    vendor.oplus.hardware.touch-V2-ndk_platform.lib32.so
+    vendor.oplus.hardware.performance-V2-ndk_platform.so
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \

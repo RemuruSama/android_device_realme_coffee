@@ -84,34 +84,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor.oplus.hardware.touch-V2-ndk_platform.so",
-    device_specific: true,
-    installed_location: "lib64/vendor.oplus.hardware.touch-V2-ndk_platform.so",
-    symlink_target: "vendor.oplus.hardware.touch-V2-ndk.so",
-}
-
-install_symlink {
-    name: "vendor.oplus.hardware.touch-V2-ndk_platform.lib32.so",
-    device_specific: true,
-    installed_location: "lib/vendor.oplus.hardware.touch-V2-ndk_platform.so",
-    symlink_target: "vendor.oplus.hardware.touch-V2-ndk.so",
-}
-
-install_symlink {
-    name: "vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so",
-    device_specific: true,
-    installed_location: "lib64/vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so",
-    symlink_target: "vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk.so",
-}
-
-install_symlink {
-    name: "android.hardware.power.stats-V1-ndk_platform.so",
-    device_specific: true,
-    installed_location: "lib64/android.hardware.power.stats-V1-ndk_platform.so",
-    symlink_target: "android.hardware.power.stats-V1-ndk.so",
-}
-
-install_symlink {
     name: "vendor.oplus.hardware.performance-V2-ndk_platform.so",
     vendor: true,
     installed_location: "lib64/vendor.oplus.hardware.performance-V2-ndk_platform.so",
