@@ -110,3 +110,10 @@ install_symlink {
     installed_location: "lib64/android.hardware.power.stats-V1-ndk_platform.so",
     symlink_target: "android.hardware.power.stats-V1-ndk.so",
 }
+
+install_symlink {
+    name: "vendor.oplus.hardware.performance-V2-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/vendor.oplus.hardware.performance-V2-ndk_platform.so",
+    symlink_target: "vendor.oplus.hardware.performance-V2-ndk.so",
+}

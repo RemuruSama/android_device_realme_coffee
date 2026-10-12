@@ -164,6 +164,7 @@ PRODUCT_PACKAGES += \
     android.hardware.security.secureclock-V1-ndk_platform.so \
     android.hardware.security.sharedsecret-V1-ndk_platform.so \
     vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so \
+    vendor.oplus.hardware.performance-V2-ndk_platform.so \
     vendor.oplus.hardware.touch-V2-ndk_platform.so \
     vendor.oplus.hardware.touch-V2-ndk_platform.lib32.so
 
