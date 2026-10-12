@@ -8,11 +8,15 @@ DEVICE_PATH := device/oplus/ossi
 # A/B
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
-    product \
+    boot \
+    dtbo \
     odm \
+    product \
+    system \
     system_ext \
+    vbmeta \
     vendor \
-    system
+    vendor_boot
 BOARD_USES_RECOVERY_AS_BOOT := true
 
 # Architecture
