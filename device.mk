@@ -146,7 +146,26 @@ PRODUCT_PACKAGES += \
 # Wi-Fi
 PRODUCT_PACKAGES += \
     hostapd \
+    libwifi-hal-qcom \
     wpa_supplicant
+
+# Compatibility symlinks for prebuilt vendor binaries
+PRODUCT_PACKAGES += \
+    android.frameworks.stats-V1-ndk_platform.so \
+    android.hardware.biometrics.common-V1-ndk_platform.so \
+    android.hardware.biometrics.face-V1-ndk_platform.so \
+    android.hardware.biometrics.fingerprint-V1-ndk_platform.so \
+    android.hardware.common-V2-ndk_platform.so \
+    android.hardware.gnss-V1-ndk_platform.so \
+    android.hardware.light-V1-ndk_platform.so \
+    android.hardware.power-V1-ndk_platform.so \
+    android.hardware.power.stats-V1-ndk_platform.so \
+    android.hardware.security.keymint-V1-ndk_platform.so \
+    android.hardware.security.secureclock-V1-ndk_platform.so \
+    android.hardware.security.sharedsecret-V1-ndk_platform.so \
+    vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so \
+    vendor.oplus.hardware.touch-V2-ndk_platform.so \
+    vendor.oplus.hardware.touch-V2-ndk_platform.lib32.so
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \

@@ -5,3 +5,108 @@
 
 soong_namespace {
 }
+
+install_symlink {
+    name: "android.hardware.common-V2-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.common-V2-ndk_platform.so",
+    symlink_target: "android.hardware.common-V2-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.light-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.light-V1-ndk_platform.so",
+    symlink_target: "android.hardware.light-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.gnss-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.gnss-V1-ndk_platform.so",
+    symlink_target: "android.hardware.gnss-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.security.keymint-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.security.keymint-V1-ndk_platform.so",
+    symlink_target: "android.hardware.security.keymint-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.security.secureclock-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.security.secureclock-V1-ndk_platform.so",
+    symlink_target: "android.hardware.security.secureclock-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.security.sharedsecret-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.security.sharedsecret-V1-ndk_platform.so",
+    symlink_target: "android.hardware.security.sharedsecret-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.power-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.power-V1-ndk_platform.so",
+    symlink_target: "android.hardware.power-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.biometrics.fingerprint-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.biometrics.fingerprint-V1-ndk_platform.so",
+    symlink_target: "android.hardware.biometrics.fingerprint-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.biometrics.common-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.biometrics.common-V1-ndk_platform.so",
+    symlink_target: "android.hardware.biometrics.common-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.biometrics.face-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.hardware.biometrics.face-V1-ndk_platform.so",
+    symlink_target: "android.hardware.biometrics.face-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.frameworks.stats-V1-ndk_platform.so",
+    vendor: true,
+    installed_location: "lib64/android.frameworks.stats-V1-ndk_platform.so",
+    symlink_target: "android.frameworks.stats-V1-ndk.so",
+}
+
+install_symlink {
+    name: "vendor.oplus.hardware.touch-V2-ndk_platform.so",
+    device_specific: true,
+    installed_location: "lib64/vendor.oplus.hardware.touch-V2-ndk_platform.so",
+    symlink_target: "vendor.oplus.hardware.touch-V2-ndk.so",
+}
+
+install_symlink {
+    name: "vendor.oplus.hardware.touch-V2-ndk_platform.lib32.so",
+    device_specific: true,
+    installed_location: "lib/vendor.oplus.hardware.touch-V2-ndk_platform.so",
+    symlink_target: "vendor.oplus.hardware.touch-V2-ndk.so",
+}
+
+install_symlink {
+    name: "vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so",
+    device_specific: true,
+    installed_location: "lib64/vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so",
+    symlink_target: "vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk.so",
+}
+
+install_symlink {
+    name: "android.hardware.power.stats-V1-ndk_platform.so",
+    device_specific: true,
+    installed_location: "lib64/android.hardware.power.stats-V1-ndk_platform.so",
+    symlink_target: "android.hardware.power.stats-V1-ndk.so",
+}
