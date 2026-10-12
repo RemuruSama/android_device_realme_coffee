@@ -77,16 +77,16 @@ odm/lib/rfsa/adsp/libvdblurless_5.0.2_skel.so
 odm/lib/rfsa/adsp/libvdblurless_skel.so
 odm/lib/rfsa/adsp/libvdsuperphoto_skel.so
 odm/lib/rfsa/adsp/nlc.so
-vendor/lib/rfsa/adsp/bm2n31.bin
-vendor/lib/rfsa/adsp/bm2n32.bin
-vendor/lib/rfsa/adsp/bm2n33.bin
-vendor/lib/rfsa/adsp/bm2n34.bin
-vendor/lib/rfsa/adsp/bm2n35.bin
-vendor/lib/rfsa/adsp/bm2n36.bin
-vendor/lib/rfsa/adsp/bm2n37.bin
-vendor/lib/rfsa/adsp/bm2n54.bin
-vendor/lib/rfsa/adsp/bm2n55.bin
-vendor/lib/rfsa/adsp/bm2n56.bin
+vendor/lib/rfsa/adsp/bm2n31.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n32.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n33.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n34.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n35.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n36.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n37.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n54.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n55.bin;MAKE_COPY_RULE_ONLY
+vendor/lib/rfsa/adsp/bm2n56.bin;MAKE_COPY_RULE_ONLY
 vendor/lib/rfsa/adsp/libadsp_jpege_skel.so
 vendor/lib/rfsa/adsp/libapn_dsp_skel.so
 vendor/lib/rfsa/adsp/libbitml_nsp_skel.so
@@ -138,9 +138,9 @@ vendor/etc/init/android.hardware.atrace@1.0-service.rc
 vendor/etc/vintf/manifest/android.hardware.atrace@1.0-service.xml
 
 # Audio
-lib/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so
-lib64/vendor.oplus.hardware.binaural_record-V1-ndk.so
-lib64/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so
+system/lib/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so
+system/lib64/vendor.oplus.hardware.binaural_record-V1-ndk.so
+system/lib64/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so
 odm/lib/hw/audio.binaural_record.default.so
 odm/lib/hw/audio.virtual.default.so
 odm/lib/libbluetooth_audio_extend_factory_client.so
@@ -263,7 +263,7 @@ vendor/lib64/soundfx/libvolumelistener.so
 vendor/lib64/libvibrator.so
 
 # Audio configs
-etc/audio_effects.xml
+system/etc/audio_effects.xml
 odm/etc/audio_effects.xml
 odm/etc/mixer_paths.xml
 odm/etc/sound_trigger_mixer_paths.xml
@@ -368,7 +368,7 @@ vendor/lib64/libqti_vndfwk_detect_vendor.so
 vendor/lib64/libsoc_helper.so
 
 # Bluetooth (A2DP)
-lib64/vendor.qti.hardware.bluetooth.audio-V1-ndk.so
+system/lib64/vendor.qti.hardware.bluetooth.audio-V1-ndk.so
 system_ext/lib/com.qualcomm.qti.bluetooth_audio@1.0.so
 system_ext/lib64/com.qualcomm.qti.bluetooth_audio@1.0.so
 system_ext/lib64/vendor.qti.hardware.btconfigstore@1.0.so
@@ -416,11 +416,11 @@ vendor/etc/init/android.hardware.boot@1.2-service.rc
 vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml
 
 # Camera
-lib/vendor.oplus.hardware.cammidasservice@1.0.so
-lib/vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk.so
-lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so
-lib64/vendor.oplus.hardware.cammidasservice@1.0.so
-lib64/vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk.so
+system/lib/vendor.oplus.hardware.cammidasservice@1.0.so
+system/lib/vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk.so
+system/lib64/vendor.oplus.hardware.cammidasservice-V1-ndk.so
+system/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
+system/lib64/vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk.so
 odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service
 odm/bin/hw/virtualcameraprovider
 odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc
@@ -1945,8 +1945,8 @@ vendor/lib64/libfastcvdsp_stub.so
 vendor/lib64/libfastcvopt.so
 
 # CNE
-lib/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
-lib64/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
+system/lib/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
+system/lib64/vendor.qti.hardware.data.connectionaidl-V1-ndk.so
 system_ext/lib/com.quicinc.cne.api@1.0.so
 system_ext/lib/com.quicinc.cne.api@1.1.so
 system_ext/lib/com.quicinc.cne.constants@1.0.so
@@ -2193,9 +2193,9 @@ vendor/firmware/evass.mbn
 vendor/firmware/evass.mdt
 
 # Display
-lib/vendor.oplus.hardware.displaypanelfeature-V1-ndk.so
-lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so
-lib64/vendor.oplus.hardware.displaypanelfeature-V1-ndk.so
+system/lib/vendor.oplus.hardware.displaypanelfeature-V1-ndk.so
+system/lib64/vendor.oplus.hardware.displaycolorfeature-V1-ndk.so
+system/lib64/vendor.oplus.hardware.displaypanelfeature-V1-ndk.so
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature@1.0-service
 odm/etc/init/vendor.oplus.hardware.displaypanelfeature@1.0-service.rc
 odm/lib/libdpservice.so
@@ -2433,10 +2433,10 @@ vendor/lib64/vendor.qti.hardware.display.mapperextensions@1.2.so
 vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
 
 # Display (Pixelworks)
-lib64/vendor.pixelworks.hardware.display-V1-ndk.so
-lib64/vendor.pixelworks.hardware.display@1.2.so
-lib64/vendor.pixelworks.hardware.feature-V1-ndk.so
-lib64/vendor.pixelworks.hardware.feature@1.1.so
+system/lib64/vendor.pixelworks.hardware.display-V1-ndk.so
+system/lib64/vendor.pixelworks.hardware.display@1.2.so
+system/lib64/vendor.pixelworks.hardware.feature-V1-ndk.so
+system/lib64/vendor.pixelworks.hardware.feature@1.1.so
 system_ext/lib64/vendor.pixelworks.hardware.display@1.0.so
 system_ext/lib64/vendor.pixelworks.hardware.display@1.1.so
 system_ext/lib64/vendor.pixelworks.hardware.feature@1.0.so
@@ -2568,8 +2568,8 @@ vendor/gpu/kbc/unified_kbcs_64.bin
 vendor/gpu/kbc/unified_ksqs.bin
 
 # DPM
-lib/vendor.qti.diaghal-V1-ndk.so
-lib64/vendor.qti.diaghal-V1-ndk.so
+system/lib/vendor.qti.diaghal-V1-ndk.so
+system/lib64/vendor.qti.diaghal-V1-ndk.so
 system_ext/bin/dpmd
 system_ext/etc/dpm/dpm.conf
 system_ext/etc/init/dpmd.rc
@@ -2711,8 +2711,8 @@ vendor/lib64/libqfp-service.so
 vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
 
 # FM
-lib/vendor.qti.hardware.fm-V1-ndk.so
-lib64/vendor.qti.hardware.fm-V1-ndk.so
+system/lib/vendor.qti.hardware.fm-V1-ndk.so
+system/lib64/vendor.qti.hardware.fm-V1-ndk.so
 system_ext/lib/vendor.qti.hardware.fm@1.0.so
 system_ext/lib64/vendor.qti.hardware.fm@1.0.so
 vendor/lib/hw/vendor.qti.hardware.fm@1.0-impl.so
@@ -2867,27 +2867,27 @@ vendor/lib/hw/local_time.default.so
 vendor/lib64/hw/local_time.default.so
 
 # Media
-etc/seccomp_policy/mediacodec.policy
-lib/graphicbuffersource-aidl-ndk.so
-lib/libaconfig_storage_read_api_cc.so
-lib/libmedia_codeclist.so
-lib/libmedia_codeclist_capabilities.so
-lib/libstagefright_aidl_bufferpool2.so
-lib/libstagefright_bufferpool@2.0.1.so
-lib/libstagefright_codecbase.so
-lib/libstagefright_framecapture_utils.so
-lib/libstagefright_graphicbuffersource_aidl.so
-lib/libstagefright_surface_utils.so
-lib64/graphicbuffersource-aidl-ndk.so
-lib64/libaconfig_storage_read_api_cc.so
-lib64/libmedia_codeclist.so
-lib64/libmedia_codeclist_capabilities.so
-lib64/libstagefright_aidl_bufferpool2.so
-lib64/libstagefright_bufferpool@2.0.1.so
-lib64/libstagefright_codecbase.so
-lib64/libstagefright_framecapture_utils.so
-lib64/libstagefright_graphicbuffersource_aidl.so
-lib64/libstagefright_surface_utils.so
+system/etc/seccomp_policy/mediacodec.policy
+system/lib/graphicbuffersource-aidl-ndk.so
+system/lib/libaconfig_storage_read_api_cc.so
+system/lib/libmedia_codeclist.so
+system/lib/libmedia_codeclist_capabilities.so
+system/lib/libstagefright_aidl_bufferpool2.so
+system/lib/libstagefright_bufferpool@2.0.1.so
+system/lib/libstagefright_codecbase.so
+system/lib/libstagefright_framecapture_utils.so
+system/lib/libstagefright_graphicbuffersource_aidl.so
+system/lib/libstagefright_surface_utils.so
+system/lib64/graphicbuffersource-aidl-ndk.so
+system/lib64/libaconfig_storage_read_api_cc.so
+system/lib64/libmedia_codeclist.so
+system/lib64/libmedia_codeclist_capabilities.so
+system/lib64/libstagefright_aidl_bufferpool2.so
+system/lib64/libstagefright_bufferpool@2.0.1.so
+system/lib64/libstagefright_codecbase.so
+system/lib64/libstagefright_framecapture_utils.so
+system/lib64/libstagefright_graphicbuffersource_aidl.so
+system/lib64/libstagefright_surface_utils.so
 system_ext/lib/vendor.qti.hardware.vpp-V1-ndk.so
 system_ext/lib/vendor.qti.hardware.vpp@1.1.so
 system_ext/lib64/vendor.qti.hardware.vpp-V1-ndk.so
@@ -2930,7 +2930,7 @@ vendor/lib64/vendor.qti.hardware.vpp@1.3.so
 vendor/lib64/vendor.qti.hardware.vpp@2.0.so
 
 # Media (Dolby)
-etc/dolby_vision.cfg
+system/etc/dolby_vision.cfg
 odm/bin/hw/vendor.dolby_sp.hardware.dmssp@2.0-service
 odm/bin/hw/vendor.dolby_sp.media.c2@1.0-service
 odm/etc/dolby/multimedia_dolby_dax_default.xml
@@ -2983,8 +2983,8 @@ odm/lib64/libhta.so
 odm/lib64/libhta_hexagon_runtime_snpe.so
 
 # NFC
-lib/vendor.oplus.hardware.nfcExtns-V1-ndk.so
-lib64/vendor.oplus.hardware.nfcExtns-V1-ndk.so
+system/lib/vendor.oplus.hardware.nfcExtns-V1-ndk.so
+system/lib64/vendor.oplus.hardware.nfcExtns-V1-ndk.so
 odm/bin/hw/vendor.nxp.hardware.nfc@1.2-service
 odm/bin/hw/vendor.oplus.hardware.nfcExtns-service
 odm/bin/hw/vendor.oplus.hardware.nfc_aidl-service
@@ -3007,7 +3007,7 @@ odm/lib64/vendor.oplus.hardware.nfcExtns-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.nfc_aidl-V2-ndk_platform.so
 
 # NFC configs
-etc/libnfc-nci.conf
+system/etc/libnfc-nci.conf
 odm/etc/nfc/pnscr/libnfc-nxp-pnscr.conf
 odm/etc/nfc/pnscr/sn100u_bootup.pnscr
 odm/etc/nfc/pnscr/sn100u_ese_disableIso.pnscr
@@ -6205,7 +6205,7 @@ odm/lib64/libsharebuffer.so
 odm/lib64/libsharebuffer_impl.so
 odm/lib64/libskhynix_q2b_shared.so
 odm/lib64/libskyseg_image_3072p.so
-odm/lib64/libsn220u_fw.so
+odm/lib64/libsn220u_fw.so;MAKE_COPY_RULE_ONLY
 odm/lib64/libsnpe_dsp_domains_v2.so
 odm/lib64/libsnpe_dsp_domains_v3.so
 odm/lib64/libsnpe_loader.so
