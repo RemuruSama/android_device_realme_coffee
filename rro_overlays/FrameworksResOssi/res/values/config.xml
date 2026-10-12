@@ -6,4 +6,12 @@
 <resources>
     <!-- Whether device supports double tap to wake -->
     <bool name="config_supportDoubleTapWake">true</bool>
+
+    <!-- Default peak and standard refresh rates for 120Hz AMOLED display -->
+    <integer name="config_defaultPeakRefreshRate">120</integer>
+    <integer name="config_defaultRefreshRate">120</integer>
+
+    <!-- Camera punch-hole cutout coordinates -->
+    <string translatable="false" name="config_mainBuiltInDisplayCutout">M -58,0 L -58,112 L 58,112 L 58,0 Z</string>
+    <string translatable="false" name="config_mainBuiltInDisplayCutoutRectApproximation">@string/config_mainBuiltInDisplayCutout</string>
 </resources>
