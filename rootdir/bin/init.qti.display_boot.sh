@@ -30,7 +30,7 @@
 
 # Changes from Qualcomm Innovation Center are provided under the following license:
 #
-# Copyright (c) 2022-2023 Qualcomm Innovation Center, Inc. All rights reserved.
+# Copyright (c) 2022-2024 Qualcomm Innovation Center, Inc. All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without
 # modification, are permitted (subject to the limitations in the
@@ -70,7 +70,7 @@ else
 fi
 
 #Set default value for properties common to all targets
-#setprop vendor.display.supports_background_blur 1
+setprop vendor.display.supports_background_blur 1
 
 case "$target" in
     "taro")
@@ -87,17 +87,9 @@ case "$target" in
         setprop vendor.gralloc.use_dma_buf_heaps 1
         setprop vendor.display.enable_posted_start_dyn 2
         setprop vendor.display.enable_allow_idle_fallback 1
-        #Hao.Lin@MULTIMEDIA.DISPLAY, 2022.03.25, Disable perf_hint operation in high frame rate scenarios of gpu.
-        # setprop vendor.display.enable_perf_hint_large_comp_cycle 1
-        setprop vendor.display.enable_perf_hint_large_comp_cycle 0
+        setprop vendor.display.enable_perf_hint_large_comp_cycle 1
         setprop vendor.display.enable_rotator_ui 1
-        #Hanjinzhu@MULTIMEDIA.DISPLAY, 2021.09.22, Add for set enable_spec_fence to 0, because QCOM said it still has some error, enable it when it is table
-        setprop vendor.display.enable_spec_fence 0
-        #Hao.Lin@MULTIMEDIA.DISPLAY, 2021.12.14, Add to solve the problem of flickering desktop icons when playing youtube video split screen(case id:05582002).
-        setprop vendor.display.disable_sdr_dimming 1
-        #Hao.Lin@MULTIMEDIA.DISPLAY, 2022.01.17, Add for display disable_system_load_check, In multiple display use case, when there is GPU composition,
-        # request for CPU bump up to max frequency for such high loading scenario.
-        setprop vendor.display.disable_system_load_check 1
+        setprop vendor.display.enable_spec_fence 1
         setprop vendor.display.thermal.version 1
         setprop vendor.display.enable_rc_support 1
         setprop vendor.display.target.version 3
@@ -108,14 +100,9 @@ case "$target" in
         setprop vendor.gralloc.use_dma_buf_heaps 1
         setprop vendor.display.enable_posted_start_dyn 2
         setprop vendor.display.enable_allow_idle_fallback 1
-        #Hao.Lin@MULTIMEDIA.DISPLAY, 2022.03.25, Disable perf_hint operation in high frame rate scenarios of gpu.
-        #setprop vendor.display.enable_perf_hint_large_comp_cycle 1
-        setprop vendor.display.enable_perf_hint_large_comp_cycle 0
-        setprop vendor.display.disable_system_load_check 1
-        #Add to solve the problem of flickering desktop icons when playing youtube video split screen(case id:05582002).
-        setprop vendor.display.disable_sdr_dimming 1
+        setprop vendor.display.enable_perf_hint_large_comp_cycle 1
         setprop vendor.display.enable_rotator_ui 1
-        setprop vendor.display.enable_spec_fence 0
+        setprop vendor.display.enable_spec_fence 1
         setprop vendor.display.thermal.version 1
         setprop vendor.display.enable_rc_support 1
         setprop vendor.display.target.version 2
@@ -129,14 +116,9 @@ case "$target" in
         setprop vendor.gralloc.use_dma_buf_heaps 1
         setprop vendor.display.enable_posted_start_dyn 2
         setprop vendor.display.enable_allow_idle_fallback 1
-        #Hao.Lin@MULTIMEDIA.DISPLAY, 2022.03.25, Disable perf_hint operation in high frame rate scenarios of gpu.
-        #setprop vendor.display.enable_perf_hint_large_comp_cycle 1
-        setprop vendor.display.enable_perf_hint_large_comp_cycle 0
-        setprop vendor.display.disable_system_load_check 1
-        #Add to solve the problem of flickering desktop icons when playing youtube video split screen(case id:05582002).
-        setprop vendor.display.disable_sdr_dimming 1
+        setprop vendor.display.enable_perf_hint_large_comp_cycle 1
         setprop vendor.display.enable_rotator_ui 1
-        setprop vendor.display.enable_spec_fence 0
+        setprop vendor.display.enable_spec_fence 1
         setprop vendor.display.thermal.version 1
         setprop vendor.display.enable_rc_support 1
         setprop vendor.display.target.version 2
@@ -146,8 +128,12 @@ case "$target" in
     ;;
     "parrot")
     case "$soc_hwid" in
-        537 | 583 | 613)
+        537 | 583 | 613 | 631 | 633 | 634 | 638 | 663)
         # Set property for Parrot
+        # SOC ID for Gaming SKU with Modem is 633
+        # SOC ID for Gaming SKU without Modem is 634
+        # SOC ID for SM7435 P is 638
+        # SOC ID for Parrot PRO
         setprop vendor.gralloc.use_dma_buf_heaps 1
         setprop vendor.display.enable_posted_start_dyn 2
         setprop vendor.display.enable_allow_idle_fallback 1
@@ -161,13 +147,15 @@ case "$target" in
         setprop vendor.display.disable_mitigated_fps 1
         setprop vendor.display.secure_preview_buffer_format 420_sp
         setprop vendor.gralloc.secure_preview_buffer_format 420_sp
-        #setprop vendor.display.disable_non_wfd_vds 1
-        #setprop vendor.display.supports_background_blur 0
+        setprop vendor.display.disable_non_wfd_vds 1
+        setprop vendor.display.supports_background_blur 0
         ;;
-        568|602)
+        568|602|653|654)
         # Set property for Ravelin
         # SOC ID for Ravelin is 568
         # SOC ID for Ravelin APQ is 602
+        # SOC ID for SG_RAVELIN is 653
+        # SOC ID for SG_RAVELINP is 654
         setprop vendor.gralloc.use_dma_buf_heaps 1
         setprop vendor.display.enable_posted_start_dyn 2
         setprop vendor.display.enable_allow_idle_fallback 1
@@ -186,6 +174,9 @@ case "$target" in
         setprop vendor.display.disable_offline_rotator 0
         setprop vendor.display.disable_rotator_ubwc 1
         setprop vendor.display.supports_background_blur 0
+        if [ "$soc_hwid" -eq 653 ] || [ "$soc_hwid" -eq 654 ]; then
+            setprop vendor.display.enable_latch_media_content 1
+        fi
         ;;
         581|582)
         # Set property for Montague
