@@ -81,7 +81,7 @@ on post-fs
 #wuyuqing@NETWORK.DATA, 2021/08/18, Modify for fix power issue of FTM mode
     #write /dev/ipa 1
 #else
-    write /dev/kmsg "init.target.rc w dev ipa start£¬but actually not run it"
+    write /dev/kmsg "init.target.rc w dev ipa start, but actually not run it"
     #write /dev/ipa 1
     write /dev/kmsg "init.target.rc w dev ipa end"
 #endif /* OPLUS_FEATURE_PERFORMANCE */

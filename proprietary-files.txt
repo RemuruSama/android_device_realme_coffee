@@ -3270,6 +3270,7 @@ vendor/etc/pwr/VendorScenarioPowerOptFeature.xml
 vendor/etc/pwr/VideoPowerOptFeature.xml
 
 # QCC
+system_ext/bin/qccsyshal@1.2-service
 system_ext/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc
 system_ext/lib/libqcc_file_agent_sys.so
 system_ext/lib/vendor.qti.hardware.qccsyshal@1.0.so;MODULE_SUFFIX=_system_ext
@@ -3347,7 +3348,6 @@ product/lib/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so;MODULE_SUFFIX=_
 product/lib/vendor.qti.hardware.radio.qcrilhook@1.0.so;MODULE_SUFFIX=_product
 product/lib64/vendor.qti.hardware.radio.qcrilhook@1.0.so;MODULE_SUFFIX=_product
 system_ext/app/QtiTelephonyService/QtiTelephonyService.apk
-system_ext/etc/init/datafree.rc
 system_ext/lib/vendor.qti.hardware.radio.am@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/vendor.qti.hardware.radio.qtiradio@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/vendor.qti.hardware.radio.qtiradio@2.0.so;MODULE_SUFFIX=_system_ext
@@ -6063,7 +6063,6 @@ vendor/etc/default-permissions/com.qualcomm.qti.cne.xml
 vendor/etc/dpm_vndr/vendor.dpm.conf
 vendor/etc/init/imsdaemon.rc
 vendor/etc/init/init.embmssl_server.rc
-vendor/etc/init/init.qdmastats.rc
 vendor/etc/init/init.qti.display_boot.rc
 vendor/etc/init/init.qti.fm.rc
 vendor/etc/init/init.qti.media.rc
@@ -6155,7 +6154,6 @@ vendor/etc/card-defs.xml
 vendor/etc/charger_fw_fstab.qti
 vendor/etc/excluded-input-devices.xml
 vendor/etc/fstab-wlan.qcom
-vendor/etc/fstab.qcom
 vendor/etc/ftm_test_config_parrot-idp-sku1-snd-card
 vendor/etc/ftm_test_config_parrot-idp-snd-card
 vendor/etc/ftm_test_config_parrot-qrd-sku1-snd-card

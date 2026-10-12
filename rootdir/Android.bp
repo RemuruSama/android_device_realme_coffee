@@ -291,7 +291,7 @@ prebuilt_etc {
 
 // fstab
 prebuilt_etc {
-    name: "fstab.at.qcom",
-    src: "etc/fstab.at.qcom",
+    name: "fstab.qcom",
+    src: "etc/fstab.qcom",
     vendor: true,
 }
