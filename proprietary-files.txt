@@ -2789,7 +2789,6 @@ odm/lib64/libhta.so
 odm/lib64/libhta_hexagon_runtime_snpe.so
 
 # NFC
-odm/bin/nqnfcinfo
 system/lib/vendor.oplus.hardware.nfcExtns-V1-ndk.so
 system/lib64/vendor.oplus.hardware.nfcExtns-V1-ndk.so
 odm/bin/hw/vendor.nxp.hardware.nfc@1.2-service
