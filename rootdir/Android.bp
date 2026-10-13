@@ -199,34 +199,6 @@ sh_binary {
 
 // Init configuration files
 prebuilt_etc {
-    name: "init.at.qcom.rc",
-    src: "etc/init.at.qcom.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "init.at.target.rc",
-    src: "etc/init.at.target.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "init.oem_ftm.rc",
-    src: "etc/init.oem_ftm.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "init.qcom.factory.rc",
-    src: "etc/init.qcom.factory.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
     name: "init.qcom.rc",
     src: "etc/init.qcom.rc",
     sub_dir: "init/hw",
@@ -271,20 +243,6 @@ prebuilt_etc {
 prebuilt_etc {
     name: "init.wlan.target.rc",
     src: "etc/init.wlan.target.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "vendor.oem_ftm.rc",
-    src: "etc/vendor.oem_ftm.rc",
-    sub_dir: "init/hw",
-    vendor: true,
-}
-
-prebuilt_etc {
-    name: "vendor.oem_ftm_svc_disable.rc",
-    src: "etc/vendor.oem_ftm_svc_disable.rc",
     sub_dir: "init/hw",
     vendor: true,
 }

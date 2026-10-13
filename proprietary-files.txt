@@ -5409,7 +5409,6 @@ odm/bin/hw/HbpCtrlClient
 odm/bin/hw/vendor.oplus.hardware.stability.oplus_project-V1-service
 odm/etc/init/vendor.oplus.hardware.stability.oplus_project-V1-service.rc
 odm/bin/hw/gauged
-odm/bin/hw/kpoc_log
 odm/bin/hw/mdm_feature
 odm/bin/hw/subsys_daemon
 odm/bin/hw/vendor-oplus-hardware-engineer-V1-service
@@ -5458,8 +5457,6 @@ odm/etc/init/init.oppo.reserve.rc
 odm/etc/init/init.performance.rc
 odm/etc/init/init.touchDaemon.rc
 odm/etc/init/init.vendor.oplus.connectivity.rc
-odm/etc/init/init.vendor.soccp_logger_daemon.rc
-odm/etc/init/kpoc_log.rc
 odm/etc/init/mdm_feature.rc
 odm/etc/init/occe_create.rc
 odm/etc/init/ormsHalService-default.rc

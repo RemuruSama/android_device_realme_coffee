@@ -110,10 +110,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     fstab.qcom \
-    init.at.qcom.rc \
-    init.at.target.rc \
-    init.oem_ftm.rc \
-    init.qcom.factory.rc \
     init.qcom.rc \
     init.qcom.usb.rc \
     init.qti.kernel.rc \
@@ -121,8 +117,6 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     init.wlan.qcom.rc \
     init.wlan.target.rc \
-    vendor.oem_ftm.rc \
-    vendor.oem_ftm_svc_disable.rc \
     init.recovery.qcom.rc \
     ueventd.qcom.rc
 
