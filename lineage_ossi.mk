@@ -33,3 +33,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Filter out CAS HIDL service (using prebuilt lazy service)
 PRODUCT_PACKAGES_SHIPPING_API_LEVEL_33 := $(filter-out android.hardware.cas@1.2-service,$(PRODUCT_PACKAGES_SHIPPING_API_LEVEL_33))
 
+# Enable ADB debugging by default
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    persist.sys.usb.config=adb
+
+
