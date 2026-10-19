@@ -161,10 +161,10 @@ TARGET_REQUIRES_HIDL_CAS_HAL := false
 $(call soong_config_set,surfaceflinger,udfps_lib,//hardware/oplus:libudfps_extension.oplus)
 
 # LiveDisplay
-$(call soong_config_set,OPLUS_LINEAGE_LIVEDISPLAY_HAL,ENABLE_AF,true)
+$(call soong_config_set_bool,OPLUS_LINEAGE_LIVEDISPLAY_HAL,ENABLE_AF,true)
 
 # Touch
-$(call soong_config_set,OPLUS_LINEAGE_TOUCH_HAL,ENABLE_TG,true)
+$(call soong_config_set_bool,OPLUS_LINEAGE_TOUCH_HAL,ENABLE_TG,true)
 
 # Wi-Fi
 BOARD_WLAN_DEVICE := qcwcn
@@ -181,7 +181,6 @@ WIFI_FEATURE_HOSTAPD_11AX := true
 WIFI_FEATURE_SUPPLICANT_11AX := true
 
 # SEPolicy
-include hardware/qcom-caf/common/BoardConfigQcom.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include hardware/oplus/sepolicy/qti/SEPolicy.mk
 
