@@ -8,8 +8,6 @@ ro.bluetooth.library_name=libbluetooth_qti.so
 
 # Camera
 persist.vendor.camera.privapp.list=com.oneplus.camera,com.oppo.camera,com.oplus.engineercamera,com.oplus.camera
-vendor.camera.algo.jpeghwencode=0
-vendor.camera.aux.packagelist=android,com.oneplus.camera,com.oppo.camera,com.oplus.engineercamera,com.oplus.camera
 
 # CNE
 persist.vendor.cne.feature=1
@@ -177,7 +175,5 @@ ro.vendor.use_data_netmgrd=true
 security.perf_harden=1
 sys.qca1530=detect
 tango.debug=off
-vendor.mm.enable.qcom_parser=3966194
-vendor.swvdec.log.level=1
-vendor.vidc.debug.level=1
+
 

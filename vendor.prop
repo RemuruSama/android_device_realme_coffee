@@ -211,12 +211,6 @@ vendor.usb.use_gadget_hal=0
 wifi.aware.interface=wifi-aware0
 
 # Miscellaneous
-dalvik.vm.heapgrowthlimit=384m
-dalvik.vm.heapmaxfree=8m
-dalvik.vm.heapminfree=512k
-dalvik.vm.heapsize=512m
-dalvik.vm.heapstartsize=16m
-dalvik.vm.heaptargetutilization=0.75
 debug.c2.use_dmabufheaps=1
 debug.mdpcomp.logs=0
 external_storage.casefold.enabled=1
@@ -236,8 +230,13 @@ persist.vendor.rcs.singlereg.feature=1
 ro.af.client_heap_size_kbyte=7168
 ro.camera.enableCamera1MaxZsl=1
 ro.carrier=unknown
-ro.com.android.dataroaming=true
+ro.com.android.dataroaming=false
 ro.control_privapp_permissions=enforce
+vendor.camera.algo.jpeghwencode=0
+vendor.camera.aux.packagelist=android,com.oneplus.camera,com.oppo.camera,com.oplus.engineercamera,com.oplus.camera
+vendor.mm.enable.qcom_parser=3966194
+vendor.swvdec.log.level=1
+vendor.vidc.debug.level=1
 ro.crypto.metadata_init_delete_all_keys.enabled=true
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
 ro.hardware.keystore_desede=true

@@ -85,6 +85,79 @@ blob_fixups: blob_fixups_user_type = {
             rb'\s+interface vendor\.qti\.hardware\.wifi\.wifilearner@1\.0::IWifiStats wifiStats\r?\n',
             b'\n',
         ),
+    'odm/bin/hw/android.hardware.power.stats-impl.oplus': blob_fixup()
+        .replace_needed('android.hardware.power.stats-V1-ndk_platform.so', 'android.hardware.power.stats-V1-ndk.so'),
+    'odm/bin/hw/vendor-oplus-hardware-performance-V1-service': blob_fixup()
+        .replace_needed('vendor.oplus.hardware.performance-V2-ndk_platform.so', 'vendor.oplus.hardware.performance-V2-ndk.so'),
+    (
+        'odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service',
+        'vendor/bin/hw/android.hardware.biometrics.face@1.0-service.face',
+    ): blob_fixup()
+        .replace_needed('android.hardware.biometrics.face-V1-ndk_platform.so', 'android.hardware.biometrics.face-V1-ndk.so')
+        .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so'),
+    (
+        'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff',
+        'vendor/bin/hw/qfp-daemon',
+        'vendor/lib64/libqfp-service.so',
+    ): blob_fixup()
+        .replace_needed('android.hardware.biometrics.fingerprint-V1-ndk_platform.so', 'android.hardware.biometrics.fingerprint-V1-ndk.so')
+        .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so'),
+    (
+        'odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service',
+        'odm/bin/hw/vendor.oplus.hardware.gameopt-service',
+        'odm/lib64/liburcccore.so',
+        'vendor/lib/libmidasserviceintf_aidl.so',
+        'vendor/lib64/libmidasserviceintf_aidl.so',
+    ): blob_fixup()
+        .replace_needed('android.frameworks.stats-V1-ndk_platform.so', 'android.frameworks.stats-V1-ndk.so'),
+    (
+        'odm/lib/libAlgoProcess.so',
+        'odm/lib64/libAlgoProcess.so',
+    ): blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V2-ndk_platform.so', 'android.hardware.graphics.common-V2-ndk.so'),
+    (
+        'odm/lib/librkp_factory_extraction_tool.so',
+        'odm/lib64/librkp_factory_extraction_tool.so',
+    ): blob_fixup()
+        .replace_needed('android.hardware.security.keymint-V1-ndk_platform.so', 'android.hardware.security.keymint-V1-ndk.so'),
+    (
+        'vendor/bin/hw/android.hardware.gnss-aidl-service-qti',
+        'vendor/lib/hw/android.hardware.gnss-aidl-impl-qti.so',
+        'vendor/lib64/hw/android.hardware.gnss-aidl-impl-qti.so',
+        'vendor/lib64/libgarden.so',
+        'vendor/lib64/libgarden_haltests_e2e.so',
+    ): blob_fixup()
+        .replace_needed('android.hardware.gnss-V1-ndk_platform.so', 'android.hardware.gnss-V1-ndk.so'),
+    'vendor/bin/hw/android.hardware.power-service': blob_fixup()
+        .replace_needed('android.hardware.power-V1-ndk_platform.so', 'android.hardware.power-V1-ndk.so'),
+    (
+        'vendor/bin/hw/android.hardware.security.keymint-service-qti',
+        'vendor/lib/libqtikeymint.so',
+        'vendor/lib64/libqtikeymint.so',
+    ): blob_fixup()
+        .replace_needed('android.hardware.security.keymint-V1-ndk_platform.so', 'android.hardware.security.keymint-V1-ndk.so')
+        .replace_needed('android.hardware.security.secureclock-V1-ndk_platform.so', 'android.hardware.security.secureclock-V1-ndk.so')
+        .replace_needed('android.hardware.security.sharedsecret-V1-ndk_platform.so', 'android.hardware.security.sharedsecret-V1-ndk.so'),
+    'vendor/bin/hw/vendor.qti.hardware.lights.service': blob_fixup()
+        .replace_needed('android.hardware.light-V1-ndk_platform.so', 'android.hardware.light-V1-ndk.so'),
+    (
+        'vendor/bin/hw/vendor.qti.hardware.display.composer-service',
+        'vendor/lib/vendor.qti.hardware.display.config-V1-ndk_platform.so',
+        'vendor/lib/vendor.qti.hardware.display.config-V2-ndk_platform.so',
+        'vendor/lib/vendor.qti.hardware.display.config-V3-ndk_platform.so',
+        'vendor/lib/vendor.qti.hardware.display.config-V4-ndk_platform.so',
+        'vendor/lib/vendor.qti.hardware.display.config-V5-ndk_platform.so',
+        'vendor/lib/vendor.qti.hardware.display.config-V6-ndk_platform.so',
+        'vendor/lib/vendor.qti.hardware.display.config-V7-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V1-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V2-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V3-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V4-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V5-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V6-ndk_platform.so',
+        'vendor/lib64/vendor.qti.hardware.display.config-V7-ndk_platform.so',
+    ): blob_fixup()
+        .replace_needed('android.hardware.common-V2-ndk_platform.so', 'android.hardware.common-V2-ndk.so'),
 }
 
 lib_fixups: lib_fixups_user_type = {

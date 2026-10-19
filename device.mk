@@ -10,9 +10,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
 
 PRODUCT_PACKAGES += \
-    android.hardware.boot@1.2-impl \
-    android.hardware.boot@1.2-impl.recovery \
-    android.hardware.boot@1.2-service
+    android.hardware.boot-service.qti \
+    android.hardware.boot-service.qti.recovery
 
 PRODUCT_PACKAGES += \
     update_engine \
@@ -22,13 +21,13 @@ PRODUCT_PACKAGES += \
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
     POSTINSTALL_PATH_system=system/bin/otapreopt_script \
-    FILESYSTEM_TYPE_system=ext4 \
+    FILESYSTEM_TYPE_system=erofs \
     POSTINSTALL_OPTIONAL_system=true
 
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_vendor=true \
     POSTINSTALL_PATH_vendor=bin/checkpoint_gc \
-    FILESYSTEM_TYPE_vendor=ext4 \
+    FILESYSTEM_TYPE_vendor=erofs \
     POSTINSTALL_OPTIONAL_vendor=true
 
 PRODUCT_PACKAGES += \
@@ -57,6 +56,8 @@ PRODUCT_PACKAGES += \
 
 # NFC
 PRODUCT_PACKAGES += \
+    NfcNci \
+    Tag \
     nqnfcinfo
 
 # Kernel
@@ -113,7 +114,6 @@ PRODUCT_PACKAGES += \
     init.qcom.rc \
     init.qcom.usb.rc \
     init.qti.kernel.rc \
-    init.qti.ufs.rc \
     init.target.rc \
     init.wlan.qcom.rc \
     init.wlan.target.rc \
@@ -127,13 +127,21 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.atrace@1.0-service
 
-# Media
+# Doze
 PRODUCT_PACKAGES += \
-    android.hardware.media.omx@1.0-service
+    OplusDoze
+
+# LiveDisplay
+PRODUCT_PACKAGES += \
+    vendor.lineage.livedisplay-service.oplus
 
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors@2.1-service.multihal
+
+# Touch
+PRODUCT_PACKAGES += \
+    vendor.lineage.touch-service.oplus
 
 # Vibrator
 PRODUCT_PACKAGES += \
@@ -145,27 +153,16 @@ PRODUCT_PACKAGES += \
     libwifi-hal-qcom \
     wpa_supplicant
 
-# Compatibility symlinks for prebuilt vendor binaries
-PRODUCT_PACKAGES += \
-    android.frameworks.stats-V1-ndk_platform.so \
-    android.hardware.biometrics.common-V1-ndk_platform.so \
-    android.hardware.biometrics.face-V1-ndk_platform.so \
-    android.hardware.biometrics.fingerprint-V1-ndk_platform.so \
-    android.hardware.common-V2-ndk_platform.so \
-    android.hardware.gnss-V1-ndk_platform.so \
-    android.hardware.light-V1-ndk_platform.so \
-    android.hardware.power-V1-ndk_platform.so \
-    android.hardware.security.keymint-V1-ndk_platform.so \
-    android.hardware.security.secureclock-V1-ndk_platform.so \
-    android.hardware.security.sharedsecret-V1-ndk_platform.so \
-    vendor.oplus.hardware.performance-V2-ndk_platform.so
-
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/oplus \
+    hardware/qcom-caf/bootctrl \
     hardware/qcom-caf/wlan \
     hardware/qcom-caf/wlan/qcwcn
+
+# Inherit common Oplus QSSI overlays
+$(call inherit-product, hardware/oplus/overlay/qssi/qssi.mk)
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/oplus/ossi/ossi-vendor.mk)

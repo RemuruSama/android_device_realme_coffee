@@ -7,6 +7,7 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_ossi.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_ossi-user \
-    lineage_ossi-userdebug \
-    lineage_ossi-eng
+    lineage_ossi-bp4a-user \
+    lineage_ossi-bp4a-userdebug \
+    lineage_ossi-bp4a-eng
+

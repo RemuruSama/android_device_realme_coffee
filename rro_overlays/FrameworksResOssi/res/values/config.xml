@@ -14,4 +14,12 @@
     <!-- Camera punch-hole cutout coordinates -->
     <string translatable="false" name="config_mainBuiltInDisplayCutout">M -58,0 L -58,112 L 58,112 L 58,0 Z</string>
     <string translatable="false" name="config_mainBuiltInDisplayCutoutRectApproximation">@string/config_mainBuiltInDisplayCutout</string>
+
+    <!-- Status bar dimensions matching punch-hole cutout -->
+    <dimen name="status_bar_height_portrait">112px</dimen>
+    <dimen name="status_bar_height_landscape">112px</dimen>
+    <dimen name="rounded_corner_radius">20dp</dimen>
+
+    <!-- Whether the device supports always on display -->
+    <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
 </resources>
