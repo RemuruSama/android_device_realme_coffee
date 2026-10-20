@@ -241,6 +241,9 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/libportrait_repair_symbols_ppl3_ocl.so',
     ): blob_fixup()
         .fix_soname(),
+    'odm/lib/libVDBlurlessAPI_v2.so': blob_fixup()
+        .clear_symbol_version('remote_register_buf')
+        .clear_symbol_version('remote_register_buf_attr'),
 }
 
 lib_fixups: lib_fixups_user_type = {
