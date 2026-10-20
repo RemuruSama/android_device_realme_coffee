@@ -173,6 +173,7 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib/librkp_factory_extraction_tool.so',
         'odm/lib64/librkp_factory_extraction_tool.so',
     ): blob_fixup()
+        .add_needed('android.hardware.security.rkp-V3-ndk.so')
         .replace_needed('android.hardware.security.keymint-V1-ndk_platform.so', 'android.hardware.security.keymint-V1-ndk.so'),
     (
         'vendor/bin/hw/android.hardware.gnss-aidl-service-qti',
