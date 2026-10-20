@@ -37,13 +37,6 @@ PRODUCT_PACKAGES += \
 # API levels
 PRODUCT_SHIPPING_API_LEVEL := 33
 
-# CAS
-TARGET_REQUIRES_HIDL_CAS_HAL := false
-PRODUCT_PACKAGES := $(filter-out android.hardware.cas@1.2-service,$(PRODUCT_PACKAGES))
-PRODUCT_PACKAGES_SHIPPING_API_LEVEL_33 := $(filter-out android.hardware.cas@1.2-service,$(PRODUCT_PACKAGES_SHIPPING_API_LEVEL_33))
-PRODUCT_PACKAGES += \
-    android.hardware.cas@1.2-service-lazy
-
 # fastbootd
 PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl-mock \
