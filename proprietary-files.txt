@@ -682,7 +682,7 @@ vendor/lib/libmmcamera_lut2d.so
 vendor/lib/libmmcamera_mfnr.so
 vendor/lib/libmmcamera_mfnr_t4.so
 vendor/lib/libmmcamera_pdpc.so
-vendor/lib/libmorpho_video_stabilizer.so
+vendor/lib/libmorpho_video_stabilizer.so;DISABLE_CHECKELF
 vendor/lib/libolc_vnd.so
 vendor/lib/libopencv.so
 vendor/lib/libopencv3a.so
@@ -879,7 +879,7 @@ vendor/lib64/libmmcamera_lut2d.so
 vendor/lib64/libmmcamera_mfnr.so
 vendor/lib64/libmmcamera_mfnr_t4.so
 vendor/lib64/libmmcamera_pdpc.so
-vendor/lib64/libmorpho_video_stabilizer.so
+vendor/lib64/libmorpho_video_stabilizer.so;DISABLE_CHECKELF
 vendor/lib64/libolc_vnd.so
 vendor/lib64/libopencv.so
 vendor/lib64/libopencv3a.so
@@ -5612,7 +5612,7 @@ odm/lib/libAncHumBokehPost.so
 odm/lib/libAncHumVideoBase.so
 odm/lib/libAncHumanDoubleExposure.so
 odm/lib/libAncHumanRetain.so
-odm/lib/libAncHumanSegFigureFusion.so
+odm/lib/libAncHumanSegFigureFusion.so;DISABLE_CHECKELF
 odm/lib/libBokehPre.so
 odm/lib/libCOppLceTonemapAPI.so
 odm/lib/libColorMark.so
@@ -5620,7 +5620,7 @@ odm/lib/libDeVIS.so
 odm/lib/libEIS.so
 odm/lib/libFaceBeautyCap.so
 odm/lib/libFaceBeautyPre.so
-odm/lib/libOGLManager.so
+odm/lib/libOGLManager.so;DISABLE_CHECKELF
 odm/lib/libPerfectlyClearCruxOpt.so
 odm/lib/libPlatformValidatorShared.so
 odm/lib/libPreviewDecisionOld.so
@@ -5758,7 +5758,7 @@ odm/lib64/libAncHumBokehPost.so
 odm/lib64/libAncHumVideoBase.so
 odm/lib64/libAncHumanDoubleExposure.so
 odm/lib64/libAncHumanRetain.so
-odm/lib64/libAncHumanSegFigureFusion.so
+odm/lib64/libAncHumanSegFigureFusion.so;DISABLE_CHECKELF
 odm/lib64/libAncSegBaseSdk.so
 odm/lib64/libAncSegmentSdk.so
 odm/lib64/libAutoFocusCrop.so
@@ -5776,13 +5776,13 @@ odm/lib64/libFaceBeautyPICap.so
 odm/lib64/libFaceBeautyPre.so
 odm/lib64/libFaceDistortionCorrection.so
 odm/lib64/libFilterWrapper.so
-odm/lib64/libHIS.so
+odm/lib64/libHIS.so;DISABLE_CHECKELF
 odm/lib64/libImageWarpMask.so
 odm/lib64/libNamaWrapper.so
-odm/lib64/libOGLManager.so
+odm/lib64/libOGLManager.so;DISABLE_CHECKELF
 odm/lib64/libOPAlgoCamAIBeautyBodyDetection.so
 odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so
-odm/lib64/libOPAlgoCamFaceBeautyCap.so
+odm/lib64/libOPAlgoCamFaceBeautyCap.so;DISABLE_CHECKELF
 odm/lib64/libOPAlgoCamSinglePortrait.so
 odm/lib64/libOPLUS_SCPortrait.so
 odm/lib64/libOplusSecurity.so
