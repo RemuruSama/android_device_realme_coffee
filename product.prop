@@ -39,7 +39,6 @@ ro.af.client_heap_size_kbyte=7168
 ro.appsearch.feature.enable_isolated_storage=
 ro.oplus.image.product.version=.0949f383
 ro.product.build.16k_page.enabled=false
-ro.product.build.version.sdk_full=36.0
 ro.product.cpu.pagesize.max=4096
 ro.product.page_size=4096
 
