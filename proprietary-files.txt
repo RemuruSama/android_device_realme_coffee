@@ -2420,14 +2420,14 @@ system_ext/etc/dpm/dpm.conf
 system_ext/etc/init/dpmd.rc
 system_ext/lib/com.qualcomm.qti.dpm.api@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/libdiag_system.so
-system_ext/lib/libdpmframework.so
+system_ext/lib/libdpmframework.so;DISABLE_CHECKELF
 system_ext/lib/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/vendor.qti.hardware.dpmaidlservice-V1-ndk.so
 system_ext/lib/vendor.qti.hardware.dpmservice@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/vendor.qti.hardware.dpmservice@1.1.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/com.qualcomm.qti.dpm.api@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/libdiag_system.so
-system_ext/lib64/libdpmframework.so
+system_ext/lib64/libdpmframework.so;DISABLE_CHECKELF
 system_ext/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/vendor.qti.hardware.dpmaidlservice-V1-ndk.so
 system_ext/lib64/vendor.qti.hardware.dpmservice@1.0.so;MODULE_SUFFIX=_system_ext
@@ -6469,7 +6469,7 @@ vendor/lib/libwvhidl.so
 vendor/lib/qcril_client.so
 vendor/lib/vendor.libdpmctmgr.so
 vendor/lib/vendor.libdpmfdmgr.so
-vendor/lib/vendor.libdpmframework.so
+vendor/lib/vendor.libdpmframework.so;DISABLE_CHECKELF
 vendor/lib/vendor.libdpmtcm.so
 vendor/lib/vendor.libmwqemiptablemgr.so
 vendor/lib/vendor.qti.hardware.AGMIPC@1.0-impl.so
@@ -6719,7 +6719,7 @@ vendor/lib64/libwvhidl.so
 vendor/lib64/qcril_client.so
 vendor/lib64/vendor.libdpmctmgr.so
 vendor/lib64/vendor.libdpmfdmgr.so
-vendor/lib64/vendor.libdpmframework.so
+vendor/lib64/vendor.libdpmframework.so;DISABLE_CHECKELF
 vendor/lib64/vendor.libdpmtcm.so
 vendor/lib64/vendor.libmwqemiptablemgr.so
 vendor/lib64/vendor.qti.hardware.AGMIPC@1.0-impl.so
