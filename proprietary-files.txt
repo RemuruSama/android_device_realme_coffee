@@ -2790,14 +2790,14 @@ odm/etc/init/vendor.nxp.hardware.nfc@1.2-service.rc
 odm/etc/init/vendor.oplus.hardware.nfcExtns-service.rc
 odm/etc/init/vendor.oplus.hardware.nfc_aidl-service.rc
 odm/lib/libpnscr2_aidl.so
-odm/lib/nfc_nci.nqx.default.hw.so
+odm/lib/nfc_nci.nqx.default.hw.so;DISABLE_CHECKELF
 odm/lib/vendor.nxp.hardware.nfc@1.0.so
 odm/lib/vendor.nxp.hardware.nfc@1.1.so
 odm/lib/vendor.nxp.hardware.nfc@2.0.so
 odm/lib/vendor.oplus.hardware.nfcExtns-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.nfc_aidl-V2-ndk_platform.so
 odm/lib64/libpnscr2_aidl.so
-odm/lib64/nfc_nci.nqx.default.hw.so
+odm/lib64/nfc_nci.nqx.default.hw.so;DISABLE_CHECKELF
 odm/lib64/vendor.nxp.hardware.nfc@1.0.so
 odm/lib64/vendor.nxp.hardware.nfc@1.1.so
 odm/lib64/vendor.nxp.hardware.nfc@2.0.so
