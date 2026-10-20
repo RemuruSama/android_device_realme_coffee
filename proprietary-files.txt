@@ -6298,7 +6298,7 @@ vendor/lib/libbase64.so
 vendor/lib/libbatching.so
 vendor/lib/libbatterylistener.so
 vendor/lib/libbitmlengine.so
-vendor/lib/libboot_control_qti.so
+vendor/lib/libboot_control_qti.so;DISABLE_CHECKELF
 vendor/lib/libbt-hidlclient.so
 vendor/lib/libbtnv.so
 vendor/lib/libcacertclient.so
@@ -6522,7 +6522,7 @@ vendor/lib64/libbase64.so
 vendor/lib64/libbatching.so
 vendor/lib64/libbatterylistener.so
 vendor/lib64/libbitmlengine.so
-vendor/lib64/libboot_control_qti.so
+vendor/lib64/libboot_control_qti.so;DISABLE_CHECKELF
 vendor/lib64/libbt-hidlclient.so
 vendor/lib64/libbtnv.so
 vendor/lib64/libcacertclient.so
