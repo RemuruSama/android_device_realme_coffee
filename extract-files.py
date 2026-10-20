@@ -223,6 +223,24 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/libyuv2.so',
     ): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
+    (
+        'odm/lib/libVDBlurless.so',
+        'odm/lib/libVDSuperPhotoAPI.so',
+        'odm/lib/libancbase_rt_fusion.so',
+        'odm/lib64/aiframe/libaiboost_qnn_external_delegate.so',
+        'odm/lib64/libImageWarpMask.so',
+        'odm/lib64/libOPLUS_SCPortrait.so',
+        'odm/lib64/libSnpeHta.so',
+        'odm/lib64/libVDBlurless.so',
+        'odm/lib64/libVDSuperPhotoAPI.so',
+        'odm/lib64/libancbase_rt_fusion.so',
+        'odm/lib64/libarcsoft_long_exposure_capture.so',
+        'odm/lib64/libarcsoft_long_exposure_preview.so',
+        'odm/lib64/libarcsoft_turbo_fusion_raw_grf.so',
+        'odm/lib64/libarcsoft_videoautozoom.so',
+        'odm/lib64/libportrait_repair_symbols_ppl3_ocl.so',
+    ): blob_fixup()
+        .fix_soname(),
 }
 
 lib_fixups: lib_fixups_user_type = {
