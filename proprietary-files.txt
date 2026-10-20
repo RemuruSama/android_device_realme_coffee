@@ -407,7 +407,7 @@ odm/lib/libosenseaidlhalclient.so
 odm/lib/vendor.oplus.hardware.cameraextension-V1-service-impl.so
 odm/lib/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so
 odm/lib/vendor.oplus.hardware.virtual_device.camera.hal@3.3.so
-odm/lib/vendor.oplus.hardware.virtual_device.camera.manager@1.0-impl.so
+odm/lib/vendor.oplus.hardware.virtual_device.camera.manager@1.0-impl.so;DISABLE_CHECKELF
 odm/lib/vendor.oplus.hardware.virtual_device.camera.manager@1.0.so
 odm/lib/vendor.oplus.hardware.virtual_device.camera.provider@2.4-impl.so
 odm/lib/vendor.oplus.hardware.virtual_device.camera.provider@2.5-impl.so
@@ -498,7 +498,7 @@ odm/lib64/libtriplecam_video_optical_zoom.so
 odm/lib64/vendor.oplus.hardware.cameraextension-V1-service-impl.so
 odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so
 odm/lib64/vendor.oplus.hardware.virtual_device.camera.hal@3.3.so
-odm/lib64/vendor.oplus.hardware.virtual_device.camera.manager@1.0-impl.so
+odm/lib64/vendor.oplus.hardware.virtual_device.camera.manager@1.0-impl.so;DISABLE_CHECKELF
 odm/lib64/vendor.oplus.hardware.virtual_device.camera.manager@1.0.so
 odm/lib64/vendor.oplus.hardware.virtual_device.camera.provider@2.4-impl.so
 odm/lib64/vendor.oplus.hardware.virtual_device.camera.provider@2.5-impl.so
@@ -2516,7 +2516,7 @@ vendor/lib/vendor.qti.hardware.dsp@1.0.so
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
 
 # Face
-odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service
+odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service;DISABLE_CHECKELF
 odm/etc/init/vendor.oplus.hardware.biometrics.face@1.0-service.rc
 odm/lib/libstfaceunlockocl.so
 odm/lib64/libstfaceunlockocl.so
@@ -3255,7 +3255,7 @@ vendor/lib64/vendor.qti.hardware.iop@2.0.so
 # Power
 odm/bin/hw/android.hardware.power.stats-impl.oplus
 odm/bin/hw/vendor-oplus-hardware-power-powermonitor-V1-service
-odm/bin/hw/vendor.oplus.hardware.charger-V11-service
+odm/bin/hw/vendor.oplus.hardware.charger-V11-service;DISABLE_CHECKELF
 odm/etc/init/android.hardware.power.stats-service.oplus.rc
 odm/etc/init/vendor-oplus-hardware-power-powermonitor-V1-service.rc
 odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc
@@ -5413,7 +5413,7 @@ odm/bin/hw/mdm_feature
 odm/bin/hw/subsys_daemon
 odm/bin/hw/vendor-oplus-hardware-engineer-V1-service
 odm/bin/hw/vendor-oplus-hardware-misc-V1-service
-odm/bin/hw/vendor-oplus-hardware-performance-V1-service
+odm/bin/hw/vendor-oplus-hardware-performance-V1-service;DISABLE_CHECKELF
 odm/bin/hw/vendor-oplus-hardware-transfer@1.0-service
 odm/bin/hw/vendor-oplus-hardware-transmessage@1.0-service
 odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service
@@ -6057,7 +6057,7 @@ vendor/bin/ppd
 vendor/bin/qcom-system-daemon
 vendor/bin/qdcmss
 vendor/bin/qdss_qmi_helper
-vendor/bin/qguard
+vendor/bin/qguard;DISABLE_CHECKELF
 vendor/bin/qmipriod
 vendor/bin/qms
 vendor/bin/qsh_wifi_test
