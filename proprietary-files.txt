@@ -5605,7 +5605,7 @@ odm/lib/jcos_nq_client.so
 odm/lib/lib-virtual-modem-protos.so
 odm/lib/lib2DSlender.so
 odm/lib/libAlgoInterface.so
-odm/lib/libAlgoProcess.so
+odm/lib/libAlgoProcess.so;DISABLE_CHECKELF
 odm/lib/libAncFilter.so
 odm/lib/libAncHumBokeh.so
 odm/lib/libAncHumBokehPost.so
@@ -5751,7 +5751,7 @@ odm/lib64/lib-virtual-modem-protos.so
 odm/lib64/lib2DSlender.so
 odm/lib64/lib3d_photo.so
 odm/lib64/libAlgoInterface.so
-odm/lib64/libAlgoProcess.so
+odm/lib64/libAlgoProcess.so;DISABLE_CHECKELF
 odm/lib64/libAncFilter.so
 odm/lib64/libAncHumBokeh.so
 odm/lib64/libAncHumBokehPost.so

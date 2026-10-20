@@ -230,6 +230,7 @@ lib_fixups: lib_fixups_user_type = {
     libs_ndk_platform: lib_fixup_vendor,
     'libwifi-hal-qcom': lib_fixup_wifi,
     (
+        'android.hardware.graphics.common-V2-ndk',
         'android.hardware.graphics.common-V2-ndk_platform',
         'android.media.audio.common.types-V2-cpp',
         'libmdnssd',
