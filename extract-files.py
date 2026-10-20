@@ -55,6 +55,9 @@ libs_ndk_platform = (
 def lib_fixup_vendor(lib: str, partition: str, *args, **kwargs):
     return lib.removesuffix('_platform')
 
+def lib_fixup_wifi(lib: str, partition: str, *args, **kwargs):
+    return '//hardware/qcom-caf/wlan/qcwcn:libwifi-hal-qcom'
+
 blob_fixups: blob_fixups_user_type = {
     'odm/etc/binaural_record_algo_coeffs.xml': blob_fixup()
         .binary_regex_replace(
@@ -215,6 +218,7 @@ blob_fixups: blob_fixups_user_type = {
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     libs_ndk_platform: lib_fixup_vendor,
+    'libwifi-hal-qcom': lib_fixup_wifi,
     (
         'android.hardware.graphics.common-V2-ndk',
         'android.hardware.graphics.common-V2-ndk_platform',
