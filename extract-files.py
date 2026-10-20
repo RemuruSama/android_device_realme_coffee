@@ -213,6 +213,16 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/vendor.qti.hardware.display.config-V7-ndk_platform.so',
     ): blob_fixup()
         .replace_needed('android.hardware.common-V2-ndk_platform.so', 'android.hardware.common-V2-ndk.so'),
+    (
+        'odm/lib/libCOppLceTonemapAPI.so',
+        'odm/lib64/libCOppLceTonemapAPI.so',
+        'odm/lib64/libColorMark.so',
+        'odm/lib64/libSuperRaw.so',
+        'odm/lib64/libYTCommon.so',
+        'odm/lib64/libaps_frame_registration.so',
+        'odm/lib64/libyuv2.so',
+    ): blob_fixup()
+        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
 }
 
 lib_fixups: lib_fixups_user_type = {
@@ -220,11 +230,9 @@ lib_fixups: lib_fixups_user_type = {
     libs_ndk_platform: lib_fixup_vendor,
     'libwifi-hal-qcom': lib_fixup_wifi,
     (
-        'android.hardware.graphics.common-V2-ndk',
         'android.hardware.graphics.common-V2-ndk_platform',
         'android.media.audio.common.types-V2-cpp',
         'libmdnssd',
-        'libstdc++',
     ): lib_fixup_remove,
 }
 
