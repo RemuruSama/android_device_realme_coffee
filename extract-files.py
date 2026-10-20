@@ -105,11 +105,62 @@ blob_fixups: blob_fixups_user_type = {
     (
         'odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service',
         'odm/bin/hw/vendor.oplus.hardware.gameopt-service',
-        'odm/lib64/liburcccore.so',
         'vendor/lib/libmidasserviceintf_aidl.so',
         'vendor/lib64/libmidasserviceintf_aidl.so',
     ): blob_fixup()
         .replace_needed('android.frameworks.stats-V1-ndk_platform.so', 'android.frameworks.stats-V1-ndk.so'),
+    (
+        'odm/bin/hw/HbpCtrlClient',
+        'odm/bin/hw/vendor-oplus-hardware-touch-V2-service',
+        'odm/bin/touchDaemon',
+        'odm/bin/touchHidlTest',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.touch-V2-ndk_platform.so', 'vendor.oplus.hardware.touch-V2-ndk.so'),
+    (
+        'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service',
+        'odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so', 'vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk.so'),
+    (
+        'odm/lib/libGaiaClient_vnd.so',
+        'odm/lib64/libGaiaClient_vnd.so',
+        'vendor/lib/libolc_vnd.so',
+        'vendor/lib64/libolc_vnd.so',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.olc2-V2-ndk_platform.so', 'vendor.oplus.hardware.olc2-V2-ndk.so'),
+    (
+        'odm/lib/libdmtp.so',
+        'odm/lib/libdmtpclient.so',
+        'odm/lib64/libdmtp.so',
+        'odm/lib64/libdmtpclient.so',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.communicationcenter-V2-ndk_platform.so', 'vendor.oplus.hardware.communicationcenter-V2-ndk.so'),
+    (
+        'odm/lib/libuahcore.so',
+        'odm/lib64/libuahcore.so',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.urcc-V1-ndk_platform.so', 'vendor.oplus.hardware.urcc-V1-ndk.so'),
+    'odm/lib64/liburcccore.so': blob_fixup()
+        .replace_needed('android.frameworks.stats-V1-ndk_platform.so', 'android.frameworks.stats-V1-ndk.so')
+        .replace_needed('vendor.oplus.hardware.urcc-V1-ndk_platform.so', 'vendor.oplus.hardware.urcc-V1-ndk.so'),
+    (
+        'odm/lib64/libqti-radio-service.so',
+        'odm/lib64/libradio-service.so',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.subsys-V5-ndk_platform.so', 'vendor.oplus.hardware.subsys-V5-ndk.so')
+        .replace_needed('vendor.oplus.hardware.subsys_radio-V9-ndk_platform.so', 'vendor.oplus.hardware.subsys_radio-V9-ndk.so'),
+    (
+        'odm/lib64/libqti-subsys-service.so',
+        'odm/lib64/libsubsys-service.so',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.subsys-V5-ndk_platform.so', 'vendor.oplus.hardware.subsys-V5-ndk.so'),
+    (
+        'vendor/lib/libqcrilNr.so',
+        'vendor/lib64/libqcrilNr.so',
+    ): blob_fixup()
+        .replace_needed('vendor.oplus.hardware.appradioaidl-V1-ndk_platform.so', 'vendor.oplus.hardware.appradioaidl-V1-ndk.so')
+        .replace_needed('vendor.oplus.hardware.communicationcenter-V2-ndk_platform.so', 'vendor.oplus.hardware.communicationcenter-V2-ndk.so')
+        .replace_needed('vendor.oplus.hardware.ims-V1-ndk_platform.so', 'vendor.oplus.hardware.ims-V1-ndk.so'),
     (
         'odm/lib/libAlgoProcess.so',
         'odm/lib64/libAlgoProcess.so',
