@@ -2573,8 +2573,6 @@ vendor/lib/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
 vendor/lib/hw/android.hardware.boot@1.0-impl-1.2-qti.so
 vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2-qti.so
-vendor/lib/hw/android.hardware.health@2.0-impl-2.1-qti.so
-vendor/lib64/hw/android.hardware.health@2.0-impl-2.1-qti.so
 
 # GNSS
 vendor/bin/hw/android.hardware.gnss-aidl-service-qti
