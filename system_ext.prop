@@ -138,7 +138,6 @@ ro.build.version.module.sub_api=1
 ro.build.version.oplus.api=37
 ro.build.version.oplus.sub_api=34
 ro.com.android.dataroaming=false
-ro.config.isolated_compilation_enabled=true
 ro.dumpenvironment.time=10000
 ro.hardware.uwb_uci=SR100
 ro.logd.flowctrl.method=1

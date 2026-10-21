@@ -142,6 +142,8 @@ on boot
     chown system /sys/devices/system/cpu/hyp_core_ctl/hcc_min_freq
     #USB controller configuration
     setprop vendor.usb.controller a600000.dwc3
+    setprop sys.usb.controller a600000.dwc3
+    write /sys/bus/platform/devices/a600000.ssusb/mode peripheral
 
     # Touchpanel / DT2W
     chown system system /proc/touchpanel/double_tap_enable

@@ -13,6 +13,9 @@ $(call inherit-product, device/oplus/ossi/device.mk)
 # Inherit Dalvik heap configuration
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
+# Enable insecure ADB during bringup/debugging
+WITH_ADB_INSECURE := true
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
@@ -31,6 +34,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Enable ADB debugging by default
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     persist.sys.usb.config=adb \
+    ro.adb.secure=0 \
     ro.adb.secure.recovery=0
 
 

@@ -46,7 +46,6 @@ BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
     androidboot.memcg=1 \
     androidboot.usbcontroller=a600000.dwc3 \
-    androidboot.init_fatal_panic=true \
     androidboot.init_fatal_reboot_target=recovery \
     androidboot.first_stage_console=2 \
     androidboot.selinux=permissive
@@ -99,6 +98,7 @@ BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := \
 BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 13954449408
 
 BOARD_SYSTEMIMAGE_FILE_SYSTEM_TYPE := erofs
+BOARD_USES_METADATA_PARTITION := true
 
 BOARD_USES_VENDORIMAGE := true
 BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := erofs
