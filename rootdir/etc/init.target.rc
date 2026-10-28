@@ -66,8 +66,11 @@ on fs
     #endif
     chown root system /mnt/vendor/persist
     chmod 0771 /mnt/vendor/persist
-    restorecon_recursive /mnt/vendor/persist
     mkdir /mnt/vendor/persist/data 0700 system system
+    mkdir /mnt/vendor/persist/sensors 0775 system system
+    mkdir /mnt/vendor/persist/sensors/registry 0775 system system
+    mkdir /mnt/vendor/persist/sensors/registry/registry 0775 system system
+    restorecon_recursive /mnt/vendor/persist
 
 on fs && property:ro.boot.product.vendor.sku=taro
     mkdir /mnt/vendor/spunvm 0660 system system

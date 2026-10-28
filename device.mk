@@ -185,6 +185,12 @@ PRODUCT_PACKAGES += \
     libwifi-hal-qcom \
     wpa_supplicant
 
+# Mount points
+PRODUCT_PACKAGES += \
+    vendor_bt_firmware_mountpoint \
+    vendor_dsp_mountpoint \
+    vendor_firmware_mnt_mountpoint
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
