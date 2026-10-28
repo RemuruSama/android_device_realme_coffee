@@ -189,7 +189,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     vendor_bt_firmware_mountpoint \
     vendor_dsp_mountpoint \
-    vendor_firmware_mnt_mountpoint
+    vendor_firmware_mnt_mountpoint \
+    boot_debugger.sh
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
