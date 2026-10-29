@@ -84,13 +84,6 @@ install_symlink {
     symlink_target: "/data/vendor/olog",
 }
 
-install_symlink {
-    name: "vendor_modules_5_4_gki_symlink",
-    vendor: true,
-    installed_location: "lib/modules/5.4-gki",
-    symlink_target: "/vendor/lib/modules",
-}
-
 sh_binary {
     name: "init.qcom.early_boot.sh",
     src: "bin/init.qcom.early_boot.sh",
