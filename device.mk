@@ -44,8 +44,8 @@ PRODUCT_PACKAGES += \
 
 # Health
 PRODUCT_PACKAGES += \
-    android.hardware.health@2.1-impl \
-    android.hardware.health@2.1-service
+    android.hardware.health-service.qti \
+    android.hardware.health-service.qti_recovery
 
 # NFC
 PRODUCT_PACKAGES += \
@@ -181,9 +181,11 @@ PRODUCT_PACKAGES += \
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
+    android.hardware.wifi-service \
     hostapd \
     libwifi-hal-qcom \
-    wpa_supplicant
+    wpa_supplicant \
+    wpa_supplicant.conf
 
 # Mount points and RFS
 PRODUCT_PACKAGES += \
@@ -192,6 +194,16 @@ PRODUCT_PACKAGES += \
     vendor_firmware_mnt_mountpoint \
     rfs_msm_mpss_olog_symlink \
     rfs_mdm_mpss_olog_symlink
+
+# Compatibility shims
+PRODUCT_PACKAGES += \
+    libbase_shim \
+    libhidlbase_shim \
+    libprocessgroup_shim
+
+# Sensors configuration
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sensors/parrot_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_default_sensors.json
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
