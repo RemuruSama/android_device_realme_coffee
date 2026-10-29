@@ -29,7 +29,5 @@
 #
 # Function to start sensors for SSC enabled platforms
 #
-if [ -d /vendor/etc/sensors/scripts ]; then
-    cp /vendor/etc/sensors/scripts/* /data/vendor/sensors/scripts/ 2>/dev/null || true
-    chmod a+rw /data/vendor/sensors/scripts/* 2>/dev/null || true
-fi
+cp /vendor/etc/sensors/scripts/* /data/vendor/sensors/scripts/
+chmod a+rw /data/vendor/sensors/scripts/*
