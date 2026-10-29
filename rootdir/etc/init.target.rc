@@ -79,7 +79,6 @@ on fs && property:ro.boot.product.vendor.sku=taro
     mount vfat /dev/block/bootdevice/by-name/spunvm /mnt/vendor/spunvm rw noatime shortname=lower,uid=1000,gid=1000,dmask=007,fmask=007,context=u:object_r:vendor_spunvm_file:s0
 
 on post-fs
-    start vendor.boot_debugger
     # set RLIMIT_MEMLOCK to 64MB
     setrlimit 8 67108864 67108864
 #ifndef OPLUS_FEATURE_PERFORMANCE
@@ -103,7 +102,28 @@ on late-fs
     #endif
 
 on post-fs-data
-    mkdir /vendor/data/tombstones 0771 system system
+    mkdir /data/vendor/tombstones 0771 system system
+    mkdir /data/vendor/tombstones/rfs 0771 system system
+    mkdir /data/vendor/tombstones/rfs/modem 0771 system system
+    mkdir /data/vendor/tombstones/rfs/lpass 0771 system system
+    mkdir /data/vendor/tombstones/rfs/cdsp 0771 system system
+    mkdir /data/vendor/tombstones/rfs/slpi 0771 system system
+    mkdir /data/vendor/tombstones/rfs/wpss 0771 system system
+    mkdir /data/vendor/tombstones/rfs/tn 0771 system system
+
+    mkdir /data/vendor/olog 0777 system root
+    mkdir /data/vendor/radio 0770 system radio
+    mkdir /data/vendor/modem_config 0570 radio root
+    mkdir /data/vendor/dpm_vndr 0771 system system
+    mkdir /data/vendor/pddump 0770 oem_2903 oem_2903
+
+    mkdir /data/vendor/sensors 0777 system system
+    mkdir /data/vendor/sensors/scripts 0777 system system
+
+    mkdir /data/vendor/fingerprint 0770 system system
+    mkdir /data/vendor/fingerprint_ori 0770 system system
+    mkdir /data/vendor/fingerprint/dump 0770 system system
+
     # Enable WLAN cold boot calibration
     write /sys/kernel/cnss/fs_ready 1
 
@@ -274,10 +294,4 @@ on property:sys.boot_completed=1
     enable vendor.qvirtmgr
     start  vendor.qvirtmgr
 
-service vendor.boot_debugger /vendor/bin/sh /vendor/bin/boot_debugger.sh
-    class core
-    user root
-    group root system
-    seclabel u:r:vendor_qti_init_shell:s0
-    oneshot
 

@@ -70,10 +70,25 @@ sh_binary {
     vendor: true,
 }
 
-sh_binary {
-    name: "boot_debugger.sh",
-    src: "bin/boot_debugger.sh",
+install_symlink {
+    name: "rfs_msm_mpss_olog_symlink",
     vendor: true,
+    installed_location: "rfs/msm/mpss/olog",
+    symlink_target: "/data/vendor/olog",
+}
+
+install_symlink {
+    name: "rfs_mdm_mpss_olog_symlink",
+    vendor: true,
+    installed_location: "rfs/mdm/mpss/olog",
+    symlink_target: "/data/vendor/olog",
+}
+
+install_symlink {
+    name: "vendor_modules_5_4_gki_symlink",
+    vendor: true,
+    installed_location: "lib/modules/5.4-gki",
+    symlink_target: "/vendor/lib/modules",
 }
 
 sh_binary {

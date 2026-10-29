@@ -5419,6 +5419,7 @@ odm/etc/init/vendor.oplus.hardware.stability.oplus_project-V1-service.rc
 odm/bin/hw/gauged
 odm/bin/hw/mdm_feature
 odm/bin/hw/subsys_daemon
+odm/bin/init.subsys.sh
 odm/bin/hw/vendor-oplus-hardware-engineer-V1-service
 odm/bin/hw/vendor-oplus-hardware-misc-V1-service
 odm/bin/hw/vendor-oplus-hardware-performance-V1-service;DISABLE_CHECKELF

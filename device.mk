@@ -185,12 +185,14 @@ PRODUCT_PACKAGES += \
     libwifi-hal-qcom \
     wpa_supplicant
 
-# Mount points
+# Mount points and RFS
 PRODUCT_PACKAGES += \
     vendor_bt_firmware_mountpoint \
     vendor_dsp_mountpoint \
     vendor_firmware_mnt_mountpoint \
-    boot_debugger.sh
+    rfs_msm_mpss_olog_symlink \
+    rfs_mdm_mpss_olog_symlink \
+    vendor_modules_5_4_gki_symlink
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
