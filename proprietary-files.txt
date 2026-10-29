@@ -3279,8 +3279,6 @@ odm/lib64/vendor.oplus.hardware.charger-V11-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.charger@1.0.so
 odm/lib64/vendor.oplus.hardware.handlefactory-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.power.powermonitor-V1-ndk_platform.so
-vendor/bin/hw/android.hardware.power-service
-vendor/etc/init/android.hardware.power-service.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml
 vendor/lib/hw/power.default.so
 vendor/lib/vendor.qti.hardware.power.powermodule@1.0.so
@@ -3913,11 +3911,6 @@ odm/firmware/ufs/SKhynix-HN8T25DEHKX077.bin
 odm/firmware/ufs/SKhynix-HN8T35DZHKX079.bin
 odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
 
-# Thermal
-vendor/bin/hw/android.hardware.thermal@2.0-service.qti-v2
-vendor/etc/init/android.hardware.thermal@2.0-service.qti-v2.rc
-vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.qti.xml
-
 # Thermal (Qualcomm)
 system_ext/lib/vendor.qti.hardware.limits@1.0.so
 system_ext/lib/vendor.qti.hardware.limits@1.1.so
@@ -4094,11 +4087,6 @@ vendor/lib64/vendor.qti.hardware.trustedui@1.0.so
 vendor/lib64/vendor.qti.hardware.trustedui@1.1.so
 vendor/lib64/vendor.qti.hardware.trustedui@1.2.so
 vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
-
-# USB
-vendor/bin/hw/android.hardware.usb@1.2-service-qti
-vendor/etc/init/android.hardware.usb@1.2-service-qti.rc
-vendor/etc/vintf/manifest/android.hardware.usb@1.2-service.xml
 
 # Vibrator
 vendor/lib64/libsivibrator.so
@@ -5369,15 +5357,11 @@ odm/bin/hw/subsys_daemon
 odm/bin/init.subsys.sh
 odm/bin/hw/vendor-oplus-hardware-engineer-V1-service
 odm/bin/hw/vendor-oplus-hardware-misc-V1-service
-odm/bin/hw/vendor-oplus-hardware-performance-V1-service;DISABLE_CHECKELF
 odm/bin/hw/vendor-oplus-hardware-transfer@1.0-service
-odm/bin/hw/vendor-oplus-hardware-transmessage@1.0-service
 odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service
 odm/bin/hw/vendor.oplus.hardware.gameopt-service
-odm/bin/hw/vendor.oplus.hardware.lmvibrator@1.0-service
 odm/bin/hw/vendor.oplus.hardware.mmdisplayfeature@1.0-service
 odm/bin/hw/vendor.oplus.hardware.ormsHalService-aidl-service
-odm/bin/hw/vendor.oplus.hardware.riskdetect-V1-service
 odm/bin/hw/vendor.oplus.hardware.rpmh-V1-service
 odm/bin/adsp_ssr_test
 odm/bin/climax
@@ -5419,14 +5403,10 @@ odm/etc/init/ormsHalService-default.rc
 odm/etc/init/subsys_daemon.rc
 odm/etc/init/vendor-oplus-hardware-engineer-V1-service.rc
 odm/etc/init/vendor-oplus-hardware-misc-V1-service.rc
-odm/etc/init/vendor-oplus-hardware-performance-V1-service.rc
 odm/etc/init/vendor-oplus-hardware-transfer@1.0-service.rc
-odm/etc/init/vendor-oplus-hardware-transmessage@1.0-service.rc
 odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc
 odm/etc/init/vendor.oplus.hardware.gameopt-service.rc
-odm/etc/init/vendor.oplus.hardware.lmvibrator@1.0-service.rc
 odm/etc/init/vendor.oplus.hardware.mmdisplayfeature@1.0-service.rc
-odm/etc/init/vendor.oplus.hardware.riskdetect-V1-service.rc
 odm/etc/init/vendor.oplus.hardware.rpmh-V1-service.rc
 odm/etc/init/vendor_engineermode.rc
 odm/etc/misc/oplusLights.xml
@@ -5452,21 +5432,17 @@ odm/etc/vintf/manifest/manifest_oplus_fido2.xml
 odm/etc/vintf/manifest/manifest_oplus_fingerprint_aidl_v1.xml
 odm/etc/vintf/manifest/manifest_oplus_gameopt.xml
 odm/etc/vintf/manifest/manifest_oplus_ifaa.xml
-odm/etc/vintf/manifest/manifest_oplus_lmvibrator.xml
 odm/etc/vintf/manifest/manifest_oplus_mmdisplayfeature.xml
 odm/etc/vintf/manifest/manifest_oplus_nfcExtns.xml
 odm/etc/vintf/manifest/manifest_oplus_nfc_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_riskdetect.xml
 odm/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml
 odm/etc/vintf/manifest/manifest_oplus_stability_project_aidl.xml
 odm/etc/vintf/manifest/manifest_oplus_virtualdevice_audio.xml
-odm/etc/vintf/manifest/manifest_performance_aidl.xml
 odm/etc/vintf/manifest/manifest_powermonitor_aidl.xml
 odm/etc/vintf/manifest/manifest_rpmh_aidl.xml
 odm/etc/vintf/manifest/manifest_secure_element.xml
 odm/etc/vintf/manifest/manifest_touch_aidl.xml
 odm/etc/vintf/manifest/manifest_transfer.xml
-odm/etc/vintf/manifest/manifest_transmessage.xml
 odm/etc/vintf/manifest/oplus_aidl_wifi_service_device_manifest.xml
 odm/etc/vintf/manifest/ormsHalService-default.xml
 odm/etc/vintf/network_manifest_dsds.xml
@@ -5546,7 +5522,6 @@ odm/firmware/cs_press.bin
 odm/firmware/sipa.bin
 odm/framework/vendor.oplus.hardware.appradio-V1.0-java.jar
 odm/framework/vendor.oplus.hardware.fido.fido2ca-V1.0-java.jar
-odm/framework/vendor.oplus.hardware.lmvibrator-V1.0-java.jar
 odm/framework/vendor.oplus.hardware.orms-V1.0-java.jar
 odm/lib/QNN_lib/libQnnHtp.so;MODULE_SUFFIX=_qnn
 odm/lib/QNN_lib/libQnnHtpPrepare.so;MODULE_SUFFIX=_qnn
@@ -5669,14 +5644,11 @@ odm/lib/vendor.oplus.hardware.cryptoeng-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.cryptoeng@1.0.so
 odm/lib/vendor.oplus.hardware.engineer-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.gameopt-V1-ndk_platform.so
-odm/lib/vendor.oplus.hardware.lmvibrator@1.0.so
 odm/lib/vendor.oplus.hardware.misc-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.orms@1.0.so
 odm/lib/vendor.oplus.hardware.ormsHalService-V1-ndk_platform.so
-odm/lib/vendor.oplus.hardware.riskdetect-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.rpmh-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.transfer-V1-ndk_platform.so
-odm/lib/vendor.oplus.hardware.transmessage@1.0.so
 odm/lib/vendor.oplus.hardware.wifi.supplicant-V1-ndk_platform.so
 odm/lib/vendor.oplus.hardware.wifi_aidl_interface-V1-ndk_platform.so
 odm/lib64/QNN_lib/libPlatformValidatorShared.so;MODULE_SUFFIX=_qnn
@@ -5884,14 +5856,11 @@ odm/lib64/vendor.oplus.hardware.cryptoeng-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.cryptoeng@1.0.so
 odm/lib64/vendor.oplus.hardware.engineer-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.gameopt-V1-ndk_platform.so
-odm/lib64/vendor.oplus.hardware.lmvibrator@1.0.so
 odm/lib64/vendor.oplus.hardware.misc-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.orms@1.0.so
 odm/lib64/vendor.oplus.hardware.ormsHalService-V1-ndk_platform.so
-odm/lib64/vendor.oplus.hardware.riskdetect-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.rpmh-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.transfer-V1-ndk_platform.so
-odm/lib64/vendor.oplus.hardware.transmessage@1.0.so
 odm/lib64/vendor.oplus.hardware.wifi.supplicant-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.wifi_aidl_interface-V1-ndk_platform.so
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini

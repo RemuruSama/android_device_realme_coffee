@@ -47,6 +47,22 @@ PRODUCT_PACKAGES += \
     android.hardware.health-service.qti \
     android.hardware.health-service.qti_recovery
 
+# Power
+$(call inherit-product, vendor/qcom/opensource/power/power-vendor-product.mk)
+
+# Performance
+PRODUCT_PACKAGES += \
+    vendor.oplus.hardware.performance-service
+
+# Thermal
+PRODUCT_PACKAGES += \
+    android.hardware.thermal-service.qti
+
+# USB
+PRODUCT_PACKAGES += \
+    android.hardware.usb-service.qti \
+    android.hardware.usb.gadget-service.qti
+
 # NFC
 PRODUCT_PACKAGES += \
     NfcNci \
@@ -212,7 +228,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/bootctrl \
     hardware/qcom-caf/common \
     hardware/qcom-caf/wlan \
-    hardware/qcom-caf/wlan/qcwcn
+    hardware/qcom-caf/wlan/qcwcn \
+    hardware/qcom-caf/thermal
 
 # Inherit common Oplus QSSI overlays
 $(call inherit-product, hardware/oplus/overlay/qssi/qssi.mk)
