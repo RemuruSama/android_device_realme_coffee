@@ -185,8 +185,11 @@ PRODUCT_PACKAGES += \
     libwifi-hal-qcom \
     wpa_supplicant
 
-# RFS
+# Mount points and RFS
 PRODUCT_PACKAGES += \
+    vendor_bt_firmware_mountpoint \
+    vendor_dsp_mountpoint \
+    vendor_firmware_mnt_mountpoint \
     rfs_msm_mpss_olog_symlink \
     rfs_mdm_mpss_olog_symlink
 
