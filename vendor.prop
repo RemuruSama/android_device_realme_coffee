@@ -239,7 +239,6 @@ vendor.camera.aux.packagelist=android,com.oneplus.camera,com.oppo.camera,com.opl
 vendor.swvdec.log.level=1
 vendor.vidc.debug.level=1
 ro.crypto.metadata_init_delete_all_keys.enabled=true
-ro.frp.pst=/dev/block/bootdevice/by-name/frp
 ro.hardware.keystore_desede=true
 ro.incremental.enable=yes
 ro.logd.size.stats=64K
