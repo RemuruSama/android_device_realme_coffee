@@ -1,0 +1,31 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "vendor.dolby_sp.media.c2@1.0-service",
+    vendor: true,
+    relative_install_path: "hw",
+    init_rc: ["vendor.dolby.media.c2@1.0-service.rc"],
+    vintf_fragments: ["vendor.dolby.media.c2@1.0-service.xml"],
+
+    srcs: [
+        "service.cpp",
+    ],
+
+    shared_libs: [
+        "android.hardware.media.c2@1.0",
+        "libbase",
+        "libbinder",
+        "libcodec2",
+        "libcodec2_hidl@1.0",
+        "libcodec2_store_dolby_sp",
+        "libcodec2_vndk",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+    ],
+
+    compile_multilib: "64",
+}

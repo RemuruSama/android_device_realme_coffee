@@ -221,6 +221,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/sensors/parrot_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_default_sensors.json
 
+# Media configuration
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/media/media_codecs_parrot_v0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_parrot_v0.xml
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
@@ -236,3 +240,7 @@ $(call inherit-product, hardware/oplus/overlay/qssi/qssi.mk)
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/oplus/ossi/ossi-vendor.mk)
+
+# Dolby Codec2 Service
+PRODUCT_PACKAGES += \
+    vendor.dolby_sp.media.c2@1.0-service

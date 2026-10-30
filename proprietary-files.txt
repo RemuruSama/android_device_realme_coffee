@@ -2738,12 +2738,12 @@ vendor/lib64/vendor.qti.hardware.vpp@2.0.so
 # Media (Dolby)
 system/etc/dolby_vision.cfg
 odm/bin/hw/vendor.dolby_sp.hardware.dmssp@2.0-service
-odm/bin/hw/vendor.dolby_sp.media.c2@1.0-service
+# odm/bin/hw/vendor.dolby_sp.media.c2@1.0-service (deprecated HIDL C2 crashing on Android 16)
 odm/etc/dolby/multimedia_dolby_dax_default.xml
-odm/etc/init/vendor.dolby.media.c2@1.0-service.rc
+# odm/etc/init/vendor.dolby.media.c2@1.0-service.rc
 odm/etc/init/vendor.dolby_sp.hardware.dmssp@2.0-service.rc
 odm/etc/vintf/manifest/vendor.dolby.hardware.dms.xml
-odm/etc/vintf/manifest/vendor.dolby.media.c2@1.0-service.xml
+# odm/etc/vintf/manifest/vendor.dolby.media.c2@1.0-service.xml
 odm/lib/libdlbdsservice_sp.so
 odm/lib/vendor.dolby_sp.hardware.dmssp@2.0-impl.so
 odm/lib/vendor.dolby_sp.hardware.dmssp@2.0.so
@@ -2766,7 +2766,7 @@ vendor/etc/media_codecs_google_c2_video.xml
 vendor/etc/media_codecs_google_telephony.xml
 vendor/etc/media_codecs_google_video.xml
 vendor/etc/media_codecs_google_video_le.xml
-vendor/etc/media_codecs_parrot_v0.xml
+# vendor/etc/media_codecs_parrot_v0.xml
 vendor/etc/media_codecs_parrot_v1.xml
 vendor/etc/media_codecs_parrot_v2.xml
 vendor/etc/media_codecs_performance_parrot_v0.xml

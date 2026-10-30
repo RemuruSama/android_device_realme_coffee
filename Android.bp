@@ -4,5 +4,8 @@
 //
 
 soong_namespace {
+    imports: [
+        "vendor/oplus/ossi",
+    ],
 }
 
