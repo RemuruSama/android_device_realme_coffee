@@ -54,11 +54,63 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_KERNEL_SEPARATED_DTBO := true
-TARGET_KERNEL_CONFIG := ossi_defconfig
+TARGET_KERNEL_CONFIG := gki_defconfig vendor/parrot_GKI.config
 TARGET_KERNEL_SOURCE := kernel/oplus/ossi
+TARGET_KERNEL_CLANG_PATH := $(abspath .)/prebuilts/clang/kernel/linux-x86/clang-r416183b
+TARGET_KERNEL_LIBC_SYSROOT_USE := host
+TARGET_KERNEL_ADDITIONAL_FLAGS := CHIPSET_COMPANY=QCOM CROSS_COMPILE=aarch64-linux-gnu-
+BOARD_USES_QCOM_MERGE_DTBS_SCRIPT := true
+TARGET_MERGE_DTBS_WILDCARD := parrot
+TARGET_MERGE_DTBOS_WILDCARD := coffee-23611-parrot-overlay*
 
-# Kernel - prebuilt
-TARGET_FORCE_PREBUILT_KERNEL := true
+TARGET_KERNEL_EXT_MODULE_ROOT := kernel/oplus/ossi-vendor
+TARGET_KERNEL_EXT_MODULES := \
+    vendor/oplus/kernel/cpu/thermal/horae_shell_temp \
+    vendor/oplus/kernel/wifi/oplus_wificapcenter \
+    vendor/qcom/opensource/mmrm-driver \
+    vendor/qcom/opensource/camera-kernel \
+    vendor/qcom/opensource/datarmnet/core \
+    vendor/qcom/opensource/datarmnet-ext/shs \
+    vendor/qcom/opensource/video-driver \
+    vendor/qcom/opensource/display-drivers \
+    vendor/oplus/kernel/explorer \
+    vendor/qcom/opensource/audio-kernel \
+    vendor/qcom/opensource/dataipa/drivers/platform/msm \
+    vendor/qcom/opensource/datarmnet-ext/aps \
+    vendor/qcom/opensource/datarmnet-ext/offload \
+    vendor/qcom/opensource/datarmnet-ext/perf \
+    vendor/qcom/opensource/datarmnet-ext/perf_tether \
+    vendor/qcom/opensource/datarmnet-ext/sch \
+    vendor/qcom/opensource/datarmnet-ext/wlan \
+    vendor/qcom/opensource/wlan/qcacld-3.0 \
+    vendor/oplus/kernel/cpu/detection \
+    vendor/oplus/kernel/cpu/game_opt \
+    vendor/oplus/kernel/cpu/sched/task_cpustats \
+    vendor/oplus/kernel/cpu/sched/task_load \
+    vendor/oplus/kernel/cpu/thermal/oplus_ipa_thermal \
+    vendor/oplus/kernel/framework_stability/oplus_stability_helper \
+    vendor/oplus/kernel/hans \
+    vendor/oplus/kernel/mm/gloom \
+    vendor/oplus/kernel/mm/memleak_detect \
+    vendor/oplus/kernel/network/data_module \
+    vendor/oplus/kernel/network/linkpower_module \
+    vendor/oplus/kernel/network/oplus_apps_monitor \
+    vendor/oplus/kernel/network/oplus_dns_hook \
+    vendor/oplus/kernel/network/oplus_game_first \
+    vendor/oplus/kernel/network/oplus_network_tuning \
+    vendor/oplus/kernel/network/oplus_qr_scan \
+    vendor/oplus/kernel/network/oplus_score \
+    vendor/oplus/kernel/network/oplus_stats_calc \
+    vendor/oplus/kernel/secureguard/gki2.0/rootguard \
+    vendor/oplus/kernel/wifi/oplus_connectivity_routerboost \
+    vendor/oplus/kernel/wifi/oplus_connectivity_sla \
+    vendor/oplus/kernel/wifi/oplus_wifi_wsa \
+    vendor/oplus/secure/common/bsp/drivers/oplus_secure_common
+
+TARGET_MODULE_ALIASES := qca6750.ko:qca_cld3_qca6750.ko
+
+# Kernel - prebuilt toggle (leave empty/unset to build inline from source)
+TARGET_FORCE_PREBUILT_KERNEL :=
 ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
 TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilts/dtb.img
@@ -66,9 +118,8 @@ BOARD_MKBOOTIMG_ARGS += --dtb $(TARGET_PREBUILT_DTB)
 BOARD_INCLUDE_DTB_IN_BOOTIMG := 
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilts/dtbo.img
 BOARD_KERNEL_SEPARATED_DTBO := 
-endif
 
-# Kernel modules
+# Kernel modules (prebuilt)
 RAMDISK_MODULES_PATH := $(DEVICE_PATH)/prebuilts/modules/vendor_ramdisk
 VENDORDLKM_MODULES_PATH := $(DEVICE_PATH)/prebuilts/modules/vendor_dlkm
 
@@ -80,6 +131,21 @@ BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(RAMDISK_MODULES_PATH)/mo
 BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(VENDORDLKM_MODULES_PATH)/*.ko)
 BOARD_VENDOR_KERNEL_MODULES_LOAD := $(patsubst %,$(VENDORDLKM_MODULES_PATH)/%,$(shell cat $(VENDORDLKM_MODULES_PATH)/modules.load))
 BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(VENDORDLKM_MODULES_PATH)/modules.blocklist
+else
+# Kernel modules (built inline)
+MODULES_CONFIG_PATH := $(DEVICE_PATH)/configs/modules
+TARGET_AUTO_COLLECT_KERNEL_MODULE_DEPS := true
+
+BOOT_KERNEL_MODULES := $(shell cat $(MODULES_CONFIG_PATH)/modules.load.vendor_boot)
+RECOVERY_KERNEL_MODULES := $(shell cat $(MODULES_CONFIG_PATH)/modules.load.recovery)
+
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(shell cat $(MODULES_CONFIG_PATH)/modules.load.vendor_boot)
+BOARD_RECOVERY_KERNEL_MODULES_LOAD := $(shell cat $(MODULES_CONFIG_PATH)/modules.load.recovery)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(shell cat $(MODULES_CONFIG_PATH)/modules.load)
+
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(MODULES_CONFIG_PATH)/modules.blocklist
+BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(MODULES_CONFIG_PATH)/modules.blocklist
+endif
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)
