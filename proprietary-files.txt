@@ -3347,6 +3347,8 @@ system_ext/lib/com.qualcomm.qti.uceservice@2.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/com.qualcomm.qti.uceservice@2.1.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/com.qualcomm.qti.uceservice@2.2.so;MODULE_SUFFIX=_system_ext
 system_ext/lib/com.qualcomm.qti.uceservice@2.3.so;MODULE_SUFFIX=_system_ext
+system_ext/lib/libimscamera_jni.so
+system_ext/lib/libimsmedia_jni.so
 system_ext/lib/lib-imsvideocodec.so
 system_ext/lib/lib-imsvt.so
 system_ext/lib/lib-imsvtextutils.so
@@ -3391,6 +3393,8 @@ system_ext/lib64/com.qualcomm.qti.uceservice@2.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/com.qualcomm.qti.uceservice@2.1.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/com.qualcomm.qti.uceservice@2.2.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/com.qualcomm.qti.uceservice@2.3.so;MODULE_SUFFIX=_system_ext
+system_ext/lib64/libimscamera_jni.so
+system_ext/lib64/libimsmedia_jni.so
 system_ext/lib64/lib-imsvideocodec.so
 system_ext/lib64/lib-imsvt.so
 system_ext/lib64/lib-imsvtextutils.so
@@ -5815,8 +5819,8 @@ vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
 vendor/etc/vintf/manifest/oplus_wifi_hostapd_device_without_wigig.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml
-vendor/etc/vintf/manifest_parrot.xml
-vendor/etc/vintf/manifest_ravelin.xml
+# vendor/etc/vintf/manifest_parrot.xml
+# vendor/etc/vintf/manifest_ravelin.xml
 vendor/etc/IPACM_Filter_cfg.xml
 vendor/etc/Oplus_QC_LTM_Dev_2020_10_30.pfm
 vendor/etc/Oplus_QC_LTM_SM7450_2022_04_01.pfm

@@ -4,6 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import sqlite3
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -59,6 +61,17 @@ def lib_fixup_vendor(lib: str, partition: str, *args, **kwargs):
 
 def lib_fixup_wifi(lib: str, partition: str, *args, **kwargs):
     return '//hardware/qcom-caf/wlan/qcwcn:libwifi-hal-qcom'
+
+def blob_fixup_qcril_db(ctx, file, file_path, *args, **kwargs):
+    conn = sqlite3.connect(file_path)
+    try:
+        conn.execute(
+            'UPDATE qcril_properties_table SET def_val="0" '
+            'WHERE property="persist.vendor.radio.poweron_opt"'
+        )
+        conn.commit()
+    finally:
+        conn.close()
 
 blob_fixups: blob_fixups_user_type = {
     'odm/etc/init/occe_create.rc': blob_fixup()
@@ -248,6 +261,16 @@ blob_fixups: blob_fixups_user_type = {
     'odm/lib/libVDBlurlessAPI_v2.so': blob_fixup()
         .clear_symbol_version('remote_register_buf')
         .clear_symbol_version('remote_register_buf_attr'),
+    (
+        'vendor/etc/qcril_database/upgrade/config/10.0_config.sql',
+        'vendor/etc/qcril_database/upgrade/config/11.0_config.sql',
+    ): blob_fixup()
+        .regex_replace(
+            'UPDATE qcril_properties_table SET def_val="1" WHERE property="persist.vendor.radio.poweron_opt";',
+            'UPDATE qcril_properties_table SET def_val="0" WHERE property="persist.vendor.radio.poweron_opt";',
+        ),
+    'vendor/etc/qcril_database/qcrilNr.db': blob_fixup()
+        .call(blob_fixup_qcril_db, need_tmp_dir=False),
 }
 
 lib_fixups: lib_fixups_user_type = {
