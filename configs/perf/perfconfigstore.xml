@@ -97,6 +97,7 @@ ________________________________________________________________________________
 
                 <!--System Properties -->
                 <Prop Name="vendor.perf.gestureflingboost.enable" Value="true" />
+                <Prop Name="vendor.perf.expensive_rendering" Value="1" />
                 <Prop Name="ro.vendor.at_library" Value="libqti-at.so" />
 
                 <Prop Name="vendor.perf.phr.enable" Value="0" Target="parrot"/>

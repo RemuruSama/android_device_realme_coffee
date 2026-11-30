@@ -171,11 +171,13 @@
                        0x40800000, 0xFFFF, 0x40800100, 0xFFFF" />
 
     <!-- Expensive rendering hint -->
-        <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode,value -->
-        <!-- GPU_MIN_POWER_LEVELresource opcode,value -->
+        <!-- CPUBOOST_MIN_FREQ BIG Core resource opcode, value -->
+        <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode, value -->
+        <!-- GPU MIN_FREQUENCY resource opcode, value -->
         <Config
-                Id="0x000010A5" Enable="false" Timeout="5000" Fps="60"
-                Resources="0x40800100, 0xFFF, 0x42804000, 0" />
+                Id="0x000010A5" Enable="true" Timeout="0"
+                Resources="0x40800000, 1190, 0x40800100, 1113,
+                           0x4280C000, 816" />
 
     <!--Vertical Scroll boost-->
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
@@ -214,8 +216,8 @@
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
-                       0x40C78000, 0, 0x40C7C000, 0, 0x4280C000, 500" />
+                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 4,
+                       0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60, 0x4280C000, 734" />
 
         <Config
             Id="0x00001080" Type="1" Enable="true" Fps="120" Target="ravelin"
@@ -282,8 +284,8 @@
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
-                       0x40C78000, 0, 0x40C7C000, 0, 0x4280C000, 500" />
+                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 4,
+                       0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60, 0x4280C000, 734" />
 
         <Config
             Id="0x00001080" Type="2" Enable="true" Fps="120" Target="ravelin"
@@ -351,8 +353,8 @@
         <Config
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
-                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
-                       0x40C78000, 0, 0x40C7C000, 0, 0x4280C000, 500" />
+                       0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 4,
+                       0x40C78000, 0, 0x40C7C000, 0, 0x43480000, 0xAAE60, 0x4280C000, 734" />
 
         <!-- GPU_MIN_POWER_LEVEL resource opcode,value-->
         <Config
@@ -631,7 +633,7 @@
 
         <Config
             Id="0x00001080" Type="5" Enable="true" Fps="120, 144, 180"
-            Resources="0x40C00000, 2, 0x40800000, 1900, 0x40C78000, 0, 0x40C7C000, 0, 0x4280C000, 600" />
+            Resources="0x40C00000, 2, 0x40800000, 1900, 0x40C78000, 0, 0x40C7C000, 0, 0x4280C000, 734" />
 
         <!-- Type 6 Medium Scrolls : Horizontal and Verical -->
         <!-- MIN_FREQ_CLUSTER_BIG_CORE_0 resource opcode, value-->
@@ -672,8 +674,8 @@
         <Config
             Id="0x00001080" Type="6" Enable="true" Fps="120, 144, 180" Target="parrot"
             Resources="0x40800000, 1900, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0" />
+                       0x41000000, 4, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
+                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x4280C000, 734" />
 
          <Config
             Id="0x00001080" Type="6" Enable="true" Fps="120, 144, 180" Target="ravelin"
@@ -720,8 +722,8 @@
         <Config
             Id="0x00001080" Type="7" Enable="true" Fps="120, 144, 180" Target="parrot"
             Resources="0x40800000, 1900, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
-                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0" />
+                       0x41000000, 4, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
+                       0x40C74000, 0xF0, 0x40408000, 0x27, 0x41008000, 0, 0x4280C000, 734" />
 
             <Config
             Id="0x00001080" Type="7" Enable="true" Fps="120, 144, 180" Target="ravelin"

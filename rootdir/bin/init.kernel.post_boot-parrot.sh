@@ -230,15 +230,9 @@ ddr_type=`od -An -tx /proc/device-tree/memory/ddr_device_type`
 ddr_type4="07"
 ddr_type5="08"
 
-# Disable Core control on silver
+# Disable Core control on silver and gold so WALT EAS uses per-core idle C-states without core-unpause jitter
 echo 0 > /sys/devices/system/cpu/cpu0/core_ctl/enable
-
-# Core control parameters for gold
-echo 2 > /sys/devices/system/cpu/cpu4/core_ctl/min_cpus
-echo 60 > /sys/devices/system/cpu/cpu4/core_ctl/busy_up_thres
-echo 30 > /sys/devices/system/cpu/cpu4/core_ctl/busy_down_thres
-echo 100 > /sys/devices/system/cpu/cpu4/core_ctl/offline_delay_ms
-echo 4 > /sys/devices/system/cpu/cpu4/core_ctl/task_thres
+echo 0 > /sys/devices/system/cpu/cpu4/core_ctl/enable
 
 # Setting b.L scheduler parameters
 echo 65 > /proc/sys/walt/sched_downmigrate
@@ -256,8 +250,8 @@ echo 0-3 > /dev/cpuset/system-background/cpus
 # Turn off scheduler boost at the end
 echo 0 > /proc/sys/walt/sched_boost
 
-# Reset the RT boost, which is 1024 (max) by default.
-echo 0 > /proc/sys/kernel/sched_util_clamp_min_rt_default
+# Set modest RT min uclamp (1024 max causes excessive power draw, 0 starves RT tasks).
+echo 128 > /proc/sys/kernel/sched_util_clamp_min_rt_default
 
 # configure governor settings for silver cluster
 echo "walt" > /sys/devices/system/cpu/cpufreq/policy0/scaling_governor
@@ -275,7 +269,7 @@ echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/up_rate_limit_us
 echo 1190000 > /sys/devices/system/cpu/cpufreq/policy4/walt/hispeed_freq
 echo 691200 > /sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq
 echo 85 > /sys/devices/system/cpu/cpufreq/policy4/walt/hispeed_load
-echo -6 > /sys/devices/system/cpu/cpufreq/policy4/walt/boost
+echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/boost
 echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/rtg_boost_freq
 echo 0 > /sys/devices/system/cpu/cpufreq/policy4/walt/pl
 echo "80 1900800:95" > /sys/devices/system/cpu/cpufreq/policy4/walt/target_loads

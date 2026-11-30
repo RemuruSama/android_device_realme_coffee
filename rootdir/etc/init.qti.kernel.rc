@@ -56,12 +56,29 @@ on init
     chown root system /sys/fs/cgroup/memory/bg/tasks
     chmod 0660 /sys/fs/cgroup/memory/bg/tasks
 
+    # Create display cpuset before surfaceflinger and HWC composer start
+    mkdir /dev/cpuset/display 0755 system system
+    write /dev/cpuset/display/cpus 4-7
+    write /dev/cpuset/display/mems 0
+    chown system system /dev/cpuset/display/tasks
+    chown system system /dev/cpuset/display/cgroup.procs
+    chmod 0664 /dev/cpuset/display/tasks
+    chmod 0664 /dev/cpuset/display/cgroup.procs
+
     # update scheduler tunables
     write /dev/cpuctl/foreground/cpu.uclamp.sched_boost_no_override 1
     write /dev/cpuctl/top-app/cpu.uclamp.sched_boost_no_override 1
     write /dev/cpuctl/background/cpu.uclamp.colocate 0
     write /dev/cpuctl/foreground/cpu.uclamp.colocate 0
     write /dev/cpuctl/top-app/cpu.uclamp.colocate 1
+    write /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/foreground_window/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/rt/cpu.uclamp.latency_sensitive 1
+    write /dev/cpuctl/top-app/cpu.uclamp.min 20
+    write /dev/cpuctl/foreground/cpu.uclamp.min 6
+    write /dev/cpuctl/foreground_window/cpu.uclamp.min 20
+    write /dev/cpuctl/rt/cpu.uclamp.min 15
 
 on post-fs
     # set aggressive read ahead for dm-0 and dm-1 during boot up
