@@ -75,6 +75,7 @@ PRODUCT_ENABLE_UFFD_GC := true
 # Overlays
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
+    CarrierConfigOssi \
     FrameworksResOssi
 
 # Partitions
