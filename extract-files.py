@@ -21,8 +21,10 @@ from extract_utils.main import (
 namespace_imports = [
     'device/oplus/ossi',
     'hardware/oplus',
+    'hardware/qcom-caf/sm8450/audio',
     'hardware/qcom-caf/wlan',
     'hardware/qcom-caf/wlan/qcwcn',
+    'vendor/qcom/opensource/audio-hal/st-hal-ar-legacy',
 ]
 
 libs_ndk_platform = (
@@ -59,11 +61,6 @@ def lib_fixup_wifi(lib: str, partition: str, *args, **kwargs):
     return '//hardware/qcom-caf/wlan/qcwcn:libwifi-hal-qcom'
 
 blob_fixups: blob_fixups_user_type = {
-    'odm/etc/binaural_record_algo_coeffs.xml': blob_fixup()
-        .binary_regex_replace(
-            b'version="0.4"',
-            b'version="1.0"',
-        ),
     'odm/etc/init/occe_create.rc': blob_fixup()
         .binary_regex_replace(
             rb'(?s)/\*.*?\*/\s*',
@@ -191,19 +188,6 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libbase_shim.so'),
     'odm/bin/hw/vendor-oplus-hardware-performance-V1-service': blob_fixup()
         .add_needed('libprocessgroup_shim.so'),
-    (
-        'odm/lib/libdlbdsservice_sp.so',
-        'odm/lib/libdlbpreg_sp.so',
-        'odm/lib/soundfx/libdlbvol_sp.so',
-        'odm/lib/soundfx/libswdap_sp.so',
-        'odm/lib/soundfx/libswspatializer.so',
-        'odm/lib64/libdlbdsservice_sp.so',
-        'odm/lib64/libdlbpreg_sp.so',
-        'odm/lib64/soundfx/libdlbvol_sp.so',
-        'odm/lib64/soundfx/libswdap_sp.so',
-        'odm/lib64/soundfx/libswspatializer.so',
-    ): blob_fixup()
-        .add_needed('libstagefright_foundation_dolby.so'),
     (
         'vendor/bin/hw/android.hardware.security.keymint-service-qti',
         'vendor/lib/libqtikeymint.so',

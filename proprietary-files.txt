@@ -1,33 +1,12 @@
 # Unpinned blobs from qssi-user 16 BP2A.250605.015 1789142515271 release-keys
 
 # ACDB
-odm/etc/acdbdata/FTM/acdb_cal.acdb
-odm/etc/acdbdata/FTM/workspaceFileXml.qwsp
-odm/etc/acdbdata/TMO/acdb_cal.acdb
-odm/etc/acdbdata/Audio_Parameter_Version.txt
-odm/etc/acdbdata/acdb_cal.acdb
-vendor/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb
-vendor/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp
 vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.36_enpu2.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.10.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.36_enpu2_comp.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__2.7.20_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd
 vendor/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_1.36_enpu2.pmd
-vendor/etc/acdbdata/parrot_idp/IDP_acdb_cal.acdb
-vendor/etc/acdbdata/parrot_idp/IDP_workspaceFileXml.qwsp
-vendor/etc/acdbdata/parrot_idp_sku1/IDP_parrot_sku1_acdb_cal.acdb
-vendor/etc/acdbdata/parrot_idp_sku1/IDP_parrot_sku1_workspaceFileXml.qwsp
-vendor/etc/acdbdata/parrot_qrd/QRD_acdb_cal.acdb
-vendor/etc/acdbdata/parrot_qrd/QRD_workspaceFileXml.qwsp
-vendor/etc/acdbdata/parrot_qrd_sku1/QRD_parrot_sku1_acdb_cal.acdb
-vendor/etc/acdbdata/parrot_qrd_sku1/QRD_parrot_sku1_workspaceFileXml.qwsp
-vendor/etc/acdbdata/ravelin_idp/IDP_ravelin_acdb_cal.acdb
-vendor/etc/acdbdata/ravelin_idp/IDP_ravelin_workspaceFileXml.qwsp
-vendor/etc/acdbdata/ravelin_idp_wsahac/IDP_wsahac_ravelin_acdb_cal.acdb
-vendor/etc/acdbdata/ravelin_idp_wsahac/IDP_wsahac_ravelin_workspaceFileXml.qwsp
-vendor/etc/acdbdata/ravelin_qrd/QRD_ravelin_acdb_cal.acdb
-vendor/etc/acdbdata/ravelin_qrd/QRD_ravelin_workspaceFileXml.qwsp
 
 # ADSP
 vendor/bin/adsprpcd
@@ -131,213 +110,28 @@ odm/vendor/firmware/antdtx.b08
 odm/vendor/firmware/antdtx.mdt
 
 # Audio
-system/lib/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so
-system/lib64/vendor.oplus.hardware.binaural_record-V1-ndk.so
-system/lib64/vendor.oplus.hardware.virtual_device.audio-V1-ndk.so
-odm/lib/hw/audio.binaural_record.default.so
-odm/lib/hw/audio.virtual.default.so
-odm/lib/libbluetooth_audio_extend_factory_client.so
-odm/lib/libbluetooth_audio_extend_session_oplus.so
-odm/lib/vendor.oplus.hardware.bluetooth_audio_extend@2.1.so
-odm/lib/vendor.oplus.hardware.virtual_device.audio@1.0-impl.so
-odm/lib/vendor.oplus.hardware.virtual_device.audio@1.0.so
-odm/lib64/hw/audio.binaural_record.default.so
-odm/lib64/hw/audio.virtual.default.so
-odm/lib64/libbluetooth_audio_extend_factory_client.so
-odm/lib64/libbluetooth_audio_extend_session_oplus.so
-odm/lib64/vendor.oplus.hardware.bluetooth_audio_extend@2.1.so
-odm/lib64/vendor.oplus.hardware.virtual_device.audio@1.0-impl.so
-odm/lib64/vendor.oplus.hardware.virtual_device.audio@1.0.so
-system_ext/lib/vendor.oplus.hardware.virtual_device.audio@1.0.so;MODULE_SUFFIX=_system_ext
-system_ext/lib64/vendor.oplus.hardware.virtual_device.audio@1.0.so;MODULE_SUFFIX=_system_ext
-vendor/bin/hw/android.hardware.audio.service_64
-vendor/etc/init/android.hardware.audio.service_64.rc
-vendor/lib/hw/android.hardware.audio.effect@2.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@4.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@5.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so
-vendor/lib/hw/android.hardware.audio.effect@7.0-impl.so
-vendor/lib/hw/android.hardware.audio@2.0-impl.so
-vendor/lib/hw/android.hardware.audio@4.0-impl.so
-vendor/lib/hw/android.hardware.audio@5.0-impl.so
-vendor/lib/hw/android.hardware.audio@6.0-impl.so
-vendor/lib/hw/android.hardware.audio@7.0-impl.so
-vendor/lib/hw/audio.primary.default.so
-vendor/lib/hw/audio.primary.parrot.so
-vendor/lib/hw/audio.r_submix.default.so
-vendor/lib/hw/audio.usb.default.so
-vendor/lib/libagmclient.so
-vendor/lib/libar-acdb.so
-vendor/lib/libar-gpr.so
-vendor/lib/libar-gsl.so
-vendor/lib/libar-pal.so
 vendor/lib/libdiag.so
 vendor/lib/libjson.so
-vendor/lib/liblx-ar_util.so
-vendor/lib/liblx-osal.so
 vendor/lib/libpdmapper.so
 vendor/lib/libpdnotifier.so
 vendor/lib/libqmi_cci.so
 vendor/lib/libqmi_common_so.so
 vendor/lib/libqmi_encdec.so
-vendor/lib/vendor.qti.hardware.AGMIPC@1.0.so
-vendor/lib/vendor.qti.hardware.pal@1.0-impl.so
-vendor/lib/vendor.qti.hardware.pal@1.0.so
-vendor/lib64/hw/android.hardware.audio.effect@2.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@4.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@5.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@6.0-impl.so
-vendor/lib64/hw/android.hardware.audio.effect@7.0-impl.so
-vendor/lib64/hw/android.hardware.audio@2.0-impl.so
-vendor/lib64/hw/android.hardware.audio@4.0-impl.so
-vendor/lib64/hw/android.hardware.audio@5.0-impl.so
-vendor/lib64/hw/android.hardware.audio@6.0-impl.so
-vendor/lib64/hw/android.hardware.audio@7.0-impl.so
-vendor/lib64/hw/audio.primary.default.so
-vendor/lib64/hw/audio.primary.parrot.so
-vendor/lib64/hw/audio.r_submix.default.so
-vendor/lib64/hw/audio.usb.default.so
-vendor/lib64/libagmclient.so
-vendor/lib64/libar-acdb.so
-vendor/lib64/libar-gpr.so
-vendor/lib64/libar-gsl.so
-vendor/lib64/libar-pal.so
 vendor/lib64/libdiag.so
 vendor/lib64/libjson.so
-vendor/lib64/liblx-ar_util.so
-vendor/lib64/liblx-osal.so
 vendor/lib64/libpdmapper.so
 vendor/lib64/libpdnotifier.so
 vendor/lib64/libqmi_cci.so
 vendor/lib64/libqmi_common_so.so
 vendor/lib64/libqmi_encdec.so
-vendor/lib64/vendor.qti.hardware.AGMIPC@1.0.so
-vendor/lib64/vendor.qti.hardware.pal@1.0-impl.so
-vendor/lib64/vendor.qti.hardware.pal@1.0.so
 
 # Audio (FX modules)
-odm/lib/soundfx/libdlbvol_sp.so
-odm/lib/soundfx/liboplusupmixeffect.so
-odm/lib/soundfx/libswdap_sp.so
-odm/lib/soundfx/libswgamedap_sp.so
-odm/lib/soundfx/libswspatializer.so
-odm/lib/libdapparamstorage_sp.so
-odm/lib/libdlbpreg_sp.so
 odm/lib/libspatializerparamstorage.so
-odm/lib64/soundfx/libdlbvol_sp.so
-odm/lib64/soundfx/liboplusupmixeffect.so
-odm/lib64/soundfx/libswdap_sp.so
-odm/lib64/soundfx/libswgamedap_sp.so
-odm/lib64/soundfx/libswspatializer.so
-odm/lib64/libdapparamstorage_sp.so
-odm/lib64/libdlbpreg_sp.so
 odm/lib64/libspatializerparamstorage.so
-vendor/lib/soundfx/libasphere.so
-vendor/lib/soundfx/libdynproc.so
-vendor/lib/soundfx/libqcompostprocbundle.so
-vendor/lib/soundfx/libqcomvisualizer.so
-vendor/lib/soundfx/libqcomvoiceprocessing.so
-vendor/lib/soundfx/libshoebox.so
-vendor/lib/soundfx/libvolumelistener.so
-vendor/lib64/soundfx/libasphere.so
-vendor/lib64/soundfx/libdynproc.so
-vendor/lib64/soundfx/libqcompostprocbundle.so
-vendor/lib64/soundfx/libqcomvisualizer.so
-vendor/lib64/soundfx/libqcomvoiceprocessing.so
-vendor/lib64/soundfx/libshoebox.so
-vendor/lib64/soundfx/libvolumelistener.so
 
 # Audio configs
-odm/etc/audio_effects.xml
-odm/etc/mixer_paths.xml
-odm/etc/sound_trigger_mixer_paths.xml
-odm/etc/sound_trigger_platform_info.xml
-odm/etc/virtual_audio_policy_configuration.xml
-vendor/etc/audio/sku_parrot/audio_effects.conf
-vendor/etc/audio/sku_parrot/audio_effects.xml
-vendor/etc/audio/sku_parrot/audio_policy_configuration.xml
-vendor/etc/audio/sku_parrot/mixer_paths_parrot_idp.xml
-vendor/etc/audio/sku_parrot/mixer_paths_parrot_idp_sku1.xml
-vendor/etc/audio/sku_parrot/mixer_paths_parrot_qrd.xml
-vendor/etc/audio/sku_parrot/mixer_paths_parrot_qrd_sku1.xml
-vendor/etc/audio/sku_parrot/resourcemanager_parrot_idp.xml
-vendor/etc/audio/sku_parrot/resourcemanager_parrot_idp_sku1.xml
-vendor/etc/audio/sku_parrot/resourcemanager_parrot_qrd.xml
-vendor/etc/audio/sku_parrot/resourcemanager_parrot_qrd_sku1.xml
-vendor/etc/audio/sku_parrot/resourcemanager_upd.xml
-vendor/etc/audio/sku_parrot_qssi/audio_policy_configuration.xml
-vendor/etc/audio/sku_ravelin/audio_effects.conf
-vendor/etc/audio/sku_ravelin/audio_effects.xml
-vendor/etc/audio/sku_ravelin/audio_policy_configuration.xml
-vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_idp.xml
-vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_idp_wsahac.xml
-vendor/etc/audio/sku_ravelin/mixer_paths_ravelin_qrd.xml
-vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_idp.xml
-vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_idp_wsahac.xml
-vendor/etc/audio/sku_ravelin/resourcemanager_ravelin_qrd.xml
-vendor/etc/audio/sku_ravelin/resourcemanager_upd.xml
-vendor/etc/audio/sku_ravelin_qssi/audio_policy_configuration.xml
-vendor/etc/a2dp_audio_policy_configuration.xml
-vendor/etc/audio_policy_volumes.xml
-vendor/etc/bluetooth_qti_audio_policy_configuration.xml
-vendor/etc/bluetooth_qti_hearing_aid_audio_policy_configuration.xml
-vendor/etc/default_volume_tables.xml
-vendor/etc/r_submix_audio_policy_configuration.xml
-vendor/etc/usb_audio_policy_configuration.xml
 
 # Audio calibration
-odm/etc/lvacfs_params/2mic/LVACFS_Calibration360_2mic.dat
-odm/etc/lvacfs_params/2mic/LVACFS_Configuration.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID10_MIC_VR.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID11_HE.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID12_HE_APP1.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID13_HE_APP2.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID14_HE_Cam.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID15_HE_Conference.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID16_HE_Fast.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID17_HE_Interview.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID18_HE_Unprocess.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID19_HE_Voice.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID1_MIC_Normal.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID20_HE_VR.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID21_USB_Normal.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID22_USB_APP1.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID23_BT_Normal.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID24_BT_APP1.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID25_2mic_zoom.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID2_MIC_APP1.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID3_MIC_APP2.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID4_MIC_Cam.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID5_MIC_Conference.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID6_MIC_Fast.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID7_MIC_Interview.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID8_MIC_Unprocess.txt
-odm/etc/lvacfs_params/2mic/LVACFS_Parameter_ID9_MIC_Voice.txt
-odm/etc/lvacfs_params/2mic/audiozoom_1.txt
-odm/etc/lvacfs_params/2mic/audiozoom_10.txt
-odm/etc/lvacfs_params/2mic/audiozoom_11.txt
-odm/etc/lvacfs_params/2mic/audiozoom_12.txt
-odm/etc/lvacfs_params/2mic/audiozoom_13.txt
-odm/etc/lvacfs_params/2mic/audiozoom_14.txt
-odm/etc/lvacfs_params/2mic/audiozoom_15.txt
-odm/etc/lvacfs_params/2mic/audiozoom_16.txt
-odm/etc/lvacfs_params/2mic/audiozoom_17.txt
-odm/etc/lvacfs_params/2mic/audiozoom_18.txt
-odm/etc/lvacfs_params/2mic/audiozoom_19.txt
-odm/etc/lvacfs_params/2mic/audiozoom_2.txt
-odm/etc/lvacfs_params/2mic/audiozoom_20.txt
-odm/etc/lvacfs_params/2mic/audiozoom_21.txt
-odm/etc/lvacfs_params/2mic/audiozoom_22.txt
-odm/etc/lvacfs_params/2mic/audiozoom_23.txt
-odm/etc/lvacfs_params/2mic/audiozoom_24.txt
-odm/etc/lvacfs_params/2mic/audiozoom_25.txt
-odm/etc/lvacfs_params/2mic/audiozoom_3.txt
-odm/etc/lvacfs_params/2mic/audiozoom_4.txt
-odm/etc/lvacfs_params/2mic/audiozoom_5.txt
-odm/etc/lvacfs_params/2mic/audiozoom_6.txt
-odm/etc/lvacfs_params/2mic/audiozoom_7.txt
-odm/etc/lvacfs_params/2mic/audiozoom_8.txt
-odm/etc/lvacfs_params/2mic/audiozoom_9.txt
 
 # Automotive
 vendor/lib/vendor.qti.hardware.automotive.vehicle@1.0.so
@@ -354,9 +148,7 @@ vendor/lib64/libsoc_helper.so
 # Bluetooth (A2DP)
 system_ext/lib/com.qualcomm.qti.bluetooth_audio@1.0.so;MODULE_SUFFIX=_system_ext
 system_ext/lib64/com.qualcomm.qti.bluetooth_audio@1.0.so;MODULE_SUFFIX=_system_ext
-vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl.so
 vendor/lib/hw/android.hardware.bluetooth@1.0-impl-qti.so
-vendor/lib/hw/audio.bluetooth.default.so
 vendor/lib/hw/audio.bluetooth_qti.default.so
 vendor/lib/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
 vendor/lib/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so
@@ -364,14 +156,11 @@ vendor/lib/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so
 vendor/lib/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
 vendor/lib/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so
 vendor/lib/com.qualcomm.qti.bluetooth_audio@1.0.so
-vendor/lib/libbluetooth_audio_session.so
 vendor/lib/libbluetooth_audio_session_qti.so
 vendor/lib/libbluetooth_audio_session_qti_2_1.so
 vendor/lib/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib/vendor.qti.hardware.bluetooth_sar@1.1.so
-vendor/lib64/hw/android.hardware.bluetooth.audio@2.0-impl.so
 vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so
-vendor/lib64/hw/audio.bluetooth.default.so
 vendor/lib64/hw/audio.bluetooth_qti.default.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so
@@ -379,7 +168,6 @@ vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so
 vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so
 vendor/lib64/com.qualcomm.qti.bluetooth_audio@1.0.so
-vendor/lib64/libbluetooth_audio_session.so
 vendor/lib64/libbluetooth_audio_session_qti.so
 vendor/lib64/libbluetooth_audio_session_qti_2_1.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
@@ -2736,26 +2524,9 @@ vendor/lib64/vendor.qti.hardware.vpp@1.3.so
 vendor/lib64/vendor.qti.hardware.vpp@2.0.so
 
 # Media (Dolby)
-system/etc/dolby_vision.cfg
-odm/bin/hw/vendor.dolby_sp.hardware.dmssp@2.0-service
 # odm/bin/hw/vendor.dolby_sp.media.c2@1.0-service (deprecated HIDL C2 crashing on Android 16)
-odm/etc/dolby/multimedia_dolby_dax_default.xml
-# odm/etc/init/vendor.dolby.media.c2@1.0-service.rc
-odm/etc/init/vendor.dolby_sp.hardware.dmssp@2.0-service.rc
-odm/etc/vintf/manifest/vendor.dolby.hardware.dms.xml
-# odm/etc/vintf/manifest/vendor.dolby.media.c2@1.0-service.xml
-odm/lib/libdlbdsservice_sp.so
-odm/lib/vendor.dolby_sp.hardware.dmssp@2.0-impl.so
-odm/lib/vendor.dolby_sp.hardware.dmssp@2.0.so
-odm/lib64/libcodec2_store_dolby_sp.so
-odm/lib64/libdlbdsservice_sp.so
-odm/lib64/vendor.dolby_sp.hardware.dmssp@2.0-impl.so
-odm/lib64/vendor.dolby_sp.hardware.dmssp@2.0.so
 
 # Media configs
-odm/etc/media_codecs_c2.xml
-odm/etc/media_codecs_c2_dolby_audio.xml
-odm/etc/media_codecs_vendor_oplus.xml
 odm/etc/media_profiles_V1_0.xml
 vendor/etc/media_codecs.xml
 vendor/etc/media_codecs_c2_audio.xml
@@ -2774,7 +2545,6 @@ vendor/etc/media_codecs_performance_parrot_v1.xml
 vendor/etc/media_codecs_performance_parrot_v2.xml
 vendor/etc/media_codecs_performance_ravelin.xml
 vendor/etc/media_codecs_ravelin.xml
-vendor/etc/media_codecs_vendor_audio.xml
 vendor/etc/media_profiles.xml
 vendor/etc/media_profiles_V1_0.xml
 vendor/etc/media_profiles_parrot_v0.xml
@@ -3882,20 +3652,9 @@ vendor/lib64/hw/vendor.qti.hardware.soter@1.0-impl.so
 vendor/lib64/vendor.qti.hardware.soter@1.0.so
 
 # Soundtrigger
-vendor/lib/hw/android.hardware.soundtrigger@2.1-impl.so
-vendor/lib/hw/android.hardware.soundtrigger@2.2-impl.so
-vendor/lib/hw/android.hardware.soundtrigger@2.3-impl.so
-vendor/lib/hw/sound_trigger.primary.parrot.so
 vendor/lib/liblistensoundmodel2vendor.so
-vendor/lib/vendor.qti.hardware.ListenSoundModel@1.0-impl.so
-vendor/lib/vendor.qti.hardware.ListenSoundModel@1.0.so
 vendor/lib/vendor.qti.voiceprint@1.0.so
-vendor/lib64/hw/android.hardware.soundtrigger@2.2-impl.so
-vendor/lib64/hw/android.hardware.soundtrigger@2.3-impl.so
-vendor/lib64/hw/sound_trigger.primary.parrot.so
 vendor/lib64/liblistensoundmodel2vendor.so
-vendor/lib64/vendor.qti.hardware.ListenSoundModel@1.0-impl.so
-vendor/lib64/vendor.qti.hardware.ListenSoundModel@1.0.so
 vendor/lib64/vendor.qti.voiceprint@1.0.so
 
 # Storage firmware
@@ -5374,7 +5133,6 @@ odm/bin/oplus_sensor_test
 odm/bin/oplus_sys_daemon
 odm/bin/opnscr_aidl
 odm/bin/sharebufferTest
-odm/bin/tinyplay_ftm
 odm/bin/touchDaemon
 odm/bin/touchHidlTest
 odm/bin/wifi_diag
@@ -5419,7 +5177,6 @@ odm/etc/vintf/manifest/manifest_engineer_aidl.xml
 odm/etc/vintf/manifest/manifest_misc_aidl.xml
 odm/etc/vintf/manifest/manifest_nfc_pn560.xml
 odm/etc/vintf/manifest/manifest_oplusSensor_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_bluetooth_audio_extend.xml
 odm/etc/vintf/manifest/manifest_oplus_cameraextension_aidl.xml
 odm/etc/vintf/manifest/manifest_oplus_cammidasservice_aidl.xml
 odm/etc/vintf/manifest/manifest_oplus_charger_aidl.xml
@@ -5437,7 +5194,6 @@ odm/etc/vintf/manifest/manifest_oplus_nfcExtns.xml
 odm/etc/vintf/manifest/manifest_oplus_nfc_aidl.xml
 odm/etc/vintf/manifest/manifest_oplus_sendextcamcmd.xml
 odm/etc/vintf/manifest/manifest_oplus_stability_project_aidl.xml
-odm/etc/vintf/manifest/manifest_oplus_virtualdevice_audio.xml
 odm/etc/vintf/manifest/manifest_powermonitor_aidl.xml
 odm/etc/vintf/manifest/manifest_rpmh_aidl.xml
 odm/etc/vintf/manifest/manifest_secure_element.xml
@@ -5452,9 +5208,6 @@ odm/etc/vintf/telephony_manifest_ssss.xml
 odm/etc/Diag.cfg
 odm/etc/QtiFtmPublicKey.pem
 odm/etc/aac_richtap.config
-odm/etc/audio.cfg
-odm/etc/backend_conf.xml
-odm/etc/binaural_record_algo_coeffs.xml
 odm/etc/bluetooth.cfg
 odm/etc/boe_bf088_ab319_cinema_eyeprotect_data.xml
 odm/etc/boe_bf088_ab319_colorful_eyeprotect_data.xml
@@ -5470,12 +5223,10 @@ odm/etc/boeab727_ili7838e_eyeprotect_data.xml
 odm/etc/boeab727_ili7838e_srgb_eyeprotect_data.xml
 odm/etc/bsp_storage_core_config_update.xml
 odm/etc/charge.cfg
-odm/etc/compatibility_matrix_oplus_bluetooth_audio_extend.xml
 odm/etc/custom_power.cfg
 odm/etc/default.cfg
 odm/etc/fingerprint.json
 odm/etc/flags.prop
-odm/etc/ftm_mixer_paths.xml
 odm/etc/gps.cfg
 odm/etc/gps_modem.cfg
 odm/etc/malloc.conf
@@ -5489,7 +5240,6 @@ odm/etc/modem_voice.cfg
 odm/etc/oplus.fstab
 odm/etc/plugin_config.xml
 odm/etc/power_stats_config.xml
-odm/etc/resourcemanager.xml
 odm/etc/samsung1024_amb655uv01_eyeprotect_data.xml
 odm/etc/samsung1024_amb655uv01_srgb_eyeprotect_data.xml
 odm/etc/samsung1024_ana6706_cinema_eyeprotect_data.xml
@@ -5515,7 +5265,6 @@ odm/etc/tmab727_ili7838a_colorful_eyeprotect_data.xml
 odm/etc/tmab727_ili7838a_eyeprotect_data.xml
 odm/etc/tmab727_ili7838a_srgb_eyeprotect_data.xml
 odm/etc/ueventd.reserve.rc
-odm/etc/usecaseKvManager.xml
 odm/etc/virtualcamera.json
 odm/etc/wifi.cfg
 odm/firmware/cs_press.bin
@@ -5530,8 +5279,6 @@ odm/lib/aiboost/libQnnHtp.so;MODULE_SUFFIX=_aiboost
 odm/lib/aiboost/libQnnHtpPrepare.so;MODULE_SUFFIX=_aiboost
 odm/lib/aiboost/libQnnHtpV69Stub.so;MODULE_SUFFIX=_aiboost
 odm/lib/aiboost/libQnnSystem.so;MODULE_SUFFIX=_aiboost
-odm/lib/hw/libbinaural_record_dolby-2.0.so
-odm/lib/hw/vendor.oplus.hardware.bluetooth_audio_extend@2.1-impl.so
 odm/lib/jcos_nq_client.so
 odm/lib/lib-virtual-modem-protos.so
 odm/lib/lib2DSlender.so
@@ -5573,7 +5320,6 @@ odm/lib/libVDSuperPhotoAPI.so
 odm/lib/libVDUpScale.so
 odm/lib/libWaterMode.so
 odm/lib/lib_cryptoeng_api.so
-odm/lib/lib_lvacfs.so
 odm/lib/libaiboost_qnn_sr.so
 odm/lib/libaiboost_sr.so
 odm/lib/libaiboost_ubwc.so
@@ -5596,7 +5342,6 @@ odm/lib/libcdm_protos.so
 odm/lib/libcommcenterfw.so
 odm/lib/libcommcenterutils.so
 odm/lib/libcvface_api.so
-odm/lib/libdeccfg_sp.so
 odm/lib/libdmtp-protos-lite.so
 odm/lib/libdmtp.so
 odm/lib/libdmtpclient.so
@@ -5606,7 +5351,6 @@ odm/lib/libextendfile.so
 odm/lib/libextensionlayer.so
 odm/lib/libft3683g.so
 odm/lib/libhyperlapse.so
-odm/lib/liblvacfs_wrapper.so
 odm/lib/libmsnativefilter.so
 odm/lib/libnpu.so
 odm/lib/libop-ai-beauty-body-detection.so
@@ -5672,8 +5416,6 @@ odm/lib64/aiframe/libQnnSystem.so;MODULE_SUFFIX=_aiframe
 odm/lib64/aiframe/libaiboost_qnn_external_delegate.so
 odm/lib64/aiframe/libqcom_llm.so
 odm/lib64/aiframe/libtransformer_lite.so
-odm/lib64/hw/libbinaural_record_dolby-2.0.so
-odm/lib64/hw/vendor.oplus.hardware.bluetooth_audio_extend@2.1-impl.so
 odm/lib64/jcos_nq_client.so
 odm/lib64/lib-virtual-modem-protos.so
 odm/lib64/lib2DSlender.so
@@ -5748,7 +5490,6 @@ odm/lib64/libWaterMode.so
 odm/lib64/libXDocProcessSDK.so
 odm/lib64/libYTCommon.so
 odm/lib64/lib_cryptoeng_api.so
-odm/lib64/lib_lvacfs.so
 odm/lib64/libaiboost.so
 odm/lib64/libaiboost_llm.so
 odm/lib64/libaiboost_qnn_sr.so
@@ -5778,13 +5519,10 @@ odm/lib64/libcalculator.so
 odm/lib64/libcalculator_htp.so
 odm/lib64/libcdm_metrics_protos.so
 odm/lib64/libcdm_protos.so
-odm/lib64/libcodec2_soft_ac4dec_sp.so
-odm/lib64/libcodec2_soft_ddpdec_sp.so
 odm/lib64/libcommcenterfw.so
 odm/lib64/libcommcenterutils.so
 odm/lib64/libcreatebin.so
 odm/lib64/libcvface_api.so
-odm/lib64/libdeccfg_sp.so
 odm/lib64/libdisplayhidlapis.so
 odm/lib64/libdmtp-protos-lite.so
 odm/lib64/libdmtp.so
@@ -5798,7 +5536,6 @@ odm/lib64/libft3683g.so
 odm/lib64/libfuai_vendor.so
 odm/lib64/libhyperlapse.so
 odm/lib64/libiceainr.so
-odm/lib64/liblvacfs_wrapper.so
 odm/lib64/libmindroid-app.so
 odm/lib64/libmindroid-framework.so
 odm/lib64/libmotionblur.so
@@ -5921,19 +5658,12 @@ odm/init.oplus.seccommon.rc
 odm/vendor.aac.hardware.richtap.vibrator-timestamp
 vendor/app/CACertService/CACertService.apk
 vendor/bin/hw/capabilityconfigstoretest
-vendor/bin/hw/vendor.qti.hardware.AGMIPC@1.0-service
 vendor/bin/hw/vendor.qti.hardware.lights.service
 vendor/bin/hw/vendor.qti.psiclient@1.0-service
 vendor/bin/qmi-framework-tests/qmi_test_mt_client_init_instance
 vendor/bin/KmInstallKeybox
-vendor/bin/PalTest
 vendor/bin/PktRspTest
-vendor/bin/agmcap
-vendor/bin/agmcompressplay
-vendor/bin/agmplay
 vendor/bin/athdiag
-vendor/bin/audioadsprpcd
-vendor/bin/audioflacapp
 vendor/bin/ccid_daemon_nr
 vendor/bin/cnss_diag
 vendor/bin/ctrlapp_dut
@@ -6035,9 +5765,7 @@ vendor/etc/init/qttestservice.rc
 vendor/etc/init/shsusrd.rc
 vendor/etc/init/trusteduilistener.rc
 vendor/etc/init/vendor.dpmd.rc
-vendor/etc/init/vendor.qti.audio-adsprpc-service.rc
 vendor/etc/init/vendor.qti.diag.rc
-vendor/etc/init/vendor.qti.hardware.AGMIPC@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.lights.service.rc
 vendor/etc/init/vendor.qti.psiclient@1.0-service.rc
 vendor/etc/init/vendor.sensors.qesdk.rc
@@ -6084,8 +5812,6 @@ vendor/etc/seccomp_policy/sensors-qesdk.policy
 vendor/etc/ssg/ta_config.json
 vendor/etc/ssg/tz_whitelist.json
 vendor/etc/vintf/manifest/c2_manifest_vendor_audio.xml
-vendor/etc/vintf/manifest/manifest_non_qmaa.xml
-vendor/etc/vintf/manifest/manifest_non_qmaa_extn.xml
 vendor/etc/vintf/manifest/oplus_wifi_hostapd_device_without_wigig.xml
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
 vendor/etc/vintf/manifest/vendor.qti.hardware.lights.service.xml
@@ -6101,7 +5827,6 @@ vendor/etc/Oplus_QC_LTM_SM8475_2022_07_05.pfm
 vendor/etc/SVIConfig_4095.xml
 vendor/etc/batching.conf
 vendor/etc/cacert_location.pem
-vendor/etc/card-defs.xml
 vendor/etc/charger_fw_fstab.qti
 vendor/etc/excluded-input-devices.xml
 vendor/etc/fstab-wlan.qcom
@@ -6130,7 +5855,6 @@ vendor/etc/targetParmNature.txt
 vendor/etc/targetParmVivid.txt
 vendor/etc/telephony_packages.xml
 vendor/etc/ueventd.rc
-vendor/etc/usecaseKvManager.xml
 vendor/etc/vmmgr.conf
 vendor/etc/xtra_root_cert.pem
 vendor/firmware/dpAP_full.mbn
@@ -6204,24 +5928,13 @@ vendor/lib/libPanelChaplin.so
 vendor/lib/libQTEEConnector_listener.so
 vendor/lib/libQcelp13SwCodec.so
 vendor/lib/libTrustedInputUtils.so
-vendor/lib/lib_bt_aptx.so
-vendor/lib/lib_bt_ble.so
-vendor/lib/lib_bt_bundle.so
 vendor/lib/libadm.so
 vendor/lib/libadreno_app_profiles.so
-vendor/lib/libagm.so
-vendor/lib/libagm_compress_plugin.so
-vendor/lib/libagm_mixer_plugin.so
-vendor/lib/libagm_pcm_plugin.so
-vendor/lib/libagmmixer.so
 vendor/lib/libaidenoiser.so
 vendor/lib/libaidenoiserv2.so
-vendor/lib/libats.so
-vendor/lib/libaudio_log_utils.so
 vendor/lib/libbacklight-calib.so
 vendor/lib/libbase64.so
 vendor/lib/libbatching.so
-vendor/lib/libbatterylistener.so
 vendor/lib/libbitmlengine.so
 vendor/lib/libboot_control_qti.so;DISABLE_CHECKELF
 vendor/lib/libbt-hidlclient.so
@@ -6246,7 +5959,6 @@ vendor/lib/libeai_fixed_32.so
 vendor/lib/libengineplugin.so
 vendor/lib/libesesbprovision.so
 vendor/lib/libfastcrc.so
-vendor/lib/libfmpal.so
 vendor/lib/libgame_enhance.so
 vendor/lib/libgamepoweroptfeature.so
 vendor/lib/libgeofencing.so
@@ -6281,7 +5993,6 @@ vendor/lib/liblocdiagiface.so
 vendor/lib/liblowi_wifihal.so
 vendor/lib/liblqe.so
 vendor/lib/libmasc.so
-vendor/lib/libmcs.so
 vendor/lib/libmctfengine_stub.so
 vendor/lib/libmdsprpc.so
 vendor/lib/libmemutils.so
@@ -6299,12 +6010,10 @@ vendor/lib/libnetmgrext_interface_server.so
 vendor/lib/liboemaids_vendor.so
 vendor/lib/libopestriping.so
 vendor/lib/libops.so
-vendor/lib/libpalclient.so
 vendor/lib/libperfioctl.so
 vendor/lib/libpowercallback.so
 vendor/lib/libpowercore.so
 vendor/lib/libpsmoptfeature.so
-vendor/lib/libqc2audio_hwaudiocodec.so
 vendor/lib/libqc2audio_swaudiocodec.so
 vendor/lib/libqc2colorconvertfilter.so
 vendor/lib/libqc2filter.so
@@ -6345,7 +6054,6 @@ vendor/lib/libqtbase.so
 vendor/lib/libqti-iopd.so
 vendor/lib/libqti-perfd.so
 vendor/lib/libqti-utils.so
-vendor/lib/libqtigefar.so
 vendor/lib/libqtjsonhelper.so
 vendor/lib/libqtnodes.so
 vendor/lib/libqtr_sdk.so;DISABLE_CHECKELF
@@ -6367,7 +6075,6 @@ vendor/lib/libslimclient.so
 vendor/lib/libsmemlog.so
 vendor/lib/libsnapdragoncolor-manager.so
 vendor/lib/libsnapdragoncolor-qdcm.so
-vendor/lib/libsndcardparser.so
 vendor/lib/libsns_device_mode_stub.so
 vendor/lib/libsns_registry_skel.so
 vendor/lib/libsoc_helper_jni.so
@@ -6397,7 +6104,6 @@ vendor/lib/vendor.libdpmfdmgr.so
 vendor/lib/vendor.libdpmframework.so;DISABLE_CHECKELF
 vendor/lib/vendor.libdpmtcm.so
 vendor/lib/vendor.libmwqemiptablemgr.so
-vendor/lib/vendor.qti.hardware.AGMIPC@1.0-impl.so
 vendor/lib64/btaudio_offload_if.so
 vendor/lib64/camx.device@3.4-ext-impl.so
 vendor/lib64/camx.device@3.5-ext-impl.so
@@ -6425,27 +6131,16 @@ vendor/lib64/libPanelChaplin.so
 vendor/lib64/libQTEEConnector_listener.so
 vendor/lib64/libQcelp13SwCodec.so
 vendor/lib64/libTrustedInputUtils.so
-vendor/lib64/lib_bt_aptx.so
-vendor/lib64/lib_bt_ble.so
-vendor/lib64/lib_bt_bundle.so
 vendor/lib64/libadaptlaunch.so
 vendor/lib64/libadm.so
 vendor/lib64/libadreno_app_profiles.so
-vendor/lib64/libagm.so
-vendor/lib64/libagm_compress_plugin.so
-vendor/lib64/libagm_mixer_plugin.so
-vendor/lib64/libagm_pcm_plugin.so
-vendor/lib64/libagmmixer.so
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libaidenoiserv2.so
 vendor/lib64/libapengine.so
 vendor/lib64/libappclassifier.so
-vendor/lib64/libats.so
-vendor/lib64/libaudio_log_utils.so
 vendor/lib64/libbacklight-calib.so
 vendor/lib64/libbase64.so
 vendor/lib64/libbatching.so
-vendor/lib64/libbatterylistener.so
 vendor/lib64/libbitmlengine.so
 vendor/lib64/libboot_control_qti.so;DISABLE_CHECKELF
 vendor/lib64/libbt-hidlclient.so
@@ -6472,7 +6167,6 @@ vendor/lib64/libembmsservice.so
 vendor/lib64/libengineplugin.so
 vendor/lib64/libesesbprovision.so
 vendor/lib64/libfastcrc.so
-vendor/lib64/libfmpal.so
 vendor/lib64/libgame_enhance.so
 vendor/lib64/libgamepoweroptfeature.so
 vendor/lib64/libgarden.so
@@ -6514,7 +6208,6 @@ vendor/lib64/liblocdiagiface.so
 vendor/lib64/liblowi_wifihal.so
 vendor/lib64/liblqe.so
 vendor/lib64/libmasc.so
-vendor/lib64/libmcs.so
 vendor/lib64/libmctfengine_stub.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libmemperfd.so
@@ -6535,7 +6228,6 @@ vendor/lib64/libnetmgrext_interface_server.so
 vendor/lib64/liboemaids_vendor.so
 vendor/lib64/libopestriping.so
 vendor/lib64/libops.so
-vendor/lib64/libpalclient.so
 vendor/lib64/libperfioctl.so
 vendor/lib64/libpowercallback.so
 vendor/lib64/libpowercore.so
@@ -6616,7 +6308,6 @@ vendor/lib64/libslimclient.so
 vendor/lib64/libsmemlog.so
 vendor/lib64/libsnapdragoncolor-manager.so
 vendor/lib64/libsnapdragoncolor-qdcm.so
-vendor/lib64/libsndcardparser.so
 vendor/lib64/libsns_device_mode_stub.so
 vendor/lib64/libsns_registry_skel.so
 vendor/lib64/libsoc_helper_jni.so
@@ -6647,6 +6338,5 @@ vendor/lib64/vendor.libdpmfdmgr.so
 vendor/lib64/vendor.libdpmframework.so;DISABLE_CHECKELF
 vendor/lib64/vendor.libdpmtcm.so
 vendor/lib64/vendor.libmwqemiptablemgr.so
-vendor/lib64/vendor.qti.hardware.AGMIPC@1.0-impl.so
 vendor/oplus/media/oplus_ftm.wav
 vendor/oplus/media/oplus_ftm_smart_pa.wav

@@ -1,21 +1,5 @@
 <compatibility-matrix version="1.0" type="framework">
     <hal format="hidl" optional="true">
-        <name>vendor.dolby_sp.hardware.dmssp</name>
-        <version>2.0</version>
-        <interface>
-            <name>IDms</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl" optional="true">
-        <name>vendor.oplus.hardware.bluetooth_audio_extend</name>
-        <version>2.1</version>
-        <interface>
-            <name>IBluetoothAudioProvidersFactory</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl" optional="true">
         <name>vendor.oplus.hardware.cryptoeng</name>
         <version>1.0</version>
         <interface>
@@ -164,14 +148,6 @@
         <version>1.0</version>
         <interface>
             <name>ITransmessge</name>
-            <instance>default</instance>
-        </interface>
-    </hal>
-    <hal format="hidl" optional="true">
-        <name>vendor.oplus.hardware.virtual_device.audio</name>
-        <version>1.0</version>
-        <interface>
-            <name>IStatusProvider</name>
             <instance>default</instance>
         </interface>
     </hal>

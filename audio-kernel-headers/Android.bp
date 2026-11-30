@@ -1,0 +1,22 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+cc_library_headers {
+    name: "audio_kernel_headers",
+    defaults: ["generated_kernel_header_defaults"],
+    export_include_dirs: ["uapi"],
+    vendor_available: true,
+    recovery_available: true,
+}
+
+cc_library_headers {
+    name: "qti_audio_kernel_uapi",
+    defaults: ["generated_kernel_header_defaults"],
+    export_include_dirs: ["uapi"],
+    vendor_available: true,
+    recovery_available: true,
+}

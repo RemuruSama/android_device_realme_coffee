@@ -260,3 +260,11 @@ prebuilt_etc {
     src: "etc/fstab.qcom",
     vendor: true,
 }
+
+prebuilt_etc {
+    name: "vendor.qti.audio-adsprpc-service.odm.rc",
+    src: "etc/vendor.qti.audio-adsprpc-service.rc",
+    filename: "vendor.qti.audio-adsprpc-service.rc",
+    sub_dir: "init",
+    device_specific: true,
+}

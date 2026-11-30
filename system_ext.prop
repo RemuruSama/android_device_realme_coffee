@@ -1,6 +1,3 @@
-# Audio
-ro.audio.ihaladaptervendorextension_enabled=true
-
 # Bluetooth
 bluetooth.device.class_of_device=90,2,12
 bluetooth.hfp.codec_aptx_voice.enabled=true
@@ -85,7 +82,6 @@ persist.sys.oiface.enable=2
 persist.sys.oiface.feature=oiface:1f,oifaceim:ffffffff
 persist.sys.oplus.bt.acl_optimize=true
 persist.sys.oplus.bt.auido_optimize=true
-persist.sys.oplus.bt.binaural_record=true
 persist.sys.oplus.bt.cache_evt_pack_log_rate=0,0,15,20,30,0,0,15,15,0,15,0,10,0,15,0,3,0
 persist.sys.oplus.bt.cache_hci_qca_log_ids=0
 persist.sys.oplus.bt.cache_hcilog_allow_all_devices=1
