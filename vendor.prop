@@ -251,7 +251,6 @@ ro.vendor.beluga.p=0x3
 ro.vendor.beluga.s=0x900
 ro.vendor.beluga.t=0x240
 ro.vendor.perf-hal.ver=2.3
-ro.vendor.perf.scroll_opt=1
 ro.vendor.qspm.enable=true
 ro.virtual_ab.compression.enabled=true
 sys.usb.mtp.batchcancel=1

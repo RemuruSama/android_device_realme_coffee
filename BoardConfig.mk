@@ -245,6 +245,9 @@ $(call soong_config_set_bool,OPLUS_LINEAGE_LIVEDISPLAY_HAL,ENABLE_AF,true)
 # Touch
 $(call soong_config_set_bool,OPLUS_LINEAGE_TOUCH_HAL,ENABLE_TG,true)
 
+# Omit QTI perfd dlopen/dlsym UAH hooks so libqti-perfd uses native QTI sysfs perflock
+$(call soong_config_set_bool,OPLUS_UAH_CLIENT,OMIT_PERFD_HOOKS,true)
+
 # Wi-Fi
 BOARD_WLAN_DEVICE := qcwcn
 BOARD_HOSTAPD_DRIVER := NL80211
