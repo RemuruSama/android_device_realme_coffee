@@ -192,6 +192,19 @@ blob_fixups: blob_fixups_user_type = {
     'odm/bin/hw/vendor-oplus-hardware-performance-V1-service': blob_fixup()
         .add_needed('libprocessgroup_shim.so'),
     (
+        'odm/lib/libdlbdsservice_sp.so',
+        'odm/lib/libdlbpreg_sp.so',
+        'odm/lib/soundfx/libdlbvol_sp.so',
+        'odm/lib/soundfx/libswdap_sp.so',
+        'odm/lib/soundfx/libswspatializer.so',
+        'odm/lib64/libdlbdsservice_sp.so',
+        'odm/lib64/libdlbpreg_sp.so',
+        'odm/lib64/soundfx/libdlbvol_sp.so',
+        'odm/lib64/soundfx/libswdap_sp.so',
+        'odm/lib64/soundfx/libswspatializer.so',
+    ): blob_fixup()
+        .add_needed('libstagefright_foundation_dolby.so'),
+    (
         'vendor/bin/hw/android.hardware.security.keymint-service-qti',
         'vendor/lib/libqtikeymint.so',
         'vendor/lib64/libqtikeymint.so',

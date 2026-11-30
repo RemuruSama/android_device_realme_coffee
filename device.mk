@@ -247,6 +247,7 @@ $(call inherit-product, hardware/oplus/overlay/qssi/qssi.mk)
 # Inherit the proprietary files
 $(call inherit-product, vendor/oplus/ossi/ossi-vendor.mk)
 
-# Dolby Codec2 Service
+# Dolby Codec2 Service & AHandler compatibility shim
 PRODUCT_PACKAGES += \
+    libstagefright_foundation_dolby \
     vendor.dolby_sp.media.c2@1.0-service

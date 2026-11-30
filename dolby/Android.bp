@@ -29,3 +29,23 @@ cc_binary {
 
     compile_multilib: "64",
 }
+
+cc_library_shared {
+    name: "libstagefright_foundation_dolby",
+    vendor: true,
+    compile_multilib: "both",
+    sanitize: {
+        cfi: false,
+    },
+
+    srcs: [
+        "AHandlerShim.cpp",
+    ],
+
+    shared_libs: [
+        "libcutils",
+        "liblog",
+        "libstagefright_foundation",
+        "libutils",
+    ],
+}
