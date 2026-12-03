@@ -23,7 +23,144 @@
     <!-- Whether the device supports always on display -->
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
 
-    <!-- The type of the light sensor to be used by the display framework for things like
-         auto-brightness. Sensortek STK32600 Wise Light Sensor on Parrot is qti.sensor.wise_light. -->
-    <string name="config_displayLightSensorType" translatable="false">qti.sensor.wise_light</string>
+    <!-- Use standard android.sensor.light exposed by sensors.ssc_oplus sub-HAL wrapper -->
+    <string name="config_displayLightSensorType" translatable="false"></string>
+
+    <!-- Minimum/default/maximum backlight levels aligned with display_port_130.xml (bl 8..4095) -->
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.001954</item>
+    <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
+    <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.429304</item>
+
+    <!-- Clear legacy 0..255 auto-brightness table from common overlay in favor of nits mapping -->
+    <integer-array name="config_autoBrightnessLcdBacklightValues">
+    </integer-array>
+
+    <!-- Ambient lux control points (stock lux_table id="37" + hbm_lux_table id="37") -->
+    <integer-array name="config_autoBrightnessLevels">
+        <item>2</item>
+        <item>4</item>
+        <item>6</item>
+        <item>8</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>25</item>
+        <item>30</item>
+        <item>40</item>
+        <item>45</item>
+        <item>50</item>
+        <item>55</item>
+        <item>60</item>
+        <item>65</item>
+        <item>70</item>
+        <item>75</item>
+        <item>80</item>
+        <item>95</item>
+        <item>100</item>
+        <item>120</item>
+        <item>140</item>
+        <item>160</item>
+        <item>180</item>
+        <item>200</item>
+        <item>220</item>
+        <item>240</item>
+        <item>260</item>
+        <item>280</item>
+        <item>300</item>
+        <item>320</item>
+        <item>340</item>
+        <item>360</item>
+        <item>380</item>
+        <item>400</item>
+        <item>420</item>
+        <item>440</item>
+        <item>460</item>
+        <item>480</item>
+        <item>500</item>
+        <item>700</item>
+        <item>900</item>
+        <item>1100</item>
+        <item>1300</item>
+        <item>1500</item>
+        <item>1700</item>
+        <item>1900</item>
+        <item>2000</item>
+        <item>2500</item>
+        <item>2800</item>
+        <item>3100</item>
+        <item>3400</item>
+        <item>3700</item>
+        <item>4000</item>
+        <item>5000</item>
+        <item>8700</item>
+        <item>20101</item>
+        <item>30101</item>
+        <item>40101</item>
+        <item>60101</item>
+    </integer-array>
+
+    <!-- Target physical brightness in nits corresponding to config_autoBrightnessLevels (N+1) -->
+    <array name="config_autoBrightnessDisplayValuesNits">
+        <item>2.0</item>
+        <item>10.0</item>
+        <item>18.0</item>
+        <item>23.0</item>
+        <item>29.0</item>
+        <item>35.0</item>
+        <item>48.0</item>
+        <item>55.0</item>
+        <item>60.0</item>
+        <item>65.0</item>
+        <item>69.0</item>
+        <item>71.0</item>
+        <item>73.0</item>
+        <item>75.0</item>
+        <item>77.0</item>
+        <item>78.0</item>
+        <item>79.0</item>
+        <item>79.0</item>
+        <item>80.0</item>
+        <item>82.0</item>
+        <item>85.0</item>
+        <item>87.0</item>
+        <item>89.0</item>
+        <item>91.0</item>
+        <item>94.0</item>
+        <item>97.0</item>
+        <item>99.0</item>
+        <item>101.0</item>
+        <item>103.0</item>
+        <item>105.0</item>
+        <item>107.0</item>
+        <item>110.0</item>
+        <item>112.0</item>
+        <item>115.0</item>
+        <item>117.0</item>
+        <item>120.0</item>
+        <item>122.0</item>
+        <item>125.0</item>
+        <item>127.0</item>
+        <item>130.0</item>
+        <item>134.0</item>
+        <item>157.0</item>
+        <item>186.0</item>
+        <item>210.0</item>
+        <item>220.0</item>
+        <item>235.0</item>
+        <item>255.0</item>
+        <item>270.0</item>
+        <item>280.0</item>
+        <item>310.0</item>
+        <item>340.0</item>
+        <item>362.0</item>
+        <item>380.0</item>
+        <item>400.0</item>
+        <item>420.0</item>
+        <item>500.0</item>
+        <item>600.0</item>
+        <item>650.0</item>
+        <item>700.0</item>
+        <item>750.0</item>
+        <item>800.0</item>
+    </array>
 </resources>

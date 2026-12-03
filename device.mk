@@ -186,7 +186,8 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    android.hardware.sensors@2.1-service.multihal
+    android.hardware.sensors@2.1-service.multihal \
+    sensors.ssc_oplus
 
 # Touch
 PRODUCT_PACKAGES += \
@@ -291,8 +292,13 @@ PRODUCT_PACKAGES += \
     libhidlbase_shim \
     libprocessgroup_shim
 
+# Display configuration
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/display/display_port_130.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_port_130.xml
+
 # Sensors configuration
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     $(LOCAL_PATH)/configs/sensors/parrot_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/parrot_default_sensors.json
 
 # Media configuration
