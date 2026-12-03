@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/oplus/ossi
+DEVICE_PATH := device/realme/coffee
 
 # A/B
 AB_OTA_UPDATER := true
@@ -37,6 +37,7 @@ TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a55
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := parrot
 TARGET_NO_BOOTLOADER := true
+TARGET_OTA_ASSERT_DEVICE := coffee,RE5C82L1,RMX3840,ossi
 
 # Kernel
 BOARD_BOOT_HEADER_VERSION := 4
@@ -55,7 +56,7 @@ BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_KERNEL_SEPARATED_DTBO := true
 TARGET_KERNEL_CONFIG := gki_defconfig vendor/parrot_GKI.config
-TARGET_KERNEL_SOURCE := kernel/oplus/ossi
+TARGET_KERNEL_SOURCE := kernel/realme/sm7435
 TARGET_KERNEL_CLANG_PATH := $(abspath .)/prebuilts/clang/kernel/linux-x86/clang-r416183b
 TARGET_KERNEL_LIBC_SYSROOT_USE := host
 TARGET_KERNEL_ADDITIONAL_FLAGS := CHIPSET_COMPANY=QCOM CROSS_COMPILE=aarch64-linux-gnu-
@@ -63,7 +64,7 @@ BOARD_USES_QCOM_MERGE_DTBS_SCRIPT := true
 TARGET_MERGE_DTBS_WILDCARD := parrot
 TARGET_MERGE_DTBOS_WILDCARD := coffee-23611-parrot-overlay*
 
-TARGET_KERNEL_EXT_MODULE_ROOT := kernel/oplus/ossi-vendor
+TARGET_KERNEL_EXT_MODULE_ROOT := kernel/realme/sm7435-modules
 TARGET_KERNEL_EXT_MODULES := \
     vendor/oplus/kernel/cpu/thermal/horae_shell_temp \
     vendor/oplus/kernel/wifi/oplus_wificapcenter \
@@ -109,30 +110,7 @@ TARGET_KERNEL_EXT_MODULES := \
 
 TARGET_MODULE_ALIASES := qca6750.ko:qca_cld3_qca6750.ko
 
-# Kernel - prebuilt toggle (leave empty/unset to build inline from source)
-TARGET_FORCE_PREBUILT_KERNEL :=
-ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
-TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
-TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilts/dtb.img
-BOARD_MKBOOTIMG_ARGS += --dtb $(TARGET_PREBUILT_DTB)
-BOARD_INCLUDE_DTB_IN_BOOTIMG := 
-BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilts/dtbo.img
-BOARD_KERNEL_SEPARATED_DTBO := 
-
-# Kernel modules (prebuilt)
-RAMDISK_MODULES_PATH := $(DEVICE_PATH)/prebuilts/modules/vendor_ramdisk
-VENDORDLKM_MODULES_PATH := $(DEVICE_PATH)/prebuilts/modules/vendor_dlkm
-
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES := $(wildcard $(RAMDISK_MODULES_PATH)/*.ko)
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(patsubst %,$(RAMDISK_MODULES_PATH)/%,$(shell cat $(RAMDISK_MODULES_PATH)/modules.load))
-BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD := $(patsubst %,$(RAMDISK_MODULES_PATH)/%,$(shell cat $(RAMDISK_MODULES_PATH)/modules.load.recovery))
-BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(RAMDISK_MODULES_PATH)/modules.blocklist
-
-BOARD_VENDOR_KERNEL_MODULES := $(wildcard $(VENDORDLKM_MODULES_PATH)/*.ko)
-BOARD_VENDOR_KERNEL_MODULES_LOAD := $(patsubst %,$(VENDORDLKM_MODULES_PATH)/%,$(shell cat $(VENDORDLKM_MODULES_PATH)/modules.load))
-BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(VENDORDLKM_MODULES_PATH)/modules.blocklist
-else
-# Kernel modules (built inline)
+# Kernel modules
 MODULES_CONFIG_PATH := $(DEVICE_PATH)/configs/modules
 TARGET_AUTO_COLLECT_KERNEL_MODULE_DEPS := true
 
@@ -145,7 +123,6 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD := $(shell cat $(MODULES_CONFIG_PATH)/modules.l
 
 BOARD_VENDOR_RAMDISK_KERNEL_MODULES_BLOCKLIST_FILE := $(MODULES_CONFIG_PATH)/modules.blocklist
 BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(MODULES_CONFIG_PATH)/modules.blocklist
-endif
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 262144 # (BOARD_KERNEL_PAGESIZE * 64)
@@ -282,5 +259,8 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include hardware/oplus/sepolicy/qti/SEPolicy.mk
 
+# Init
+$(call soong_config_set,libinit,vendor_init_lib,//device/realme/coffee:libinit_coffee)
+
 # Inherit the proprietary files
-include vendor/oplus/ossi/BoardConfigVendor.mk
+include vendor/realme/coffee/BoardConfigVendor.mk

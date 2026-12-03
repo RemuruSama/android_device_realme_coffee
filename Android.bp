@@ -6,7 +6,7 @@
 soong_namespace {
     imports: [
         "hardware/qcom-caf/sm8450/audio",
-        "vendor/oplus/ossi",
+        "vendor/realme/coffee",
     ],
 }
 

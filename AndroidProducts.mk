@@ -4,10 +4,10 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_ossi.mk
+    $(LOCAL_DIR)/lineage_coffee.mk
 
 COMMON_LUNCH_CHOICES := \
-    lineage_ossi-bp4a-user \
-    lineage_ossi-bp4a-userdebug \
-    lineage_ossi-bp4a-eng
+    lineage_coffee-bp4a-user \
+    lineage_coffee-bp4a-userdebug \
+    lineage_coffee-bp4a-eng
 

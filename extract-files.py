@@ -21,7 +21,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/oplus/ossi',
+    'device/realme/coffee',
     'hardware/oplus',
     'hardware/qcom-caf/sm8450/audio',
     'hardware/qcom-caf/wlan',
@@ -286,8 +286,8 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 module = ExtractUtilsModule(
-    'ossi',
-    'oplus',
+    'coffee',
+    'realme',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,

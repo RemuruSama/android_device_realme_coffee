@@ -1,4 +1,4 @@
-# Android device tree for oplus ossi (ossi)
+# Android device tree for realme 12 Pro+ 5G (coffee)
 
 ```
 #

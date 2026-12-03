@@ -54,7 +54,7 @@ elif [ "$soc_id" -eq 475 ] || [ "$soc_id" -eq 499 ] || [ "$soc_id" -eq 497 ] ||
     setprop ro.vendor.qti.soc_model SM7325
 fi
 
-# Fail-safe default for ossi (SM7435 / parrot)
+# Fail-safe default for coffee (SM7435 / parrot)
 if [ -z "$(getprop ro.vendor.qti.soc_name)" ]; then
     setprop ro.vendor.qti.soc_name parrot
     setprop ro.vendor.qti.soc_model SM7435
