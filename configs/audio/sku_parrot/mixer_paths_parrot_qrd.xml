@@ -14,6 +14,8 @@
     <ctl name="RX_COMP2 Switch" value="0" />
     <ctl name="HPHL_COMP Switch" value="0" />
     <ctl name="HPHR_COMP Switch" value="0" />
+    <ctl name="AUX_HPF Enable" value="0" />
+    <ctl name="RX_Softclip Enable" value="0" />
     <ctl name="EAR_RDAC Switch" value="0" />
     <ctl name="HPHL_RDAC Switch" value="0" />
     <ctl name="HPHR_RDAC Switch" value="0" />
@@ -117,7 +119,7 @@
     <ctl name="ADC2 Volume" value="12" />
     <ctl name="ADC3 Volume" value="12" />
     <ctl name="ADC4 Volume" value="12" />
-    <ctl name="RX_HPH_PWR_MODE" value="ULP" />
+    <ctl name="RX_HPH_PWR_MODE" value="LOHIFI" />
     <ctl name="RX HPH Mode" value="CLS_H_ULP" />
     <ctl name="IIR0 Band1" value="00 00 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00" />
     <ctl name="IIR0 Band2" value="00 00 00 10 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00" />
@@ -161,6 +163,14 @@
     <ctl name="TX1 MODE" value="ADC_NORMAL" />
     <ctl name="TX2 MODE" value="ADC_NORMAL" />
     <ctl name="TX3 MODE" value="ADC_NORMAL" />
+    <ctl name="DEC0 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC1 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC2 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC3 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC4 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC5 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC6 MODE" value="ADC_HIGH_PERF" />
+    <ctl name="DEC7 MODE" value="ADC_HIGH_PERF" />
     <ctl name="VA_DEC1 MODE" value="ADC_DEFAULT" />
     <ctl name="VA_DEC1 Volume" value="84" />
     <ctl name="VA_DEC2 MODE" value="ADC_DEFAULT" />
@@ -261,7 +271,9 @@
     </path>
     <path name="speaker">
         <ctl name="AUX PATH Mode" value="HP_MODE" />
-        <ctl name="RX HPH Mode" value="CLS_AB" />
+        <ctl name="RX HPH Mode" value="CLS_AB_HIFI" />
+        <ctl name="AUX_HPF Enable" value="0" />
+        <ctl name="RX_Softclip Enable" value="0" />
         <ctl name="RX_MACRO RX2 MUX" value="AIF2_PB" />
         <ctl name="RX_MACRO RX3 MUX" value="AIF2_PB" />
         <ctl name="RX INT0_1 MIX1 INP1" value="RX2" />
@@ -281,6 +293,9 @@
         <ctl name="SWR DAC_Port Switch" value="1" />
     </path>
     <path name="speaker-mono">
+        <ctl name="AUX PATH Mode" value="HP_MODE" />
+        <ctl name="AUX_HPF Enable" value="0" />
+        <ctl name="RX_Softclip Enable" value="0" />
         <ctl name="RX_MACRO RX3 MUX" value="AIF2_PB" />
         <ctl name="RX INT2_1 MIX1 INP0" value="RX3" />
         <ctl name="AUX_RDAC Switch" value="1" />
@@ -427,16 +442,18 @@
         <ctl name="HPHR Volume" value="20" />
     </path>
     <path name="headphones-and-haptics">
+        <ctl name="RX_HPH_PWR_MODE" value="LOHIFI" />
+        <ctl name="RX HPH Mode" value="CLS_H_HIFI" />
         <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
         <ctl name="RX_MACRO RX1 MUX" value="AIF1_PB" />
         <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
         <ctl name="RX INT1_1 MIX1 INP0" value="RX1" />
         <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
         <ctl name="RX INT1 DEM MUX" value="CLSH_DSM_OUT" />
-        <ctl name="RX_COMP1 Switch" value="1" />
-        <ctl name="RX_COMP2 Switch" value="1" />
-        <ctl name="HPHL_COMP Switch" value="1" />
-        <ctl name="HPHR_COMP Switch" value="1" />
+        <ctl name="RX_COMP1 Switch" value="0" />
+        <ctl name="RX_COMP2 Switch" value="0" />
+        <ctl name="HPHL_COMP Switch" value="0" />
+        <ctl name="HPHR_COMP Switch" value="0" />
         <ctl name="HPHL_RDAC Switch" value="1" />
         <ctl name="HPHR_RDAC Switch" value="1" />
         <ctl name="SWR DAC_Port Switch" value="1" />
@@ -474,7 +491,10 @@
         <path name="handset" />
     </path>
     <path name="voice-speaker">
-        <ctl name="RX HPH Mode" value="CLS_AB" />
+        <ctl name="AUX PATH Mode" value="HP_MODE" />
+        <ctl name="RX HPH Mode" value="CLS_AB_HIFI" />
+        <ctl name="AUX_HPF Enable" value="0" />
+        <ctl name="RX_Softclip Enable" value="0" />
         <ctl name="RX_MACRO RX2 MUX" value="AIF2_PB" />
         <ctl name="RX_MACRO RX3 MUX" value="AIF2_PB" />
         <ctl name="RX INT0_1 MIX1 INP0" value="RX2" />
@@ -486,7 +506,7 @@
         <ctl name="AUX_RDAC Switch" value="1" />
         <ctl name="RX_RX0 Digital Volume" value="84" />
         <ctl name="RX_RX2 Digital Volume" value="84" />
-        <ctl name="Ext_Amp_Mode" value="Voice" />
+        <ctl name="Ext_Amp_Mode" value="Music" />
         <ctl name="SpeakerL_Amp_Switch" value="On" />
         <ctl name="SpeakerR_Amp_Switch" value="On" />
     </path>
