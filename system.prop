@@ -1,4 +1,5 @@
 # Audio
+af.resampler.quality=7
 tunnel.audio.encode=true
 use.voice.path.for.pcm.voip=true
 
