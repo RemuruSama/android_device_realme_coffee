@@ -61,7 +61,8 @@ PRODUCT_PACKAGES += \
 # USB
 PRODUCT_PACKAGES += \
     android.hardware.usb-service.qti \
-    android.hardware.usb.gadget-service.qti
+    android.hardware.usb.gadget-service.qti \
+    usb_compositions.conf
 
 # NFC
 PRODUCT_PACKAGES += \
@@ -321,7 +322,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom-caf/wlan \
     hardware/qcom-caf/wlan/qcwcn \
     hardware/qcom-caf/thermal \
-    vendor/qcom/opensource/audio-hal/st-hal-ar-legacy
+    vendor/qcom/opensource/audio-hal/st-hal-ar-legacy \
+    vendor/qcom/opensource/usb/etc
 
 # Inherit common Oplus QSSI overlays
 $(call inherit-product, hardware/oplus/overlay/qssi/qssi.mk)
