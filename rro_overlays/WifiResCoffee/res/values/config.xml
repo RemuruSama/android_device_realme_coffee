@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- WCN6750 on coffee does not advertise 6 GHz channels in BDF/wiphy caps, while WifiResCommon enables 6 GHz -->
+    <bool name="config_wifiSoftap6ghzSupported">false</bool>
+
+    <!-- Avoid empty string causing NumberFormatException in ApConfigUtil.convertStringToChannelList() -->
+    <string name="config_wifiSoftap2gChannelList" translatable="false">1-11</string>
+
+    <!-- WCN6750 advertises AP 802.11ax (HE) capabilities on both 2.4 GHz and 5 GHz bands -->
+    <bool name="config_wifiSoftapIeee80211axSupported">true</bool>
+</resources>

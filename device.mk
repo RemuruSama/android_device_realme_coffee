@@ -76,7 +76,8 @@ PRODUCT_ENABLE_UFFD_GC := true
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     CarrierConfigCoffee \
-    FrameworksResCoffee
+    FrameworksResCoffee \
+    WifiResCoffee
 
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
