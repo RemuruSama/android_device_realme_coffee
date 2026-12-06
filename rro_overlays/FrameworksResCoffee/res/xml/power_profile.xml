@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<device name="Android">
+    <!-- Display -->
+    <item name="ambient.on.display0">53.35</item>
+    <item name="screen.on.display0">93.32</item>
+    <item name="screen.full.display0">202.46</item>
+
+    <!-- Audio / Video -->
+    <item name="audio">78</item>
+    <item name="video">51</item>
+
+    <!-- Camera -->
+    <item name="camera.flashlight">108</item>
+    <item name="camera.avg">1047</item>
+
+    <!-- GNSS -->
+    <item name="gps.on">75</item>
+
+    <!-- Bluetooth -->
+    <item name="bluetooth.controller.idle">1.7</item>
+    <item name="bluetooth.controller.rx">76</item>
+    <item name="bluetooth.controller.tx">176</item>
+    <item name="bluetooth.controller.voltage">3300</item>
+
+    <!-- Wi-Fi -->
+    <item name="wifi.active">223</item>
+    <item name="wifi.scan">120</item>
+    <item name="wifi.controller.idle">1.4</item>
+    <item name="wifi.controller.rx">177</item>
+    <item name="wifi.controller.tx">269</item>
+    <item name="wifi.controller.voltage">3300</item>
+    <array name="wifi.batchedscan">
+        <value>.0002</value>
+        <value>.002</value>
+        <value>.02</value>
+        <value>.2</value>
+        <value>2</value>
+    </array>
+
+    <!-- Cellular radio / modem -->
+    <item name="radio.active">161.5</item>
+    <item name="radio.scanning">133.5</item>
+    <modem>
+        <sleep>0</sleep>
+        <idle>1</idle>
+        <active rat="DEFAULT">
+            <receive>180.8</receive>
+            <transmit level="0">168.4</transmit>
+            <transmit level="1">183.8</transmit>
+            <transmit level="2">221.3</transmit>
+            <transmit level="3">374.6</transmit>
+            <transmit level="4">542.8</transmit>
+        </active>
+    </modem>
+    <item name="modem.controller.idle">1</item>
+    <item name="modem.controller.rx">180.8</item>
+    <array name="modem.controller.tx">
+        <value>168.4</value>
+        <value>183.8</value>
+        <value>221.3</value>
+        <value>374.6</value>
+        <value>542.8</value>
+    </array>
+    <item name="modem.controller.voltage">800</item>
+
+    <!-- CPU -->
+    <array name="cpu.clusters.cores">
+        <value>4</value>
+        <value>4</value>
+    </array>
+    <item name="cpu.cluster_power.cluster0">0</item>
+    <item name="cpu.cluster_power.cluster1">0</item>
+    <array name="cpu.core_speeds.cluster0">
+        <value>691200</value>
+        <value>806400</value>
+        <value>940800</value>
+        <value>1113600</value>
+        <value>1324800</value>
+        <value>1497600</value>
+        <value>1651200</value>
+        <value>1804800</value>
+        <value>1958400</value>
+    </array>
+    <array name="cpu.core_speeds.cluster1">
+        <value>691200</value>
+        <value>960000</value>
+        <value>1190400</value>
+        <value>1344000</value>
+        <value>1497600</value>
+        <value>1651200</value>
+        <value>1900800</value>
+        <value>2054400</value>
+        <value>2112000</value>
+        <value>2208000</value>
+        <value>2304000</value>
+        <value>2400000</value>
+    </array>
+    <array name="cpu.core_power.cluster0">
+        <value>9</value>
+        <value>11</value>
+        <value>12</value>
+        <value>15</value>
+        <value>17</value>
+        <value>21</value>
+        <value>24</value>
+        <value>30</value>
+        <value>37</value>
+    </array>
+    <array name="cpu.core_power.cluster1">
+        <value>30</value>
+        <value>45</value>
+        <value>61</value>
+        <value>73</value>
+        <value>91</value>
+        <value>107</value>
+        <value>155</value>
+        <value>191</value>
+        <value>207</value>
+        <value>240</value>
+        <value>273</value>
+        <value>308</value>
+    </array>
+    <item name="cpu.idle">7.5</item>
+    <item name="cpu.active">15.68</item>
+
+    <!-- Battery -->
+    <item name="battery.capacity">5000</item>
+</device>
