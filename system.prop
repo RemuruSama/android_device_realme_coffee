@@ -1,5 +1,12 @@
 # Audio
 af.resampler.quality=7
+sys.audio.speaker_cap_left_db=-9.0
+sys.audio.speaker_cap_left_multiband=1
+sys.audio.speaker_cap_mid_db=-8.5
+sys.audio.speaker_cap_high_db=-15.0
+sys.audio.speaker_cap_fc1_hz=38.0
+sys.audio.speaker_cap_fc2_hz=225.0
+sys.audio.speaker_cap_fc2_q=0.85
 tunnel.audio.encode=true
 use.voice.path.for.pcm.voip=true
 
