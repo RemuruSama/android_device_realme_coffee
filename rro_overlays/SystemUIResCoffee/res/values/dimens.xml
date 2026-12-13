@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Pixel pitch in micrometers per pixel (1080x2412, ~393.6 DPI -> 64.54 um/px) -->
+    <item name="pixel_pitch" format="float" type="dimen">64.54</item>
+
+    <!-- Keep keyguard/ambient indication text below low UDFPS sensor (Y=2189, R=85) -->
+    <dimen name="keyguard_indication_margin_bottom">8dp</dimen>
+    <dimen name="ambient_indication_margin_bottom">8dp</dimen>
+</resources>

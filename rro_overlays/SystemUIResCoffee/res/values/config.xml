@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Enable framework dimming for GHBM optical UDFPS (fp_type=8 / OPTICAL_NEW_SOLUTION) -->
+    <bool name="config_udfpsFrameworkDimming">true</bool>
+
+    <!-- Brightness-to-alpha LUT calibrated from display_port_130.xml (800.1 nits HBM, gamma 2.2),
+         sqrt-compensated because UdfpsHelper applies alpha to both view.alpha and dimLayoutParams.alpha -->
+    <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
+        <item>0,247</item>
+        <item>8,247</item>
+        <item>22,246</item>
+        <item>64,246</item>
+        <item>128,245</item>
+        <item>256,243</item>
+        <item>386,241</item>
+        <item>512,238</item>
+        <item>735,231</item>
+        <item>1024,223</item>
+        <item>1148,219</item>
+        <item>1548,206</item>
+        <item>1758,199</item>
+        <item>2000,190</item>
+        <item>2329,177</item>
+        <item>2711,160</item>
+        <item>3096,140</item>
+        <item>3300,128</item>
+        <item>3515,112</item>
+        <item>3660,99</item>
+        <item>3805,81</item>
+        <item>3950,57</item>
+        <item>4095,0</item>
+    </string-array>
+</resources>
