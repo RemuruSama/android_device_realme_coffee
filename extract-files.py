@@ -24,9 +24,11 @@ namespace_imports = [
     'device/realme/coffee',
     'hardware/oplus',
     'hardware/qcom-caf/sm8450/audio',
+    'hardware/qcom-caf/sm8450/data-ipa-cfg-mgr',
     'hardware/qcom-caf/wlan',
     'hardware/qcom-caf/wlan/qcwcn',
     'vendor/qcom/opensource/audio-hal/st-hal-ar-legacy',
+    'vendor/qcom/opensource/dataservices',
 ]
 
 libs_ndk_platform = (
@@ -214,8 +216,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.security.keymint-V1-ndk_platform.so', 'android.hardware.security.keymint-V1-ndk.so')
         .replace_needed('android.hardware.security.secureclock-V1-ndk_platform.so', 'android.hardware.security.secureclock-V1-ndk.so')
         .replace_needed('android.hardware.security.sharedsecret-V1-ndk_platform.so', 'android.hardware.security.sharedsecret-V1-ndk.so'),
-    'vendor/bin/hw/vendor.qti.hardware.lights.service': blob_fixup()
-        .replace_needed('android.hardware.light-V1-ndk_platform.so', 'android.hardware.light-V1-ndk.so'),
     (
         'vendor/bin/hw/vendor.qti.hardware.display.composer-service',
         'vendor/lib/vendor.qti.hardware.display.config-V1-ndk_platform.so',

@@ -161,6 +161,7 @@ TARGET_COPY_OUT_ODM := odm
 
 # Platform
 TARGET_BOARD_PLATFORM := parrot
+$(call soong_config_set,rmnetctl,old_rmnet_data,true)
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
