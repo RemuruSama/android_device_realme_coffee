@@ -252,40 +252,6 @@ on property:sys.shutdown.requested=*
 #   oneshot
 #endif /* OPLUS_BUG_COMPATIBILITY */
 
-#ifdef OPLUS_FEATURE_POWER
-#//Jay.Fan@BSP.Thermal 2021/08/10 disable the xo-therm for high temp aging
-on property:ro.oplus.image.my_engineering.type=hightempaging
-    write /sys/class/thermal/thermal_zone48/mode disabled
-    write /sys/class/thermal/thermal_zone54/mode disabled
-    write /sys/class/thermal/thermal_zone57/mode disabled
-    write /sys/class/thermal/thermal_zone58/mode disabled
-    write /sys/class/thermal/thermal_zone59/mode disabled
-    write /sys/class/thermal/thermal_zone60/mode disabled
-    write /sys/class/thermal/thermal_zone61/mode disabled
-    write /sys/class/thermal/thermal_zone62/mode disabled
-    write /sys/class/thermal/thermal_zone65/mode disabled
-    write /sys/class/thermal/thermal_zone66/mode disabled
-    write /sys/class/thermal/thermal_zone67/mode disabled
-    write /sys/class/thermal/thermal_zone68/mode disabled
-    write /sys/class/thermal/thermal_zone71/mode disabled
-    write /sys/class/thermal/thermal_zone77/mode disabled
-    write /sys/class/thermal/thermal_zone78/mode disabled
-    write /sys/class/thermal/thermal_zone81/mode disabled
-    write /sys/class/thermal/thermal_zone87/mode disabled
-    write /sys/class/thermal/thermal_zone89/mode disabled
-    write /dev/kmsg "hightempaging version, disable thermal zones: 48,54,57,58,59,60,61,62,65,66,67,68,71,77,78,81,87,89"
-
-on property:ro.oplus.image.my_engineering.type=ptcrb
-    write /sys/class/thermal/thermal_zone48/mode disabled
-    write /sys/class/thermal/thermal_zone54/mode disabled
-    write /sys/class/thermal/thermal_zone77/mode disabled
-    write /sys/class/thermal/thermal_zone78/mode disabled
-    write /sys/class/thermal/thermal_zone81/mode disabled
-    write /sys/class/thermal/thermal_zone87/mode disabled
-    write /sys/class/thermal/thermal_zone89/mode disabled
-    write /dev/kmsg "ptcrb version, disable thermal zones: 48,54,77,78,81,87,89"
-#endif /* OPLUS_FEATURE_POWER */
-
 on early-boot && property:persist.vendor.pcie.boot_option=*
     write /sys/bus/platform/devices/1c00000.qcom,pcie/debug/boot_option ${persist.vendor.pcie.boot_option}
     write /sys/bus/platform/devices/1c08000.qcom,pcie/debug/boot_option ${persist.vendor.pcie.boot_option}

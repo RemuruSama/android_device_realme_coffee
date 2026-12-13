@@ -5,24 +5,6 @@
 
 // Init scripts
 sh_binary {
-    name: "ftm_power_config.sh",
-    src: "bin/ftm_power_config.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.at.class_main.sh",
-    src: "bin/init.at.class_main.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.at.post_boot.sh",
-    src: "bin/init.at.post_boot.sh",
-    vendor: true,
-}
-
-sh_binary {
     name: "init.class_main.sh",
     src: "bin/init.class_main.sh",
     vendor: true,
@@ -37,12 +19,6 @@ sh_binary {
 sh_binary {
     name: "init.kernel.post_boot-parrot.sh",
     src: "bin/init.kernel.post_boot-parrot.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-ravelin.sh",
-    src: "bin/init.kernel.post_boot-ravelin.sh",
     vendor: true,
 }
 
@@ -121,36 +97,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qti.kernel.debug-parrot.sh",
-    src: "bin/init.qti.kernel.debug-parrot.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.debug-ravelin.sh",
-    src: "bin/init.qti.kernel.debug-ravelin.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.debug.sh",
-    src: "bin/init.qti.kernel.debug.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.early_debug-parrot.sh",
-    src: "bin/init.qti.kernel.early_debug-parrot.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.early_debug.sh",
-    src: "bin/init.qti.kernel.early_debug.sh",
-    vendor: true,
-}
-
-sh_binary {
     name: "init.qti.kernel.sh",
     src: "bin/init.qti.kernel.sh",
     vendor: true,
@@ -177,18 +123,6 @@ sh_binary {
 sh_binary {
     name: "init.qti.write.sh",
     src: "bin/init.qti.write.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "onetracker_period.sh",
-    src: "bin/onetracker_period.sh",
-    vendor: true,
-}
-
-sh_binary {
-    name: "qca6234-service.sh",
-    src: "bin/qca6234-service.sh",
     vendor: true,
 }
 

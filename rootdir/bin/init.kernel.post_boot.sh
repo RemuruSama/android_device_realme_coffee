@@ -153,9 +153,6 @@ case "$platformid" in
 	"537" | "583" | "613")
 		/vendor/bin/sh /vendor/bin/init.kernel.post_boot-parrot.sh
 		;;
-	"568" | "602" | "581" | "582")
-		/vendor/bin/sh /vendor/bin/init.kernel.post_boot-ravelin.sh
-		;;
 	*)
 		echo "***WARNING***: Invalid SoC ID\n\t No postboot settings applied!!\n"
 		;;

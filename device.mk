@@ -147,13 +147,9 @@ PRODUCT_CHARACTERISTICS := nosdcard
 
 # Rootdir
 PRODUCT_PACKAGES += \
-    ftm_power_config.sh \
-    init.at.class_main.sh \
-    init.at.post_boot.sh \
     init.class_main.sh \
     init.crda.sh \
     init.kernel.post_boot-parrot.sh \
-    init.kernel.post_boot-ravelin.sh \
     init.kernel.post_boot.sh \
     init.mdm.sh \
     init.qcom.class_core.sh \
@@ -167,19 +163,12 @@ PRODUCT_PACKAGES += \
     init.qcom.usb.sh \
     init.qti.display_boot.rc \
     init.qti.display_boot.sh \
-    init.qti.kernel.debug-parrot.sh \
-    init.qti.kernel.debug-ravelin.sh \
-    init.qti.kernel.debug.sh \
-    init.qti.kernel.early_debug-parrot.sh \
-    init.qti.kernel.early_debug.sh \
     init.qti.kernel.sh \
     init.qti.media.sh \
     init.qti.qcv.sh \
     init.qti.touch_boot.sh \
     init.qti.write.sh \
-    onetracker_period.sh \
-    qca6234-service.sh \
-    vendor_modprobe.sh \
+    vendor_modprobe.sh
 
 PRODUCT_PACKAGES += \
     fstab.qcom \
@@ -292,7 +281,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libbase_shim \
     libhidlbase_shim \
-    libprocessgroup_shim
+    libtinyxml2-v34
 
 # Display configuration
 PRODUCT_COPY_FILES += \

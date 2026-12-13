@@ -99,10 +99,6 @@ on post-fs
     mkdir /mnt/vendor/persist/wlan 0777 system system
     #endif /* OPLUS_BUG_STABLITY */
 
-#add for engineermode test
-on property:oplus.wifi.engineer.test=*
-    setprop persist.vendor.oplus.engineer.test ${oplus.wifi.engineer.test}
-
 on early-boot
     #ifdef OPLUS_FEATURE_PHOENIX
     write /proc/bootprof "INIT:early-boot"
@@ -791,16 +787,6 @@ service ptt_ffbm /system/vendor/bin/ptt_socket_app -f -d
     group root
     disabled
     oneshot
-
-service wifi_ftmd /system/vendor/bin/wifi_ftmd
-    user system
-    group system inet net_admin
-    socket wififtmd_server dgram 0660 system system
-    disabled
-    oneshot
-
-on property:vendor.wifi.ftmd.load=true
-    insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5
 
 service cnss-daemon /system/vendor/bin/cnss-daemon -n -l
     class late_start
