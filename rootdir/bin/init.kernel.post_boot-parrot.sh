@@ -29,109 +29,6 @@
 # OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
 # ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #=============================================================================
-#ifdef OPLUS_FEATURE_ZRAM_OPT
-function oplus_configure_zram_parameters() {
-    MemTotalStr=`cat /proc/meminfo | grep MemTotal`
-    MemTotal=${MemTotalStr:16:8}
-
-    echo lz4 > /sys/block/zram0/comp_algorithm
-    echo 160 > /sys/module/zram_opt/parameters/vm_swappiness
-    echo 60 > /sys/module/zram_opt/parameters/direct_vm_swappiness
-    echo 0 > /proc/sys/vm/page-cluster
-
-    if [ -f /sys/block/zram0/disksize ]; then
-        if [ -f /sys/block/zram0/use_dedup ]; then
-            echo 1 > /sys/block/zram0/use_dedup
-        fi
-
-        if [ $MemTotal -le 524288 ]; then
-            #config 384MB zramsize with ramsize 512MB
-            echo 402653184 > /sys/block/zram0/disksize
-        elif [ $MemTotal -le 1048576 ]; then
-            #config 768MB zramsize with ramsize 1GB
-            echo 805306368 > /sys/block/zram0/disksize
-        elif [ $MemTotal -le 2097152 ]; then
-            #config 1GB+256MB zramsize with ramsize 2GB
-            echo lz4 > /sys/block/zram0/comp_algorithm
-            echo 1342177280 > /sys/block/zram0/disksize
-        elif [ $MemTotal -le 3145728 ]; then
-            #config 1GB+512MB zramsize with ramsize 3GB
-            echo 1610612736 > /sys/block/zram0/disksize
-        elif [ $MemTotal -le 4194304 ]; then
-            #config 2GB+512MB zramsize with ramsize 4GB
-            echo 2684354560 > /sys/block/zram0/disksize
-        elif [ $MemTotal -le 6291456 ]; then
-            #config 3GB zramsize with ramsize 6GB
-            echo 3221225472 > /sys/block/zram0/disksize
-        else
-            #config 4GB zramsize with ramsize >=8GB
-            echo 4294967296 > /sys/block/zram0/disksize
-        fi
-        mkswap /dev/block/zram0
-        swapon /dev/block/zram0 -p 32758
-    fi
-}
-
-function oplus_configure_hybridswap() {
-	kernel_version=`uname -r`
-
-	if [[ "$kernel_version" == "5.10"* ]]; then
-		echo 160 > /sys/module/oplus_bsp_zram_opt/parameters/vm_swappiness
-	else
-		echo 160 > /sys/module/zram_opt/parameters/vm_swappiness
-	fi
-
-	product_id=`getprop ro.boot.prjname`
-	mem_total_str=`cat /proc/meminfo |grep MemTotal`
-	mem_total=${mem_total_str:16:8}
-	case "$product_id" in
-		"23619"|"23625"|"23715"|"23716"|"23725"|"23726"|"24682"|"24704")
-			if [[ $mem_total -gt 6291456 ]] && [[ $mem_total -le 8388608 ]]; then
-				echo 100 > /sys/module/oplus_bsp_zram_opt/parameters/vm_swappiness
-			fi
-			;;
-		*)
-			echo -e "***WARNING***: zram doesn't modify by project"
-			;;
-	esac
-
-	echo 0 > /proc/sys/vm/page-cluster
-
-	# FIXME: set system memcg pata in init.kernel.post_boot-lahaina.sh temporary
-	echo 500 > /dev/memcg/system/memory.app_score
-	echo systemserver > /dev/memcg/system/memory.name
-}
-
-#/*Add swappiness tunning parameters*/
-function oplus_configure_tuning_swappiness() {
-	local MemTotalStr=`cat /proc/meminfo | grep MemTotal`
-	local MemTotal=${MemTotalStr:16:8}
-	local para_path=/proc/sys/vm
-	local kernel_version=`uname -r`
-
-	if [[ "$kernel_version" == "5.10"* ]]; then
-		para_path=/sys/module/oplus_bsp_zram_opt/parameters
-	fi
-
-	if [ $MemTotal -le 6291456 ]; then
-		echo 0 > $para_path/vm_swappiness_threshold1
-		echo 0 > $para_path/swappiness_threshold1_size
-		echo 0 > $para_path/vm_swappiness_threshold2
-		echo 0 > $para_path/swappiness_threshold2_size
-	elif [ $MemTotal -le 8388608 ]; then
-		echo 100  > $para_path/vm_swappiness_threshold1
-		echo 2000 > $para_path/swappiness_threshold1_size
-		echo 120  > $para_path/vm_swappiness_threshold2
-		echo 1500 > $para_path/swappiness_threshold2_size
-	else
-		echo 100  > $para_path/vm_swappiness_threshold1
-		echo 4096 > $para_path/swappiness_threshold1_size
-		echo 120  > $para_path/vm_swappiness_threshold2
-		echo 2048 > $para_path/swappiness_threshold2_size
-	fi
-}
-#endif /*OPLUS_FEATURE_ZRAM_OPT*/
-
 function configure_read_ahead_kb_values() {
 	MemTotalStr=`cat /proc/meminfo | grep MemTotal`
 	MemTotal=${MemTotalStr:16:8}
@@ -188,20 +85,6 @@ function configure_memory_parameters() {
 	MemTotalStr=`cat /proc/meminfo | grep MemTotal`
 	MemTotal=${MemTotalStr:16:8}
 
-#ifdef OPLUS_FEATURE_ZRAM_OPT
-	# For vts test which has replace system.img
-	ls -l /product | grep '\-\>'
-	if [ $? -eq 0 ]; then
-		oplus_configure_zram_parameters
-	else
-		if [ -f /sys/block/zram0/hybridswap_enable ]; then
-			oplus_configure_hybridswap
-		else
-			oplus_configure_zram_parameters
-		fi
-	fi
-	oplus_configure_tuning_swappiness
-#endif /*OPLUS_FEATURE_ZRAM_OPT*/
 	configure_read_ahead_kb_values
 	echo 100 > /proc/sys/vm/swappiness
 
