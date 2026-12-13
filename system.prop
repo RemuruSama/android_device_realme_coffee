@@ -58,7 +58,6 @@ persist.vendor.overlay.izat.optin=rro
 ro.charger.enable_suspend=1
 
 # Media
-debug.stagefright.ccodec=1
 media.aac_51_output_enabled=true
 media.settings.xml=/vendor/etc/media_profiles_vendor.xml
 media.stagefright.enable-aac=true
@@ -137,7 +136,6 @@ debug.hwui.skia_atrace_enabled=false
 dev.pm.dyn_samplingrate=1
 mmp.enable.3g2=true
 net.bt.name=Android
-persist.backup.ntpServer="0.pool.ntp.org"
 persist.camera.privapp.list=com.oneplus.camera,com.oppo.camera,com.oplus.engineercamera,com.oplus.camera
 persist.data.df.agg.dl_pkt=10
 persist.data.df.agg.dl_size=4096
@@ -181,17 +179,11 @@ ro.kernel.qemu.gles=0
 ro.launcher.blur.appLaunch=0
 ro.llndk.api_level=202504
 ro.media.recorder-max-base-layer-fps=60
-ro.oplus.image.system.version=.d9bbaba4
-ro.oplus.mainline.train.id=15707883
-ro.oplus.mainline.version.code=371088000
-ro.oplus.mainline.version.name=2026-06-01S+
 ro.postinstall.fstab.prefix=/system
 ro.product.property_source_order=odm,vendor,product,system_ext,system
 ro.support_one_handed_mode=true
 ro.vendor.qti.va_aosp.support=1
 ro.vendor.use_data_netmgrd=true
 security.perf_harden=1
-sys.qca1530=detect
-tango.debug=off
 
 
