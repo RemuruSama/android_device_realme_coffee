@@ -272,8 +272,12 @@ PRODUCT_PACKAGES += \
     wpa_supplicant \
     wpa_supplicant.conf
 
-# QCOM CAF common (linker config + RFS symlinks)
+# QCOM CAF common (linker config + RFS symlinks + OSS core libs)
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
+
+PRODUCT_PACKAGES += \
+    libqti_vndfwk_detect_vendor \
+    libvmmem
 
 # Mount points and device-specific RFS symlinks
 PRODUCT_PACKAGES += \

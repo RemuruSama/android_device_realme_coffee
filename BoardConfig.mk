@@ -220,15 +220,14 @@ TARGET_REQUIRES_HIDL_CAS_HAL := false
 # Audio (OSS QCOM AudioReach + SoundTrigger HAL)
 USE_XML_AUDIO_POLICY_CONF := 1
 $(call soong_config_set_bool,android_hardware_audio,run_64bit,true)
-$(call soong_config_set,qtiaudio,feature_disabled_dts_eagle,true)
-$(call soong_config_set,qtiaudio,feature_gef_support,true)
-$(call soong_config_set,qtiaudio,feature_gki,true)
-$(call soong_config_set,qtiaudio,feature_hal_v7,true)
-$(call soong_config_set,qtiaudio,feature_instance_id,true)
-$(call soong_config_set,qtiaudio,feature_mcs,false)
-$(call soong_config_set,qtiaudio,feature_pal_hidl,true)
-$(call soong_config_set,qtiaudio,feature_sound_trigger,true)
-$(call soong_config_set,qtiaudio,feature_sva_multi_stage,true)
+AUDIO_FEATURE_DISABLED_DTS_EAGLE := true
+AUDIO_FEATURE_ENABLED_GEF_SUPPORT := true
+AUDIO_FEATURE_ENABLED_GKI := true
+AUDIO_FEATURE_ENABLED_HAL_V7 := true
+AUDIO_FEATURE_ENABLED_INSTANCE_ID := true
+AUDIO_FEATURE_ENABLED_PAL_HIDL := true
+AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := true
+BOARD_SUPPORTS_SOUND_TRIGGER := true
 $(call soong_config_set,qtiaudio,legacy_headers_namespace,hardware/qcom-caf/sm8450/audio)
 $(call soong_config_set,qtiaudio,legacy_libarpal_namespace,hardware/qcom-caf/sm8450/audio)
 

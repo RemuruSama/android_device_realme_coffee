@@ -13,10 +13,8 @@ vendor/bin/adsprpcd
 vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc
 vendor/lib/libadsp_default_listener.so
 vendor/lib/libadsprpc.so
-vendor/lib/libvmmem.so
 vendor/lib64/libadsp_default_listener.so
 vendor/lib64/libadsprpc.so
-vendor/lib64/libvmmem.so
 
 # ADSP modules
 odm/lib/rfsa/adsp/QNN_lib/libCalculator_skel.so
@@ -140,9 +138,7 @@ vendor/lib64/vendor.qti.hardware.automotive.vehicle@1.0.so
 # Bluetooth
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti
 vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc
-vendor/lib/libqti_vndfwk_detect_vendor.so
 vendor/lib/libsoc_helper.so
-vendor/lib64/libqti_vndfwk_detect_vendor.so
 vendor/lib64/libsoc_helper.so
 
 # Bluetooth (A2DP)
@@ -1933,7 +1929,6 @@ vendor/lib/egl/libGLESv2_adreno.so
 vendor/lib/egl/libVkLayer_ADRENO_qprofiler.so
 vendor/lib/egl/libq3dtools_adreno.so
 vendor/lib/egl/libq3dtools_esx.so
-vendor/lib/hw/gralloc.default.so
 vendor/lib/hw/vulkan.adreno.so
 vendor/lib/libadreno_utils.so
 vendor/lib/libdisplayqos.so
@@ -1970,7 +1965,6 @@ vendor/lib64/egl/libGLESv2_adreno.so
 vendor/lib64/egl/libVkLayer_ADRENO_qprofiler.so
 vendor/lib64/egl/libq3dtools_adreno.so
 vendor/lib64/egl/libq3dtools_esx.so
-vendor/lib64/hw/gralloc.default.so
 vendor/lib64/hw/vulkan.adreno.so
 vendor/lib64/libadreno_utils.so
 vendor/lib64/libdisplayqos.so
@@ -2606,9 +2600,7 @@ odm/lib64/vendor.oplus.hardware.charger@1.0.so
 odm/lib64/vendor.oplus.hardware.handlefactory-V1-ndk_platform.so
 odm/lib64/vendor.oplus.hardware.power.powermonitor-V1-ndk_platform.so
 vendor/etc/vintf/manifest/vendor.qti.hardware.power.powermodule.xml
-vendor/lib/hw/power.default.so
 vendor/lib/vendor.qti.hardware.power.powermodule@1.0.so
-vendor/lib64/hw/power.default.so
 vendor/lib64/vendor.qti.hardware.power.powermodule@1.0.so
 
 # Power configs
