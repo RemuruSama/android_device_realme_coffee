@@ -3185,8 +3185,7 @@ vendor/lib64/vendor.qti.hardware.trustedui@1.2.so
 vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so
 
 # Vibrator
-vendor/lib64/libsivibrator.so
-vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk_platform.so
+vendor/lib64/libaacvibrator.so
 
 # Vibrator firmware
 odm/etc/vibrator/809/def/effect_0.bin

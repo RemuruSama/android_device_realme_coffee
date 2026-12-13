@@ -251,7 +251,7 @@ PRODUCT_PACKAGES += \
 
 # Vibrator
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.vibrator.service.oplus
+    android.hardware.vibrator.service.oplus-richtap
 
 # Wi-Fi
 PRODUCT_PACKAGES += \
