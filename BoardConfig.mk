@@ -66,7 +66,6 @@ TARGET_MERGE_DTBOS_WILDCARD := coffee-23611-parrot-overlay*
 
 TARGET_KERNEL_EXT_MODULE_ROOT := kernel/realme/sm7435-modules
 TARGET_KERNEL_EXT_MODULES := \
-    vendor/oplus/kernel/cpu/thermal/horae_shell_temp \
     vendor/oplus/kernel/wifi/oplus_wificapcenter \
     vendor/qcom/opensource/mmrm-driver \
     vendor/qcom/opensource/camera-kernel \
@@ -74,7 +73,6 @@ TARGET_KERNEL_EXT_MODULES := \
     vendor/qcom/opensource/datarmnet-ext/shs \
     vendor/qcom/opensource/video-driver \
     vendor/qcom/opensource/display-drivers \
-    vendor/oplus/kernel/explorer \
     vendor/qcom/opensource/audio-kernel \
     vendor/qcom/opensource/dataipa/drivers/platform/msm \
     vendor/qcom/opensource/datarmnet-ext/aps \
@@ -83,30 +81,7 @@ TARGET_KERNEL_EXT_MODULES := \
     vendor/qcom/opensource/datarmnet-ext/perf_tether \
     vendor/qcom/opensource/datarmnet-ext/sch \
     vendor/qcom/opensource/datarmnet-ext/wlan \
-    vendor/qcom/opensource/wlan/qcacld-3.0 \
-    vendor/oplus/kernel/cpu/detection \
-    vendor/oplus/kernel/cpu/game_opt \
-    vendor/oplus/kernel/cpu/sched/task_cpustats \
-    vendor/oplus/kernel/cpu/sched/task_load \
-    vendor/oplus/kernel/cpu/thermal/oplus_ipa_thermal \
-    vendor/oplus/kernel/framework_stability/oplus_stability_helper \
-    vendor/oplus/kernel/hans \
-    vendor/oplus/kernel/mm/gloom \
-    vendor/oplus/kernel/mm/memleak_detect \
-    vendor/oplus/kernel/network/data_module \
-    vendor/oplus/kernel/network/linkpower_module \
-    vendor/oplus/kernel/network/oplus_apps_monitor \
-    vendor/oplus/kernel/network/oplus_dns_hook \
-    vendor/oplus/kernel/network/oplus_game_first \
-    vendor/oplus/kernel/network/oplus_network_tuning \
-    vendor/oplus/kernel/network/oplus_qr_scan \
-    vendor/oplus/kernel/network/oplus_score \
-    vendor/oplus/kernel/network/oplus_stats_calc \
-    vendor/oplus/kernel/secureguard/gki2.0/rootguard \
-    vendor/oplus/kernel/wifi/oplus_connectivity_routerboost \
-    vendor/oplus/kernel/wifi/oplus_connectivity_sla \
-    vendor/oplus/kernel/wifi/oplus_wifi_wsa \
-    vendor/oplus/secure/common/bsp/drivers/oplus_secure_common
+    vendor/qcom/opensource/wlan/qcacld-3.0
 
 TARGET_MODULE_ALIASES := qca6750.ko:qca_cld3_qca6750.ko
 
