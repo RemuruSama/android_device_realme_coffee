@@ -160,8 +160,11 @@ BOARD_ODMIMAGE_FILE_SYSTEM_TYPE := erofs
 TARGET_COPY_OUT_ODM := odm
 
 # Platform
+BOARD_USES_QCOM_HARDWARE := true
 TARGET_BOARD_PLATFORM := parrot
-$(call soong_config_set,rmnetctl,old_rmnet_data,true)
+
+# Display
+TARGET_HAS_WIDE_COLOR_DISPLAY := true
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop

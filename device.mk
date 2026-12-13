@@ -42,6 +42,33 @@ PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl-mock \
     fastbootd
 
+# Display
+PRODUCT_PACKAGES += \
+    android.hardware.graphics.mapper@4.0-impl-qti-display \
+    libdisplayconfig.qti \
+    libdisplaydebug \
+    libdrmutils \
+    libgpu_tonemapper \
+    libgralloc.qti \
+    libgralloc.system.qti \
+    libgralloccore \
+    libgrallocutils \
+    libhistogram \
+    libqdMetaData \
+    libqdMetaData.system \
+    libqdutils \
+    libqservice \
+    libsdedrm \
+    libsdmcore \
+    libsdmutils \
+    vendor.display.config@2.0.vendor \
+    vendor.qti.hardware.display.allocator-service \
+    vendor.qti.hardware.display.composer-service \
+    vendor.qti.hardware.display.composer-service.rc \
+    vendor.qti.hardware.display.composer-service.xml \
+    vendor.qti.hardware.display.config-V5-ndk \
+    vendor.qti.hardware.display.mapper@4.0.vendor
+
 # DRM
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey
@@ -138,6 +165,7 @@ PRODUCT_PACKAGES += \
     init.qcom.sensors.sh \
     init.qcom.sh \
     init.qcom.usb.sh \
+    init.qti.display_boot.rc \
     init.qti.display_boot.sh \
     init.qti.kernel.debug-parrot.sh \
     init.qti.kernel.debug-ravelin.sh \
@@ -354,15 +382,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/oplus \
-    hardware/qcom-caf/bootctrl \
     hardware/qcom-caf/common \
     hardware/qcom-caf/sm8450/audio \
-    hardware/qcom-caf/sm8450/data-ipa-cfg-mgr \
-    hardware/qcom-caf/wlan \
-    hardware/qcom-caf/wlan/qcwcn \
-    hardware/qcom-caf/thermal \
     vendor/qcom/opensource/audio-hal/st-hal-ar-legacy \
-    vendor/qcom/opensource/dataservices \
     vendor/qcom/opensource/usb/etc
 
 # Inherit common Oplus QSSI overlays
