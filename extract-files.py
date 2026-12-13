@@ -37,7 +37,6 @@ namespace_imports = [
 libs_ndk_platform = (
     'android.frameworks.stats-V1-ndk_platform',
     'android.hardware.biometrics.common-V1-ndk_platform',
-    'android.hardware.biometrics.face-V1-ndk_platform',
     'android.hardware.biometrics.fingerprint-V1-ndk_platform',
     'android.hardware.common-V2-ndk_platform',
     'android.hardware.gnss-V1-ndk_platform',
@@ -88,45 +87,17 @@ blob_fixups: blob_fixups_user_type = {
             rb'\nmkdir ',
             b'\n    mkdir ',
         ),
-    'odm/etc/init/vendor-oplus-hardware-transmessage@1.0-service.rc': blob_fixup()
-        .binary_regex_replace(
-            rb'\s+interface vendor\.oplus\.hardware\.transmessage@1\.0::ITransmessge default\r?\n',
-            b'\n',
-        ),
-    'odm/etc/init/virtualcameraprovider.rc': blob_fixup()
-        .binary_regex_replace(
-            rb'\s+interface vendor\.oplus\.hardware\.virtual_device\.camera\.manager@1\.0::IVirtualCameraManager default\r?\n',
-            b'\n',
-        ),
-    'vendor/etc/init/vendor.qti.hardware.wifi.wifilearner@1.0-service.rc': blob_fixup()
-        .binary_regex_replace(
-            rb'\s+interface vendor\.qti\.hardware\.wifi\.wifilearner@1\.0::IWifiStats wifiStats\r?\n',
-            b'\n',
-        ),
     'odm/bin/hw/android.hardware.power.stats-impl.oplus': blob_fixup()
         .replace_needed('android.hardware.power.stats-V1-ndk_platform.so', 'android.hardware.power.stats-V1-ndk.so'),
-    'odm/bin/hw/vendor-oplus-hardware-performance-V1-service': blob_fixup()
-        .replace_needed('vendor.oplus.hardware.performance-V2-ndk_platform.so', 'vendor.oplus.hardware.performance-V2-ndk.so'),
-    (
-        'odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service',
-        'vendor/bin/hw/android.hardware.biometrics.face@1.0-service.face',
-    ): blob_fixup()
-        .replace_needed('android.hardware.biometrics.face-V1-ndk_platform.so', 'android.hardware.biometrics.face-V1-ndk.so')
-        .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so'),
     'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff': blob_fixup()
         .replace_needed('android.hardware.biometrics.fingerprint-V1-ndk_platform.so', 'android.hardware.biometrics.fingerprint-V1-ndk.so')
         .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
         .add_needed('libshims_fingerprint.oplus.so')
         .add_needed('libshims_aidl_fingerprint_v1.oplus.so'),
+    'odm/bin/hw/vendor.oplus.hardware.charger-V11-service': blob_fixup()
+        .add_needed('libbase_shim.so'),
     (
-        'vendor/bin/hw/qfp-daemon',
-        'vendor/lib64/libqfp-service.so',
-    ): blob_fixup()
-        .replace_needed('android.hardware.biometrics.fingerprint-V1-ndk_platform.so', 'android.hardware.biometrics.fingerprint-V1-ndk.so')
-        .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so'),
-    (
-        'odm/bin/hw/vendor.oplus.hardware.cammidasservice-V1-service',
-        'odm/bin/hw/vendor.oplus.hardware.gameopt-service',
         'vendor/lib/libmidasserviceintf_aidl.so',
         'vendor/lib64/libmidasserviceintf_aidl.so',
     ): blob_fixup()
@@ -134,14 +105,12 @@ blob_fixups: blob_fixups_user_type = {
     (
         'odm/bin/hw/HbpCtrlClient',
         'odm/bin/hw/vendor-oplus-hardware-touch-V2-service',
-        'odm/bin/touchDaemon',
-        'odm/bin/touchHidlTest',
     ): blob_fixup()
         .replace_needed('vendor.oplus.hardware.touch-V2-ndk_platform.so', 'vendor.oplus.hardware.touch-V2-ndk.so'),
-    (
-        'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprintpay@1.0-service',
-        'odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service',
-    ): blob_fixup()
+    'odm/bin/touchDaemon': blob_fixup()
+        .replace_needed('vendor.oplus.hardware.touch-V2-ndk_platform.so', 'vendor.oplus.hardware.touch-V2-ndk.so')
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    'odm/bin/hw/vendor.oplus.hardware.cryptoeng@1.0-service': blob_fixup()
         .replace_needed('vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk_platform.so', 'vendor.oplus.hardware.biometrics.fingerprintpay-V1-ndk.so'),
     (
         'odm/lib/libGaiaClient_vnd.so',
@@ -189,11 +158,49 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('android.hardware.graphics.common-V2-ndk_platform.so', 'android.hardware.graphics.common-V2-ndk.so'),
     (
-        'odm/lib/librkp_factory_extraction_tool.so',
-        'odm/lib64/librkp_factory_extraction_tool.so',
+        'vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64',
+        'vendor/bin/poweropt-service',
+        'vendor/lib/camx.device@3.4-ext-impl.so',
+        'vendor/lib/camx.device@3.5-ext-impl.so',
+        'vendor/lib/camx.device@3.6-ext-impl.so',
+        'vendor/lib/camx.provider@2.4-external.so',
+        'vendor/lib/camx.provider@2.4-impl.so',
+        'vendor/lib/camx.provider@2.4-legacy.so',
+        'vendor/lib/camx.provider@2.5-external.so',
+        'vendor/lib/camx.provider@2.5-legacy.so',
+        'vendor/lib/camx.provider@2.6-legacy.so',
+        'vendor/lib/camx.provider@2.7-legacy.so',
+        'vendor/lib/libdpps.so',
+        'vendor/lib/libgamepoweroptfeature.so',
+        'vendor/lib/libpowercallback.so',
+        'vendor/lib/libpowercore.so',
+        'vendor/lib/libpsmoptfeature.so',
+        'vendor/lib/libsnapdragoncolor-manager.so',
+        'vendor/lib/libvendorscenariopoweroptfeature.so',
+        'vendor/lib/libvideooptfeature.so',
+        'vendor/lib64/camx.device@3.4-ext-impl.so',
+        'vendor/lib64/camx.device@3.5-ext-impl.so',
+        'vendor/lib64/camx.device@3.6-ext-impl.so',
+        'vendor/lib64/camx.provider@2.4-external.so',
+        'vendor/lib64/camx.provider@2.4-impl.so',
+        'vendor/lib64/camx.provider@2.4-legacy.so',
+        'vendor/lib64/camx.provider@2.5-external.so',
+        'vendor/lib64/camx.provider@2.5-legacy.so',
+        'vendor/lib64/camx.provider@2.6-legacy.so',
+        'vendor/lib64/camx.provider@2.7-legacy.so',
+        'vendor/lib64/libapengine.so',
+        'vendor/lib64/libdpps.so',
+        'vendor/lib64/libgamepoweroptfeature.so',
+        'vendor/lib64/liblearningmodule.so',
+        'vendor/lib64/libpowercallback.so',
+        'vendor/lib64/libpowercore.so',
+        'vendor/lib64/libpsmoptfeature.so',
+        'vendor/lib64/libsnapdragoncolor-manager.so',
+        'vendor/lib64/libstandbyfeature.so',
+        'vendor/lib64/libvendorscenariopoweroptfeature.so',
+        'vendor/lib64/libvideooptfeature.so',
     ): blob_fixup()
-        .add_needed('android.hardware.security.rkp-V3-ndk.so')
-        .replace_needed('android.hardware.security.keymint-V1-ndk_platform.so', 'android.hardware.security.keymint-V1-ndk.so'),
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     (
         'vendor/bin/hw/android.hardware.gnss-aidl-service-qti',
         'vendor/lib/hw/android.hardware.gnss-aidl-impl-qti.so',
@@ -202,14 +209,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libgarden_haltests_e2e.so',
     ): blob_fixup()
         .replace_needed('android.hardware.gnss-V1-ndk_platform.so', 'android.hardware.gnss-V1-ndk.so'),
-    'vendor/bin/hw/android.hardware.power-service': blob_fixup()
-        .replace_needed('android.hardware.power-V1-ndk_platform.so', 'android.hardware.power-V1-ndk.so'),
     'vendor/lib64/vendor.libdpmframework.so': blob_fixup()
         .add_needed('libhidlbase_shim.so'),
-    'vendor/bin/qguard': blob_fixup()
-        .add_needed('libbase_shim.so'),
-    'odm/bin/hw/vendor-oplus-hardware-performance-V1-service': blob_fixup()
-        .add_needed('libprocessgroup_shim.so'),
     (
         'vendor/bin/hw/android.hardware.security.keymint-service-qti',
         'vendor/lib/libqtikeymint.so',
@@ -265,6 +266,9 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .fix_soname(),
     'odm/lib/libVDBlurlessAPI_v2.so': blob_fixup()
+        .clear_symbol_version('remote_handle_close')
+        .clear_symbol_version('remote_handle_invoke')
+        .clear_symbol_version('remote_handle_open')
         .clear_symbol_version('remote_register_buf')
         .clear_symbol_version('remote_register_buf_attr'),
     (
