@@ -1,0 +1,2 @@
+type vendor_sysfs_soc_sleep_stats, fs_type, sysfs_type;
+type vendor_sysfs_systeminfo, fs_type, sysfs_type;

@@ -1,0 +1,3 @@
+vendor.oplus.hardware.cryptoeng.ICryptoeng/default          u:object_r:vendor_hal_oplus_cryptoeng_service:s0
+vendor.oplus.hardware.handlefactory.IHandleFactory/default  u:object_r:vendor_hal_oplus_handlefactory_service:s0
+vendor.oplus.hardware.rpmh.IRpmh/default                    u:object_r:vendor_hal_oplus_rpmh_service:s0

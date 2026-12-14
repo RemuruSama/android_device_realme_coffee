@@ -1,0 +1,11 @@
+type vendor_hal_oplus_mmdisplayfeature, domain;
+type vendor_hal_oplus_mmdisplayfeature_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(vendor_hal_oplus_mmdisplayfeature)
+binder_use(vendor_hal_oplus_mmdisplayfeature)
+hwbinder_use(vendor_hal_oplus_mmdisplayfeature)
+
+add_hwservice(vendor_hal_oplus_mmdisplayfeature, vendor_hal_oplus_mmdisplayfeature_hwservice)
+
+get_prop(vendor_hal_oplus_mmdisplayfeature, hwservicemanager_prop)
+get_prop(vendor_hal_oplus_mmdisplayfeature, vendor_display_prop)

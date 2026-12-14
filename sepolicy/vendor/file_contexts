@@ -1,1 +1,19 @@
+# Cryptoeng
+/(odm|vendor/odm)/bin/hw/vendor\.oplus\.hardware\.cryptoeng@1\.0-service    u:object_r:vendor_hal_oplus_cryptoeng_exec:s0
+
+# Display
+/(odm|vendor/odm)/bin/hw/vendor\.oplus\.hardware\.displaypanelfeature@1\.0-service    u:object_r:hal_oplus_displaypanelfeature_aidl_exec:s0
+/(odm|vendor/odm)/bin/hw/vendor\.oplus\.hardware\.mmdisplayfeature@1\.0-service       u:object_r:vendor_hal_oplus_mmdisplayfeature_exec:s0
+
+# MDM Feature
+/(odm|vendor/odm)/bin/hw/mdm_feature    u:object_r:vendor_mdm_feature_exec:s0
+/dev/mdmfeature                         u:object_r:vendor_mdmfeature_device:s0
+
+# Power
 /vendor/bin/hw/android\.hardware\.power-service-qti    u:object_r:hal_power_default_exec:s0
+
+# PowerStats
+/(odm|vendor/odm)/bin/hw/android\.hardware\.power\.stats-impl\.oplus    u:object_r:hal_power_stats_default_exec:s0
+
+# RPMH
+/(odm|vendor/odm)/bin/hw/vendor\.oplus\.hardware\.rpmh-V1-service    u:object_r:vendor_hal_oplus_rpmh_exec:s0

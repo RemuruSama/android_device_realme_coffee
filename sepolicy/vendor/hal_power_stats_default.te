@@ -1,0 +1,4 @@
+binder_use(hal_power_stats_default)
+add_service(hal_power_stats_default, vendor_hal_oplus_handlefactory_service)
+r_dir_file(hal_power_stats_default, vendor_sysfs_soc_sleep_stats)
+allow hal_power_stats_default sysfs:dir r_dir_perms;

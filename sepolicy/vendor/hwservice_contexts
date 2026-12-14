@@ -1,0 +1,3 @@
+vendor.oplus.hardware.cryptoeng::ICryptoeng                     u:object_r:vendor_hal_oplus_cryptoeng_hwservice:s0
+vendor.oplus.hardware.displaypanelfeature::IDisplayPanelFeature u:object_r:vendor_hal_oplus_displaypanelfeature_hwservice:s0
+vendor.oplus.hardware.mmdisplayfeature::IMMDisplayFeature       u:object_r:vendor_hal_oplus_mmdisplayfeature_hwservice:s0

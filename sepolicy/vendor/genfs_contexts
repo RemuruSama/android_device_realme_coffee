@@ -1,0 +1,20 @@
+# Boost pool (Camera)
+genfscon proc /boost_pool/camera    u:object_r:vendor_proc_camera:s0
+
+# Extcon (WCD937x audio codec)
+genfscon sysfs /devices/platform/soc/soc:spf_core_platform/soc:spf_core_platform:lpass-cdc/wcd937x-codec/extcon    u:object_r:sysfs_extcon:s0
+
+# PowerStats (Oplus RPMH sleep stats)
+genfscon sysfs /module/soc_sleep_stats/rpmh_stats    u:object_r:vendor_sysfs_soc_sleep_stats:s0
+genfscon sysfs /module/soc_sleep_stats/soc_sleep     u:object_r:vendor_sysfs_soc_sleep_stats:s0
+
+# Systeminfo (FTM mode)
+genfscon sysfs /systeminfo/ftmmode    u:object_r:vendor_sysfs_systeminfo:s0
+
+# UFS discard_max_bytes
+genfscon sysfs /devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:0/block/sda/queue/discard_max_bytes    u:object_r:vendor_sysfs_mmc_host:s0
+
+# Wakeup sources
+genfscon sysfs /devices/platform/soc/a80000.i2c/i2c-2/2-0028/wakeup                       u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/a8c000.spi/spi_master/spi1/spi1.2/wakeup            u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/a94000.qcom,qup_uart/wakeup                         u:object_r:sysfs_wakeup:s0

@@ -1,0 +1,3 @@
+hwbinder_use(hal_oplus_displaypanelfeature_aidl)
+add_hwservice(hal_oplus_displaypanelfeature_aidl, vendor_hal_oplus_displaypanelfeature_hwservice)
+get_prop(hal_oplus_displaypanelfeature_aidl, hwservicemanager_prop)

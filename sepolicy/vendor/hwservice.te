@@ -1,0 +1,3 @@
+type vendor_hal_oplus_cryptoeng_hwservice, hwservice_manager_type;
+type vendor_hal_oplus_displaypanelfeature_hwservice, hwservice_manager_type;
+type vendor_hal_oplus_mmdisplayfeature_hwservice, hwservice_manager_type;
