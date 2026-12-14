@@ -244,7 +244,6 @@ ro.carrier=unknown
 ro.com.android.dataroaming=false
 ro.control_privapp_permissions=enforce
 vendor.camera.algo.jpeghwencode=0
-vendor.camera.aux.packagelist=android,com.oneplus.camera,com.oppo.camera,com.oplus.engineercamera,com.oplus.camera
 vendor.swvdec.log.level=1
 vendor.vidc.debug.level=1
 ro.crypto.metadata_init_delete_all_keys.enabled=true

@@ -78,6 +78,11 @@ def blob_fixup_qcril_db(ctx, file, file_path, *args, **kwargs):
         conn.close()
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
+        .regex_replace(
+            'SystemCamera =  0;  0;  1;  1;  1;',
+            'SystemCamera =  0;  0;  0;  0;  1;',
+        ),
     'odm/etc/init/occe_create.rc': blob_fixup()
         .binary_regex_replace(
             rb'(?s)/\*.*?\*/\s*',
