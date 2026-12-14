@@ -83,15 +83,6 @@ blob_fixups: blob_fixups_user_type = {
             'SystemCamera =  0;  0;  1;  1;  1;',
             'SystemCamera =  0;  0;  0;  0;  1;',
         ),
-    'odm/etc/init/occe_create.rc': blob_fixup()
-        .binary_regex_replace(
-            rb'(?s)/\*.*?\*/\s*',
-            b'# Copyright (C), Oplus\n\n',
-        )
-        .binary_regex_replace(
-            rb'\nmkdir ',
-            b'\n    mkdir ',
-        ),
     'odm/bin/hw/android.hardware.power.stats-impl.oplus': blob_fixup()
         .replace_needed('android.hardware.power.stats-V1-ndk_platform.so', 'android.hardware.power.stats-V1-ndk.so'),
     'odm/bin/hw/vendor.oplus.hardware.biometrics.fingerprint@2.1-service_uff': blob_fixup()

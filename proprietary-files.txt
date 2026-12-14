@@ -3493,7 +3493,6 @@ odm/bin/hw/vendor.oplus.hardware.mmdisplayfeature@1.0-service
 odm/bin/hw/vendor.oplus.hardware.rpmh-V1-service
 odm/bin/cwb_utils
 odm/bin/iwpriv
-odm/bin/occe_create
 odm/bin/oldc_vnd
 odm/bin/oplus_sys_daemon
 odm/bin/opnscr_aidl
@@ -3515,7 +3514,6 @@ odm/etc/init/init.performance.rc
 odm/etc/init/init.touchDaemon.rc
 odm/etc/init/init.vendor.oplus.connectivity.rc
 odm/etc/init/mdm_feature.rc
-odm/etc/init/occe_create.rc
 odm/etc/init/subsys_daemon.rc
 odm/etc/init/vendor.oplus.hardware.cryptoeng@1.0-service_FDE.rc
 odm/etc/init/vendor.oplus.hardware.mmdisplayfeature@1.0-service.rc

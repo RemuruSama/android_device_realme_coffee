@@ -1,6 +1,3 @@
-# Bluetooth
-persist.bluetooth.blescan.rssi_threshold=-90
-
 # Display
 vendor.display.disable_noise_layer=1
 vendor.display.disable_spec_fence=1
@@ -12,12 +9,8 @@ ro.netflix.bsp_rev=Q6450-36256-1
 persist.sys.oppo.fusionlight=true
 persist.sys.oppo.proximity=true
 qemu.hw.mainkeys=0
-ro.build.device_family=OPSM7435
 ro.camera.notify_nfc=1
 ro.com.android.dataroaming=false
-ro.oplus.camera.facing.front.need.disable.nfc=1
-ro.oplus.image.odm.type=23683
-ro.product.oplus.cpuinfo=SM7435
 ro.separate.soft=23683
 ro.soc.model=SM7435
 ro.vendor.oplus.market.name=realme 12 Pro+ 5G
