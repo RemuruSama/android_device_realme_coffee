@@ -30,3 +30,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 
 
+
+# Inline MindTheGapps (LineageOS 24 / Android 17)
+WITH_GAPPS ?= false
+ifeq ($(WITH_GAPPS),true)
+$(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
+endif
