@@ -18,7 +18,13 @@
     <!-- Status bar dimensions matching punch-hole cutout -->
     <dimen name="status_bar_height_portrait">112px</dimen>
     <dimen name="status_bar_height_landscape">112px</dimen>
-    <dimen name="rounded_corner_radius">20dp</dimen>
+    <!-- Display dimensions and rounded corners from stock RMX3840 (ro.oplus.display.rc.size=95,95,95,95) -->
+    <integer name="config_stableDeviceDisplayWidth">1080</integer>
+    <integer name="config_stableDeviceDisplayHeight">2412</integer>
+    <dimen name="rounded_corner_radius">95px</dimen>
+    <dimen name="rounded_corner_radius_top">95px</dimen>
+    <dimen name="rounded_corner_radius_bottom">95px</dimen>
+    <dimen name="rounded_corner_radius_adjustment">0px</dimen>
 
     <!-- Whether the device supports always on display -->
     <bool name="config_dozeAlwaysOnDisplayAvailable">true</bool>
