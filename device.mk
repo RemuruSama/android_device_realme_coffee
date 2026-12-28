@@ -249,7 +249,8 @@ PRODUCT_PACKAGES += \
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors@2.1-service.multihal \
-    sensors.ssc_oplus
+    sensors.ssc_oplus \
+    sensors.udfps
 
 # Touch
 PRODUCT_PACKAGES += \
