@@ -10,7 +10,8 @@ audio.sys.mute.latency.factor=2
 audio.sys.noisy.broadcast.delay=500
 audio.sys.offload.pstimeout.secs=3
 audio.sys.routing.latency=0
-audio.timecheck.timeout_duration_ms=8000
+audio.timecheck.timeout_duration_ms=10000
+audio.timecheck.second_chance_duration_ms=5000
 
 # Bluetooth
 bluetooth.device_id.vendor_id=0x001D
@@ -33,12 +34,11 @@ media.stagefright.audio.deep=false
 
 # Miscellaneous
 persist.wm.extensions.enabled=true
-remote_provisioning.enable_rkpd=true
-remote_provisioning.hostname=remoteprovisioning.googleapis.com
+remote_provisioning.enable_rkpd=false
+# remote_provisioning.hostname=remoteprovisioning.googleapis.com
 ro.af.client_heap_size_kbyte=7168
 ro.appsearch.feature.enable_isolated_storage=
 ro.oplus.image.product.version=.0949f383
 ro.product.build.16k_page.enabled=false
 ro.product.cpu.pagesize.max=4096
 ro.product.page_size=4096
-
