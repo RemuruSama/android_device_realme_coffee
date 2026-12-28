@@ -308,6 +308,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
 
+# Sensors
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/fusionlight_profile/screen_diff/oplus_fusion_light_args.xml:$(TARGET_COPY_OUT_ODM)/etc/fusionlight_profile/screen_diff/oplus_fusion_light_args.xml \
+    $(LOCAL_PATH)/configs/fusionlight_profile/screen_diff/oplus_fusion_light_args_2.xml:$(TARGET_COPY_OUT_ODM)/etc/fusionlight_profile/screen_diff/oplus_fusion_light_args_2.xml
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
