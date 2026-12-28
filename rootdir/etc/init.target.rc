@@ -170,6 +170,9 @@ on boot
     setprop sys.usb.controller a600000.dwc3
     write /sys/bus/platform/devices/a600000.ssusb/mode peripheral
 
+    # AOD low-light mode (DSI_CMD_AOD_LOW_LIGHT_MODE)
+    write /sys/kernel/oplus_display/aod_light_mode_set 1
+
     # Touchpanel / DT2W
     chown system system /proc/touchpanel/double_tap_enable
     chmod 0660 /proc/touchpanel/double_tap_enable

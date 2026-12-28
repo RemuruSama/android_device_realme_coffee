@@ -10,13 +10,13 @@
     <!-- Brightness-to-alpha LUT calibrated from display_port_130.xml (800.1 nits HBM, gamma 2.2),
          sqrt-compensated because UdfpsHelper applies alpha to both view.alpha and dimLayoutParams.alpha -->
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
-        <item>0,247</item>
-        <item>8,247</item>
-        <item>22,246</item>
-        <item>64,246</item>
-        <item>128,245</item>
-        <item>256,243</item>
-        <item>386,241</item>
+        <item>0,254</item>
+        <item>8,254</item>
+        <item>22,253</item>
+        <item>64,252</item>
+        <item>128,251</item>
+        <item>256,248</item>
+        <item>386,245</item>
         <item>512,238</item>
         <item>735,231</item>
         <item>1024,223</item>
