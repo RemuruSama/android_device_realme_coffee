@@ -181,4 +181,11 @@
 
     <!-- Disable IME-drawn navigation bar -->
     <bool name="config_imeDrawsImeNavBar">false</bool>
+
+    <!-- Indicate available ColorDisplayManager.COLOR_MODE_xxx. -->
+    <integer-array name="config_availableColorModes">
+        <item>256</item>
+        <item>258</item>
+        <item>259</item>
+    </integer-array>
 </resources>
