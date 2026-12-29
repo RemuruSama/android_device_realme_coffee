@@ -19,14 +19,18 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 PRODUCT_DEVICE := coffee
 PRODUCT_NAME := lineage_coffee
 PRODUCT_BRAND := realme
-PRODUCT_MODEL := realme 12 Pro+ 5G
+PRODUCT_MODEL := RMX3840
 PRODUCT_MANUFACTURER := realme
 
 PRODUCT_GMS_CLIENTID_BASE := android-oppo
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="RMX3840RU-user 16 BP2A.250605.015 U.317c902-babd36-c2265b release-keys" \
-    BuildFingerprint=realme/RMX3840RU/RE5C82L1:16/BP2A.250605.015/U.317c902-babd36-c2265b:user/release-keys
+    BuildDesc="qssi-user 16 BP2A.250605.015 1789142515271 release-keys" \
+    BuildFingerprint=realme/RMX3840/RE5C82L1:16/BP2A.250605.015/U.R4T2.317c902-babd36-c22659:user/release-keys \
+    DeviceName=RE5C82L1 \
+    DeviceProduct=RMX3840 \
+    SystemDevice=RE5C82L1 \
+    SystemName=RMX3840
 
 
 
