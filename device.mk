@@ -151,6 +151,7 @@ PRODUCT_PACKAGES += \
     ApertureResCoffee \
     CarrierConfigCoffee \
     FrameworksResCoffee \
+    SettingsResCoffee \
     SystemUIResCoffee \
     WifiResCoffee
 
