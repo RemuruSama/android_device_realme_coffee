@@ -116,30 +116,36 @@
     <!-- Outdoor range (1700+ lux) lightly reduced, HBM zone unchanged -->
     <array name="config_autoBrightnessDisplayValuesNits">
         <item>2.0</item>
-        <item>3.5</item>
-        <item>5.5</item>
-        <item>8.0</item>
-        <item>11.0</item>
+        <item>3.0</item>
+        <item>4.5</item>
+        <item>6.5</item>
+        <item>9.0</item>
+        <item>12.0</item>
         <item>15.0</item>
-        <item>20.0</item>
-        <item>25.0</item>
+        <item>18.0</item>
+        <item>21.0</item>
+        <item>24.0</item>
+        <item>28.0</item>
         <item>30.0</item>
-        <item>35.0</item>
+        <item>32.0</item>
+        <item>34.0</item>
+        <item>36.0</item>
+        <item>38.0</item>
         <item>40.0</item>
-        <item>43.0</item>
-        <item>46.0</item>
-        <item>49.0</item>
-        <item>52.0</item>
-        <item>54.0</item>
+        <item>41.0</item>
+        <item>42.0</item>
+        <item>45.0</item>
+        <item>47.0</item>
+        <item>50.0</item>
+        <item>53.0</item>
         <item>56.0</item>
-        <item>57.0</item>
-        <item>58.0</item>
-        <item>61.0</item>
-        <item>64.0</item>
-        <item>67.0</item>
-        <item>70.0</item>
-        <item>73.0</item>
-        <item>76.0</item>
+        <item>59.0</item>
+        <item>62.0</item>
+        <item>65.0</item>
+        <item>68.0</item>
+        <item>71.0</item>
+        <item>74.0</item>
+        <item>77.0</item>
         <item>80.0</item>
         <item>83.0</item>
         <item>86.0</item>
@@ -149,20 +155,14 @@
         <item>98.0</item>
         <item>101.0</item>
         <item>104.0</item>
-        <item>107.0</item>
-        <item>110.0</item>
-        <item>113.0</item>
-        <item>116.0</item>
-        <item>119.0</item>
-        <item>122.0</item>
-        <item>125.0</item>
-        <item>145.0</item>
-        <item>165.0</item>
-        <item>185.0</item>
-        <item>200.0</item>
-        <item>215.0</item>
-        <item>235.0</item>
-        <item>255.0</item>
+        <item>108.0</item>
+        <item>130.0</item>
+        <item>155.0</item>
+        <item>178.0</item>
+        <item>196.0</item>
+        <item>212.0</item>
+        <item>232.0</item>
+        <item>252.0</item>
         <item>265.0</item>
         <item>295.0</item>
         <item>320.0</item>
