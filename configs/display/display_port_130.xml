@@ -112,10 +112,10 @@
         <minimumHdrPercentOfScreen>0.5</minimumHdrPercentOfScreen>
     </highBrightnessMode>
     <autoBrightness enabled="true">
-        <brighteningLightDebounceMillis>200</brighteningLightDebounceMillis>
-        <darkeningLightDebounceMillis>400</darkeningLightDebounceMillis>
-        <brighteningLightDebounceIdleMillis>200</brighteningLightDebounceIdleMillis>
-        <darkeningLightDebounceIdleMillis>400</darkeningLightDebounceIdleMillis>
+        <brighteningLightDebounceMillis>600</brighteningLightDebounceMillis>
+        <darkeningLightDebounceMillis>1500</darkeningLightDebounceMillis>
+        <brighteningLightDebounceIdleMillis>600</brighteningLightDebounceIdleMillis>
+        <darkeningLightDebounceIdleMillis>1500</darkeningLightDebounceIdleMillis>
     </autoBrightness>
     <screenBrightnessRampIncreaseMaxMillis>1000</screenBrightnessRampIncreaseMaxMillis>
     <screenBrightnessRampDecreaseMaxMillis>1500</screenBrightnessRampDecreaseMaxMillis>
@@ -123,8 +123,8 @@
         <type>android.sensor.light</type>
         <name></name>
     </lightSensor>
-    <ambientLightHorizonLong>2000</ambientLightHorizonLong>
-    <ambientLightHorizonShort>500</ambientLightHorizonShort>
+    <ambientLightHorizonLong>3000</ambientLightHorizonLong>
+    <ambientLightHorizonShort>1000</ambientLightHorizonShort>
     <ambientBrightnessChangeThresholds>
         <brighteningThresholds>
             <minimum>4</minimum>
