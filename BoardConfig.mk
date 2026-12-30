@@ -64,22 +64,22 @@ TARGET_MERGE_DTBOS_WILDCARD := coffee-23611-parrot-overlay*
 
 TARGET_KERNEL_EXT_MODULE_ROOT := kernel/realme/sm7435-modules
 TARGET_KERNEL_EXT_MODULES := \
-    vendor/oplus/kernel/wifi/oplus_wificapcenter \
-    vendor/qcom/opensource/mmrm-driver \
-    vendor/qcom/opensource/camera-kernel \
-    vendor/qcom/opensource/datarmnet/core \
-    vendor/qcom/opensource/datarmnet-ext/shs \
-    vendor/qcom/opensource/video-driver \
-    vendor/qcom/opensource/display-drivers \
-    vendor/qcom/opensource/audio-kernel \
-    vendor/qcom/opensource/dataipa/drivers/platform/msm \
-    vendor/qcom/opensource/datarmnet-ext/aps \
-    vendor/qcom/opensource/datarmnet-ext/offload \
-    vendor/qcom/opensource/datarmnet-ext/perf \
-    vendor/qcom/opensource/datarmnet-ext/perf_tether \
-    vendor/qcom/opensource/datarmnet-ext/sch \
-    vendor/qcom/opensource/datarmnet-ext/wlan \
-    vendor/qcom/opensource/wlan/qcacld-3.0
+    oplus/kernel/wifi/oplus_wificapcenter \
+    qcom/opensource/mmrm-driver \
+    qcom/opensource/camera-kernel \
+    qcom/opensource/datarmnet/core \
+    qcom/opensource/datarmnet-ext/shs \
+    qcom/opensource/video-driver \
+    qcom/opensource/display-drivers \
+    qcom/opensource/audio-kernel \
+    qcom/opensource/dataipa/drivers/platform/msm \
+    qcom/opensource/datarmnet-ext/aps \
+    qcom/opensource/datarmnet-ext/offload \
+    qcom/opensource/datarmnet-ext/perf \
+    qcom/opensource/datarmnet-ext/perf_tether \
+    qcom/opensource/datarmnet-ext/sch \
+    qcom/opensource/datarmnet-ext/wlan \
+    qcom/opensource/wlan/qcacld-3.0
 
 TARGET_MODULE_ALIASES := qca6750.ko:qca_cld3_qca6750.ko
 
