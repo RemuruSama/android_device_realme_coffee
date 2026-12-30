@@ -142,10 +142,10 @@
         </sdrHdrRatioMap>
     </highBrightnessMode>
     <autoBrightness enabled="true">
-        <brighteningLightDebounceMillis>600</brighteningLightDebounceMillis>
-        <darkeningLightDebounceMillis>1500</darkeningLightDebounceMillis>
-        <brighteningLightDebounceIdleMillis>600</brighteningLightDebounceIdleMillis>
-        <darkeningLightDebounceIdleMillis>1500</darkeningLightDebounceIdleMillis>
+        <brighteningLightDebounceMillis>1000</brighteningLightDebounceMillis>
+        <darkeningLightDebounceMillis>2500</darkeningLightDebounceMillis>
+        <brighteningLightDebounceIdleMillis>1000</brighteningLightDebounceIdleMillis>
+        <darkeningLightDebounceIdleMillis>2500</darkeningLightDebounceIdleMillis>
     </autoBrightness>
     <screenBrightnessRampIncreaseMaxMillis>1000</screenBrightnessRampIncreaseMaxMillis>
     <screenBrightnessRampDecreaseMaxMillis>1500</screenBrightnessRampDecreaseMaxMillis>
