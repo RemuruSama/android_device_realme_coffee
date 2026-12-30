@@ -38,11 +38,13 @@
     <string name="config_displayLightSensorType" translatable="false"></string>
 
     <!-- Minimum/default/maximum backlight levels aligned with display_port_130.xml (bl 8..4095) -->
-    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.001954</item>
+    <item name="config_screenBrightnessSettingMinimumFloat" format="float" type="dimen">0.005372</item>
     <item name="config_screenBrightnessSettingMaximumFloat" format="float" type="dimen">1.0</item>
     <item name="config_screenBrightnessSettingDefaultFloat" format="float" type="dimen">0.429304</item>
-    <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.015629</item>
-    <integer name="config_screenBrightnessDim">6</integer>
+    <item name="config_screenBrightnessDozeFloat" format="float" type="dimen">0.000000</item>
+    <integer name="config_screenBrightnessDim">10</integer>
+    <!-- Ignore stale initial lux sample while stk32600 warms up on wake -->
+    <integer name="config_lightSensorWarmupTime">500</integer>
 
     <!-- Clear legacy 0..255 auto-brightness table from common overlay in favor of nits mapping -->
     <integer-array name="config_autoBrightnessLcdBacklightValues">
