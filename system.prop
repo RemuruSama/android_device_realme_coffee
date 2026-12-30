@@ -196,3 +196,6 @@ debug.sf.enable_gl_backpressure=0
 
 # Brightness (panel backlight is already perceptually curved)
 sys.brightness.disable_gamma_conversion=true
+
+# Display HDR
+persist.sys.renderengine.maxLuminance=500
