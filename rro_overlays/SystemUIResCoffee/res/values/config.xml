@@ -7,31 +7,31 @@
     <!-- Enable framework dimming for GHBM optical UDFPS (fp_type=8 / OPTICAL_NEW_SOLUTION) -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
 
-    <!-- Brightness-to-alpha LUT calibrated from display_port_130.xml (800.1 nits HBM, gamma 2.2),
-         sqrt-compensated because UdfpsHelper applies alpha to both view.alpha and dimLayoutParams.alpha -->
+    <!-- Single-alpha brightness-to-alpha LUT (paired with UdfpsHelper dimLayoutParams-only alpha)
+         Keeps lockscreen legible at lowest brightness instead of crushing to pitch black -->
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
-        <item>0,254</item>
-        <item>8,254</item>
-        <item>22,253</item>
-        <item>64,252</item>
-        <item>128,251</item>
-        <item>256,248</item>
-        <item>386,245</item>
-        <item>512,238</item>
-        <item>735,231</item>
-        <item>1024,223</item>
-        <item>1148,219</item>
-        <item>1548,206</item>
-        <item>1758,199</item>
-        <item>2000,190</item>
-        <item>2329,177</item>
-        <item>2711,160</item>
-        <item>3096,140</item>
-        <item>3300,128</item>
-        <item>3515,112</item>
-        <item>3660,99</item>
-        <item>3805,81</item>
-        <item>3950,57</item>
+        <item>0,248</item>
+        <item>8,246</item>
+        <item>22,244</item>
+        <item>64,240</item>
+        <item>128,236</item>
+        <item>256,228</item>
+        <item>386,220</item>
+        <item>512,212</item>
+        <item>735,200</item>
+        <item>1024,186</item>
+        <item>1148,180</item>
+        <item>1548,162</item>
+        <item>1758,153</item>
+        <item>2000,142</item>
+        <item>2329,128</item>
+        <item>2711,110</item>
+        <item>3096,90</item>
+        <item>3300,76</item>
+        <item>3515,60</item>
+        <item>3660,46</item>
+        <item>3805,32</item>
+        <item>3950,16</item>
         <item>4095,0</item>
     </string-array>
 </resources>
