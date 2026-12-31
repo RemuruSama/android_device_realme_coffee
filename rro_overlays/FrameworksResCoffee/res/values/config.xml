@@ -46,6 +46,10 @@
     <!-- Ignore stale initial lux sample while stk32600 warms up on wake -->
     <integer name="config_lightSensorWarmupTime">500</integer>
 
+    <!-- Default haptic feedback intensities to High (3) to match stock crispness -->
+    <integer name="config_defaultHapticFeedbackIntensity">3</integer>
+    <integer name="config_defaultKeyboardVibrationIntensity">3</integer>
+
     <!-- Clear legacy 0..255 auto-brightness table from common overlay in favor of nits mapping -->
     <integer-array name="config_autoBrightnessLcdBacklightValues">
     </integer-array>
