@@ -142,22 +142,22 @@
         </sdrHdrRatioMap>
     </highBrightnessMode>
     <autoBrightness enabled="true">
-        <brighteningLightDebounceMillis>1000</brighteningLightDebounceMillis>
-        <darkeningLightDebounceMillis>2500</darkeningLightDebounceMillis>
-        <brighteningLightDebounceIdleMillis>1000</brighteningLightDebounceIdleMillis>
-        <darkeningLightDebounceIdleMillis>2500</darkeningLightDebounceIdleMillis>
+        <brighteningLightDebounceMillis>1500</brighteningLightDebounceMillis>
+        <darkeningLightDebounceMillis>4000</darkeningLightDebounceMillis>
+        <brighteningLightDebounceIdleMillis>1500</brighteningLightDebounceIdleMillis>
+        <darkeningLightDebounceIdleMillis>4000</darkeningLightDebounceIdleMillis>
     </autoBrightness>
-    <screenBrightnessRampIncreaseMaxMillis>1000</screenBrightnessRampIncreaseMaxMillis>
-    <screenBrightnessRampDecreaseMaxMillis>1500</screenBrightnessRampDecreaseMaxMillis>
+    <screenBrightnessRampIncreaseMaxMillis>1500</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>2500</screenBrightnessRampDecreaseMaxMillis>
     <lightSensor>
         <type>android.sensor.light</type>
         <name></name>
     </lightSensor>
-    <ambientLightHorizonLong>3000</ambientLightHorizonLong>
-    <ambientLightHorizonShort>1000</ambientLightHorizonShort>
+    <ambientLightHorizonLong>10000</ambientLightHorizonLong>
+    <ambientLightHorizonShort>2000</ambientLightHorizonShort>
     <ambientBrightnessChangeThresholds>
         <brighteningThresholds>
-            <minimum>4</minimum>
+            <minimum>5</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
@@ -178,7 +178,7 @@
             </brightnessThresholdPoints>
         </brighteningThresholds>
         <darkeningThresholds>
-            <minimum>0.3</minimum>
+            <minimum>1.0</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
@@ -197,7 +197,7 @@
     </ambientBrightnessChangeThresholds>
     <ambientBrightnessChangeThresholdsIdle>
         <brighteningThresholds>
-            <minimum>4</minimum>
+            <minimum>5</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
@@ -218,7 +218,7 @@
             </brightnessThresholdPoints>
         </brighteningThresholds>
         <darkeningThresholds>
-            <minimum>0.3</minimum>
+            <minimum>1.0</minimum>
             <brightnessThresholdPoints>
                 <brightnessThresholdPoint>
                     <threshold>0</threshold>
