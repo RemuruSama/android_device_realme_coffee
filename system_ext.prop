@@ -13,7 +13,6 @@ persist.bluetooth.bqr.event_mask=0x8004001E
 persist.bluetooth.bqr.min_interval_ms=6000
 persist.bluetooth.default.power_level=10
 persist.bluetooth.disableabsvol=true
-persist.bluetooth.a2dp_aac_abr.enable=true
 persist.bluetooth.disableinbandringing=false
 persist.bluetooth.enable_dynamic_absvol=false
 persist.bluetooth.leaudio.notify.idle.during.call=true
