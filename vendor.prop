@@ -115,6 +115,7 @@ persist.vendor.camera.expose_system_camera=true
 
 # Display
 debug.sf.disable_client_composition_cache=0
+debug.sf.enable_gl_backpressure=0
 debug.sf.enable_hwc_vds=false
 debug.sf.latch_unsignaled=1
 debug.sf.predict_hwc_composition_strategy=1

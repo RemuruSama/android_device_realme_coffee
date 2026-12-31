@@ -192,7 +192,7 @@ security.perf_harden=1
 # Blur
 ro.surface_flinger.supports_background_blur=1
 ro.sf.blurs_are_expensive=1
-debug.sf.enable_gl_backpressure=1
+debug.sf.enable_gl_backpressure=0
 
 # Brightness (panel backlight is already perceptually curved)
 sys.brightness.disable_gamma_conversion=true
