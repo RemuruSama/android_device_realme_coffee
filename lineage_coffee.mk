@@ -13,6 +13,14 @@ $(call inherit-product, device/realme/coffee/device.mk)
 # Inherit Dalvik heap configuration
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
+# Lunaris-AOSP flags
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_CUSTOM_UDFPS := true
+WITH_GMS := true
+WITH_PIXEL_LAUNCHER := false
+USE_REALITY_ENGINE := true
+SURFACE_FLINGER_BOOST := true
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
@@ -31,14 +39,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=RMX3840 \
     SystemDevice=RE5C82L1 \
     SystemName=RMX3840
-
-
-
-
-# Lunaris-AOSP flags
-TARGET_BOOT_ANIMATION_RES := 1080
-TARGET_CUSTOM_UDFPS := true
-WITH_GMS := true
 
 $(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
 $(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
