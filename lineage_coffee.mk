@@ -35,8 +35,10 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 
 
-# Inline MindTheGapps (LineageOS 24 / Android 17)
-WITH_GAPPS ?= false
-ifeq ($(WITH_GAPPS),true)
-$(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
-endif
+# Lunaris-AOSP flags
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_CUSTOM_UDFPS := true
+WITH_GMS := true
+
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,120)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)
