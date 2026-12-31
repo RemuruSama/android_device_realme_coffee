@@ -44,3 +44,6 @@ ro.oplus.image.product.version=.0949f383
 ro.product.build.16k_page.enabled=false
 ro.product.cpu.pagesize.max=4096
 ro.product.page_size=4096
+
+# Lunaris-AOSP
+ro.lunaris.maintainer=RemuruSama
