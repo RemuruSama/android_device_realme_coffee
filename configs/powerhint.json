@@ -144,7 +144,7 @@
         "20",
         "0"
       ],
-      "DefaultIndex": 3,
+      "DefaultIndex": 2,
       "ResetOnInit": true
     },
     {
@@ -279,36 +279,42 @@
       "PowerHint": "INTERACTION",
       "Node": "UclampTAMin",
       "Duration": 0,
-      "Value": "20"
+      "Value": "40"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "PMQoSCpuDmaLatency",
+      "Duration": 0,
+      "Value": "2c"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUCluster0MinFreq",
-      "Duration": 1500,
+      "Duration": 5000,
       "Value": "1497600"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUCluster1MinFreq",
-      "Duration": 1500,
+      "Duration": 5000,
       "Value": "1900800"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "GPUMinFreq",
-      "Duration": 1500,
+      "Duration": 5000,
       "Value": "500000000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "UclampTAMin",
-      "Duration": 1500,
+      "Duration": 5000,
       "Value": "50"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "PMQoSCpuDmaLatency",
-      "Duration": 1500,
+      "Duration": 5000,
       "Value": "2c"
     },
     {
