@@ -13,31 +13,31 @@
     <!-- Enable framework dimming for GHBM optical UDFPS (fp_type=8 / OPTICAL_NEW_SOLUTION) -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
 
-    <!-- Single-alpha brightness-to-alpha LUT (paired with UdfpsHelper dimLayoutParams-only alpha)
-         Keeps lockscreen legible at lowest brightness instead of crushing to pitch black -->
+    <!-- Brightness-to-alpha LUT compensated for stock UdfpsHelper squared alpha
+         (view.alpha * dimLayoutParams.alpha) using sqrt(target/255) * 255 -->
     <string-array name="config_udfpsDimmingBrightnessAlphaArray" translatable="false">
-        <item>0,248</item>
-        <item>8,246</item>
-        <item>22,244</item>
-        <item>64,240</item>
-        <item>128,236</item>
-        <item>256,228</item>
-        <item>386,220</item>
-        <item>512,212</item>
-        <item>735,200</item>
-        <item>1024,186</item>
-        <item>1148,180</item>
-        <item>1548,162</item>
-        <item>1758,153</item>
-        <item>2000,142</item>
-        <item>2329,128</item>
-        <item>2711,110</item>
-        <item>3096,90</item>
-        <item>3300,76</item>
-        <item>3515,60</item>
-        <item>3660,46</item>
-        <item>3805,32</item>
-        <item>3950,16</item>
+        <item>0,251</item>
+        <item>8,250</item>
+        <item>22,249</item>
+        <item>64,247</item>
+        <item>128,245</item>
+        <item>256,241</item>
+        <item>386,237</item>
+        <item>512,233</item>
+        <item>735,226</item>
+        <item>1024,218</item>
+        <item>1148,214</item>
+        <item>1548,203</item>
+        <item>1758,198</item>
+        <item>2000,190</item>
+        <item>2329,181</item>
+        <item>2711,167</item>
+        <item>3096,151</item>
+        <item>3300,139</item>
+        <item>3515,124</item>
+        <item>3660,108</item>
+        <item>3805,90</item>
+        <item>3950,64</item>
         <item>4095,0</item>
     </string-array>
 </resources>
