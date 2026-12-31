@@ -268,7 +268,7 @@
             <Feature name="video-minimum-quality" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="performance-point-1280x720" value="240" />
-            <Limit name="performance-point-1920x1080" value="120" />
+            <Limit name="performance-point-1920x1080" value="60" />
         </MediaCodec>
         <MediaCodec name="c2.qti.hevc.encoder" type="video/hevc">
             <Alias name="OMX.qcom.video.encoder.hevc"/>
@@ -286,7 +286,7 @@
             <Feature name="video-minimum-quality" />
             <Feature name="can-swap-width-height" required="true" />
             <Limit name="performance-point-1280x720" value="240" />
-            <Limit name="performance-point-1920x1080" value="120" />
+            <Limit name="performance-point-1920x1080" value="60" />
         </MediaCodec>
         <MediaCodec name="c2.qti.hevc.encoder.cq" type="video/hevc">
             <Alias name="OMX.qcom.video.encoder.hevc.cq"/>

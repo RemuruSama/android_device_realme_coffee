@@ -10,6 +10,9 @@
     <!-- Preferred max refresh rate at AOD & Ambient Display -->
     <integer name="config_aodMaxRefreshRate">60</integer>
 
+    <!-- Cap screen recorder fps at 60Hz (SM7435 1-pipe h264e fw rejects 1080x2412@120) -->
+    <integer name="config_screenRecorderMaxFramerate">60</integer>
+
     <!-- Enable framework dimming for GHBM optical UDFPS (fp_type=8 / OPTICAL_NEW_SOLUTION) -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
 
