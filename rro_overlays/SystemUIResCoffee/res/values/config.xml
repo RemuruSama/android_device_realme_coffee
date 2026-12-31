@@ -7,6 +7,9 @@
     <!-- Software-side AOD dimming (Tianma ili7838a BE 00 is the dimmest hardware LP1 mode) -->
     <item name="config_aodContentAlpha" format="float" type="dimen">0.55</item>
 
+    <!-- Preferred max refresh rate at AOD & Ambient Display -->
+    <integer name="config_aodMaxRefreshRate">60</integer>
+
     <!-- Enable framework dimming for GHBM optical UDFPS (fp_type=8 / OPTICAL_NEW_SOLUTION) -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
 
