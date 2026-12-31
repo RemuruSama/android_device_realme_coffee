@@ -17,7 +17,7 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_CUSTOM_UDFPS := true
 WITH_GMS := true
-WITH_PIXEL_LAUNCHER := false
+WITH_PIXEL_LAUNCHER := true
 USE_REALITY_ENGINE := true
 SURFACE_FLINGER_BOOST := true
 
