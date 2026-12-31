@@ -262,4 +262,3 @@ vendor.qc2audio.suspend.enabled=true
 # Display HDR (Parrot DPU has no DSPP 3D LUT / qcom,sde-dspp-gamut block)
 vendor.display.disable_src_tonemap=1
 vendor.display.disable_ui_3d_tonemap=1
-vendor.display.supports_background_blur=1
