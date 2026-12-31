@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Software-side AOD dimming (Tianma ili7838a BE 00 is the dimmest hardware LP1 mode) -->
+    <item name="config_aodContentAlpha" format="float" type="dimen">0.55</item>
+
     <!-- Enable framework dimming for GHBM optical UDFPS (fp_type=8 / OPTICAL_NEW_SOLUTION) -->
     <bool name="config_udfpsFrameworkDimming">true</bool>
 
