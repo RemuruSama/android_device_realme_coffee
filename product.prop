@@ -36,8 +36,8 @@ media.stagefright.audio.deep=false
 
 # Miscellaneous
 persist.wm.extensions.enabled=true
-remote_provisioning.enable_rkpd=false
-# remote_provisioning.hostname=remoteprovisioning.googleapis.com
+remote_provisioning.enable_rkpd=true
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
 ro.af.client_heap_size_kbyte=7168
 ro.appsearch.feature.enable_isolated_storage=
 ro.oplus.image.product.version=.0949f383
