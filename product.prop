@@ -46,4 +46,4 @@ ro.product.cpu.pagesize.max=4096
 ro.product.page_size=4096
 
 # Lunaris-AOSP
-ro.lunaris.maintainer=RemuruSama
+ro.lunaris.maintainer=Abhinav™
