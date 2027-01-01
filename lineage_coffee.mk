@@ -20,6 +20,7 @@ WITH_GMS := true
 WITH_PIXEL_LAUNCHER := true
 USE_REALITY_ENGINE := true
 SURFACE_FLINGER_BOOST := true
+PRODUCT_MAINLINE_BLUETOOTH_SEPOLICY_DEV_CERTIFICATES := vendor/lineage-priv/keys
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
