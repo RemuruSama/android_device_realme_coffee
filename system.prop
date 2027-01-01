@@ -195,3 +195,6 @@ sys.brightness.disable_gamma_conversion=true
 
 # Display HDR
 persist.sys.renderengine.maxLuminance=500
+
+# SurfaceFlinger
+debug.sf.enable_gl_backpressure=1
