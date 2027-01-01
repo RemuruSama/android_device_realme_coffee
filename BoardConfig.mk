@@ -242,6 +242,9 @@ include device/lineage/sepolicy/libperfmgr/sepolicy.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 include hardware/oplus/sepolicy/qti/SEPolicy.mk
 
+# Touchscreen
+TARGET_TAP_TO_WAKE_NODE := "/proc/touchpanel/double_tap_enable"
+
 # Init
 $(call soong_config_set,libinit,vendor_init_lib,//device/realme/coffee:libinit_coffee)
 
