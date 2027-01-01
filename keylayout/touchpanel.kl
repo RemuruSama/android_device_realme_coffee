@@ -1,2 +1,0 @@
-# Double-tap to wake (oplus_touchscreen_v2 reports KEY_F4 / 62)
-key 62    WAKEUP
